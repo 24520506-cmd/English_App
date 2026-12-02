@@ -4,11 +4,9 @@ Java 21, Spring Boot 4.1.2, PostgreSQL, Flyway, and Spring Security are configur
 
 Run `mvn test` for unit tests. To also run HTTP and database integration tests, provide a disposable PostgreSQL database with `TEST_DATABASE_URL=jdbc:postgresql://host:port/database`, plus `TEST_DATABASE_USER` and `TEST_DATABASE_PASSWORD` if different from the defaults, then run `mvn test`. Flyway applies migrations to that test database. The integration tests are skipped when `TEST_DATABASE_URL` is absent.
 
-The current test/development setup serves audio from a read-only mounted directory.
-Before production scale-out, move those files to private object storage and keep
-metadata, approval state, checksums, and lesson-version references in PostgreSQL.
-The storage provider, signed-URL policy, and retention settings still need an
-operational decision.
+Learner audio is served from a read-only content directory. Admin uploaded and
+generated WAV files use a separate writable directory; back it up with the
+database so published lesson versions retain their audio.
 
 ## Docker, local data, and VPS deployment
 
@@ -30,8 +28,9 @@ docker compose logs -f api
 ```
 
 The example environment file sets `HOST_CONTENT_DATA_DIR=../English_App/datasets`
-and Compose mounts it read-only at `/data/lessons`. Change that variable if your
-dataset is stored elsewhere. The API imports or refreshes every JSON file
+and Compose mounts it read-only at `/data/lessons`. Admin audio is mounted at
+`/data/admin-media` from `HOST_ADMIN_MEDIA_DIR` (default `../admin-media`). Change
+these variables if your paths differ. The API imports or refreshes every JSON file
 idempotently at startup. Source-relative paths are used as stable keys because
 the supplied dataset contains a duplicate `lesson_id` and several schema
 variants.
@@ -41,17 +40,25 @@ Topic catalog and learner endpoints are:
 - `GET /api/v1/topics` (public; returns topic-folder IDs from imported lessons, with labels in display order)
 - `GET /api/v1/bands` (public; returns band IDs from imported lessons, with labels in display order)
 - `GET /api/v1/lessons?band=...&topic=...`
+- `GET /api/v1/me/catalog?band=...&topic=...` (learner bearer; prioritized topics and per-lesson learner status)
 - `GET /api/v1/lessons/{content_id}`
 - `GET /api/v1/lessons/{content_id}/audio`
+- `GET /api/v1/lessons/{content_id}/audio-assets/{asset_id}`
 - `GET /api/v1/me/lessons/{content_id}/progress` (learner bearer token; returns both stage flags)
 - `PUT /api/v1/me/lessons/{content_id}/progress/{stage_id}` with `{ "completed": true }`; `stage_id` is `stage_1` or `stage_2`
+- Learning attempts, vocabulary/listening/writing submissions, history, auth rules, response shapes, and Android integration notes are documented in [`LEARNING_API_CONTRACT.md`](LEARNING_API_CONTRACT.md).
+- Personalized catalog filters and response fields are documented in [`CATALOG_API_CONTRACT.md`](CATALOG_API_CONTRACT.md).
+- Writing feedback jobs/corrections, review milestones/sessions, and reminder endpoints are covered in the same contract; configure the AI and push gateway variables in `.env` to enable external delivery.
+- Admin content routes and payload rules are covered in [`CONTENT_ADMIN_API_CONTRACT.md`](CONTENT_ADMIN_API_CONTRACT.md); access requires an authenticated account with the `admin` role. Configure `CONTENT_ADMIN_MEDIA_DIR` and `HOST_ADMIN_MEDIA_DIR` for admin WAV storage. TTS is optional and uses `TTS_ENDPOINT` plus `TTS_API_KEY`; provider requests ask for JSON input and a WAV response.
+- Progress summaries, streak/points, ranking, public names and admin moderation/anomaly routes are covered in [`PROGRESS_API_CONTRACT.md`](PROGRESS_API_CONTRACT.md).
 
 For a VPS, install Docker Engine with the Compose plugin, clone the repository,
 download or copy the lesson directory, create `.env` from `.env.example`, then
 run `docker compose up --build -d`. Keep PostgreSQL unexposed (the supplied
 Compose file does), allow only the API/reverse-proxy ports through the firewall,
 and terminate HTTPS through a reverse proxy. Back up the named
-`postgres_data` volume and the external lesson directory separately.
+`postgres_data` volume, external lesson directory, and writable admin media
+directory separately.
 
 To run all tests without installing Maven locally, while the Compose database is
 running, create a disposable test database and run Maven on the Compose network:

@@ -77,4 +77,24 @@ class ApiRequestLoggingFilterTest {
         assertFalse(logged.contains("access-secret"));
         assertEquals(responseBody, response.getContentAsString());
     }
+
+    @Test void learningSubmissionsAreNeverWrittenToLogsEvenWhenBodyLoggingIsEnabled(CapturedOutput output) throws Exception {
+        ApiRequestLoggingFilter filter = new ApiRequestLoggingFilter(true);
+        String privateEssay = "My private family story is here";
+        MockHttpServletRequest request = new MockHttpServletRequest("POST",
+                "/api/v1/me/lessons/lesson-1/attempts/attempt-1/writing/submissions");
+        request.setContentType("application/json");
+        request.setContent(("{\"answers\":[{\"text\":\"" + privateEssay + "\"}]}").getBytes(StandardCharsets.UTF_8));
+        MockHttpServletResponse response = new MockHttpServletResponse();
+
+        filter.doFilter(request, response, (servletRequest, servletResponse) -> {
+            servletRequest.getInputStream().readAllBytes();
+            servletResponse.setContentType("application/json");
+            servletResponse.getWriter().write("{\"saved\":true}");
+        });
+
+        assertFalse(output.toString().contains(privateEssay));
+        assertTrue(output.toString().contains("request_body=- response_body=-"));
+        assertEquals("{\"saved\":true}", response.getContentAsString());
+    }
 }

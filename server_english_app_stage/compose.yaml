@@ -22,6 +22,7 @@ services:
       DATABASE_PASSWORD: ${POSTGRES_PASSWORD:-english_app_local}
       PORT: ${PORT:-8080}
       CONTENT_DATA_DIR: ${CONTENT_DATA_DIR:-/data/lessons}
+      CONTENT_ADMIN_MEDIA_DIR: ${CONTENT_ADMIN_MEDIA_DIR:-/data/admin-media}
       OTP_HMAC_SECRET: ${OTP_HMAC_SECRET:-local-development-secret-change-me-123456}
       GMAIL_USERNAME: ${GMAIL_USERNAME:-}
       GMAIL_APP_PASSWORD: ${GMAIL_APP_PASSWORD:-}
@@ -33,8 +34,11 @@ services:
       GOOGLE_CALLBACK_URI: ${GOOGLE_CALLBACK_URI:-}
       GOOGLE_MOBILE_RETURN_URI: ${GOOGLE_MOBILE_RETURN_URI:-englishapp://auth/google-link}
       GOOGLE_PKCE_ENCRYPTION_KEY: ${GOOGLE_PKCE_ENCRYPTION_KEY:-}
+      TTS_ENDPOINT: ${TTS_ENDPOINT:-}
+      TTS_API_KEY: ${TTS_API_KEY:-}
     volumes:
       - ${HOST_CONTENT_DATA_DIR:-../test-data/drive}:/data/lessons:ro
+      - ${HOST_ADMIN_MEDIA_DIR:-../admin-media}:/data/admin-media
     ports:
       - "${PORT:-8080}:${PORT:-8080}"
     depends_on:

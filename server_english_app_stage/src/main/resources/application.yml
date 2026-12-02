@@ -23,6 +23,10 @@ server:
 app:
   content:
     data-dir: ${CONTENT_DATA_DIR:}
+    admin-media-dir: ${CONTENT_ADMIN_MEDIA_DIR:}
+  tts:
+    endpoint: ${TTS_ENDPOINT:}
+    api-key: ${TTS_API_KEY:}
   api-logging:
     include-bodies: ${API_BODY_LOGGING:false}
   otp:
@@ -44,3 +48,11 @@ app:
     mobile-return-uri: "${GOOGLE_MOBILE_RETURN_URI:englishapp://auth/google-link}"
     # Base64-encoded 32-byte AES key used to encrypt PKCE verifiers at rest.
     pkce-encryption-key: ${GOOGLE_PKCE_ENCRYPTION_KEY:}
+  feedback:
+    endpoint: ${AI_FEEDBACK_ENDPOINT:}
+    api-key: ${AI_FEEDBACK_API_KEY:}
+    poll-ms: ${AI_FEEDBACK_POLL_MS:5000}
+    daily-call-limit: ${AI_FEEDBACK_DAILY_LIMIT:30}
+  push:
+    endpoint: ${PUSH_GATEWAY_ENDPOINT:}
+    api-key: ${PUSH_GATEWAY_API_KEY:}

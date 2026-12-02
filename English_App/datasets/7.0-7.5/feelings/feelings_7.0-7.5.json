@@ -1,0 +1,343 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "FEEL_7_0_7_5",
+  "version": 1,
+  "title": "Finding Emotional Balance Under Pressure",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "B2+/C1",
+  "topic": "Feelings & Emotions",
+  "objective": "Understand competing emotional responsibilities, project survey figures, and how boundaries and reflection support emotional balance.",
+  "status": "draft",
+  "vocabulary": [
+    {
+      "item_id": "FEEL_7_0_7_5_V01",
+      "headword": "emotional exhaustion",
+      "description_vi": "Sự kiệt sức về cảm xúc",
+      "explanation_en": "A state of feeling emotionally drained after prolonged demands.",
+      "ipa": "/ɪˈmoʊʃənəl ɪɡˈzɔːstʃən/",
+      "accepted_forms": [
+        "emotional exhaustion"
+      ],
+      "audio_asset_id": null,
+      "example": "After weeks of constant demands, she experienced emotional exhaustion.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why have you been so quiet lately?"
+        },
+        {
+          "speaker": "B",
+          "text": "I think I am experiencing emotional exhaustion."
+        }
+      ],
+      "usage_situation": "Describing the effects of prolonged responsibilities."
+    },
+    {
+      "item_id": "FEEL_7_0_7_5_V02",
+      "headword": "internal conflict",
+      "description_vi": "Mâu thuẫn nội tâm",
+      "explanation_en": "A struggle between competing feelings, beliefs, or priorities.",
+      "ipa": "/ɪnˈtɝːnəl ˈkɑːnflɪkt/",
+      "accepted_forms": [
+        "internal conflict"
+      ],
+      "audio_asset_id": null,
+      "example": "He faced an internal conflict between helping others and protecting his time.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why was the decision so difficult?"
+        },
+        {
+          "speaker": "B",
+          "text": "I had an internal conflict about my priorities."
+        }
+      ],
+      "usage_situation": "Explaining competing personal obligations."
+    },
+    {
+      "item_id": "FEEL_7_0_7_5_V03",
+      "headword": "emotional triggers",
+      "description_vi": "Những tác nhân khơi gợi cảm xúc",
+      "explanation_en": "Events or situations that provoke strong emotional responses.",
+      "ipa": "/ɪˈmoʊʃənəl ˈtrɪɡərz/",
+      "accepted_forms": [
+        "emotional triggers"
+      ],
+      "audio_asset_id": null,
+      "example": "Unexpected criticism became one of her emotional triggers.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why did that comment upset you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Certain emotional triggers make me react too quickly."
+        }
+      ],
+      "usage_situation": "Discussing reactions to stressful situations."
+    },
+    {
+      "item_id": "FEEL_7_0_7_5_V04",
+      "headword": "empathy",
+      "description_vi": "Sự đồng cảm",
+      "explanation_en": "The ability to understand another person’s feelings or perspective.",
+      "ipa": "/ˈempəθi/",
+      "accepted_forms": [
+        "empathy"
+      ],
+      "audio_asset_id": null,
+      "example": "Empathy helped the leader understand the team’s concerns.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How can we support the new student?"
+        },
+        {
+          "speaker": "B",
+          "text": "We should show empathy and listen carefully."
+        }
+      ],
+      "usage_situation": "Responding thoughtfully to other people."
+    },
+    {
+      "item_id": "FEEL_7_0_7_5_V05",
+      "headword": "emotional boundaries",
+      "description_vi": "Ranh giới cảm xúc",
+      "explanation_en": "Limits that protect personal emotional needs and responsibilities.",
+      "ipa": "/ɪˈmoʊʃənəl ˈbaʊndəriz/",
+      "accepted_forms": [
+        "emotional boundaries"
+      ],
+      "audio_asset_id": null,
+      "example": "Setting emotional boundaries helped her avoid constant interruptions.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Do you answer work messages at midnight?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I have established emotional boundaries."
+        }
+      ],
+      "usage_situation": "Explaining limits on availability and emotional demands."
+    },
+    {
+      "item_id": "FEEL_7_0_7_5_V06",
+      "headword": "self-reflection",
+      "description_vi": "Sự tự nhìn nhận bản thân",
+      "explanation_en": "Careful consideration of your own thoughts, behavior, and motivations.",
+      "ipa": "/ˌself rɪˈflekʃən/",
+      "accepted_forms": [
+        "self-reflection"
+      ],
+      "audio_asset_id": null,
+      "example": "Self-reflection revealed that his expectations were unrealistic.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What helped you understand your frustration?"
+        },
+        {
+          "speaker": "B",
+          "text": "Regular self-reflection helped me identify the cause."
+        }
+      ],
+      "usage_situation": "Reviewing decisions and personal responses."
+    },
+    {
+      "item_id": "FEEL_7_0_7_5_V07",
+      "headword": "coping mechanisms",
+      "description_vi": "Những cách ứng phó với căng thẳng",
+      "explanation_en": "Methods people use to manage stressful experiences and feelings.",
+      "ipa": "/ˈkoʊpɪŋ ˈmekənɪzəmz/",
+      "accepted_forms": [
+        "coping mechanisms"
+      ],
+      "audio_asset_id": null,
+      "example": "Planning breaks was one of her coping mechanisms.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How do you handle stressful weeks?"
+        },
+        {
+          "speaker": "B",
+          "text": "I use several coping mechanisms, including short breaks."
+        }
+      ],
+      "usage_situation": "Talking about practical ways to manage pressure."
+    },
+    {
+      "item_id": "FEEL_7_0_7_5_V08",
+      "headword": "emotional stability",
+      "description_vi": "Sự ổn định cảm xúc",
+      "explanation_en": "The ability to respond to changing circumstances with relative balance.",
+      "ipa": "/ɪˈmoʊʃənəl stəˈbɪləti/",
+      "accepted_forms": [
+        "emotional stability"
+      ],
+      "audio_asset_id": null,
+      "example": "Emotional stability does not require staying calm every moment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does being resilient mean never getting upset?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, emotional stability includes recognizing difficult feelings."
+        }
+      ],
+      "usage_situation": "Describing balanced emotional responses."
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "FEEL_7_0_7_5_A_LISTEN",
+    "transcript": "Have you ever agreed to help someone despite knowing that you were already struggling with your own responsibilities? At first, being supportive may seem like the right decision. Yet when personal expectations and the needs of others repeatedly compete for our attention, maintaining emotional balance can become surprisingly difficult.\n\nDuring my second year at university, I volunteered to coordinate a student project involving 24 participants. I initially welcomed the opportunity, believing that taking responsibility would strengthen my leadership skills. However, as deadlines approached, I found myself responding to messages late at night, resolving disagreements, and completing tasks that other members had overlooked.\n\nWithin six weeks, I began experiencing emotional exhaustion. Although I was still meeting most deadlines, I struggled to concentrate and no longer felt enthusiastic about activities I had previously enjoyed. What troubled me most was an internal conflict: I wanted to remain a reliable team leader, but I also needed time to manage my studies and personal commitments.\n\nA feedback survey conducted within our project revealed an interesting contrast. Of the 24 participants, 18 described communication as generally effective, while nine reported feeling under considerable pressure. Since participants could select more than one response, these findings were not necessarily contradictory. They suggested that a team could function reasonably well while some members were experiencing difficulties.\n\nInitially, I interpreted criticism as evidence that I was failing. Even minor disagreements became emotional triggers, producing reactions that were stronger than the situations appeared to justify. Rather than questioning my assumptions, I tried to work harder, hoping that greater effort would eliminate the tension.\n\nMy perspective began to change after a conversation with another team leader. She explained that empathy involved understanding other people's concerns, but it did not require accepting responsibility for every problem they encountered. Her observation challenged my belief that supporting others meant remaining available at all times.\n\nI gradually recognized the importance of establishing emotional boundaries. Instead of answering every message immediately, I introduced agreed communication hours and encouraged team members to resolve routine problems independently. At first, I worried that these changes would make me appear uncooperative. Surprisingly, they made responsibilities clearer and reduced unnecessary interruptions.\n\nThrough self-reflection, I also discovered that much of my frustration came from expectations I had never openly discussed. I had assumed that a good leader should solve every difficulty personally, even though no one had explicitly demanded this.\n\nOver the following weeks, I experimented with different coping mechanisms, including planning breaks, discussing concerns before they became serious, and reconsidering situations from alternative perspectives. Not every strategy worked equally well, but the process helped me respond more deliberately.\n\nBy the end of the semester, I had developed a more realistic understanding of emotional stability. It did not mean remaining calm under every circumstance or avoiding disagreement altogether. Instead, it involved recognizing pressure early, communicating limitations, and adapting my responses without ignoring the needs of others.\n\nLooking back, I no longer regard emotional strength as the ability to tolerate unlimited demands. Although perseverance remains valuable, knowing when to seek support or establish boundaries can be equally important. Ultimately, emotional balance depends not on controlling every situation, but on understanding which responsibilities we can reasonably manage and how our decisions affect both ourselves and the people around us.",
+    "questions": [
+      {
+        "question_id": "FEEL_7_0_7_5_Q01",
+        "type": "multiple_choice",
+        "question": "What is the speaker’s central realization?",
+        "options": [
+          "Effective leadership requires being constantly available.",
+          "Emotional balance requires limits as well as consideration for others.",
+          "Avoiding criticism is the best way to manage pressure.",
+          "Team success depends only on individual effort."
+        ],
+        "correct_answer": "Emotional balance requires limits as well as consideration for others.",
+        "explanation": "The speaker learns to combine empathy with boundaries and realistic responsibilities."
+      },
+      {
+        "question_id": "FEEL_7_0_7_5_Q02",
+        "type": "multiple_choice",
+        "question": "What do the project survey figures suggest?",
+        "options": [
+          "Only nine people completed the survey.",
+          "Communication was ineffective for all 24 participants.",
+          "Positive communication ratings and feelings of pressure can coexist.",
+          "The 18 positive responses excluded everyone who felt pressure."
+        ],
+        "correct_answer": "Positive communication ratings and feelings of pressure can coexist.",
+        "explanation": "Participants could select more than one response; 18 rated communication positively while nine felt pressure."
+      },
+      {
+        "question_id": "FEEL_7_0_7_5_Q03",
+        "type": "multiple_choice",
+        "question": "Why did the speaker initially respond to criticism by working harder?",
+        "options": [
+          "They assumed criticism meant personal failure.",
+          "They were required to increase their working hours.",
+          "The survey demanded immediate changes.",
+          "The team leader told them to ignore the feedback."
+        ],
+        "correct_answer": "They assumed criticism meant personal failure.",
+        "explanation": "They interpreted criticism as evidence of failing and tried to compensate with greater effort."
+      },
+      {
+        "question_id": "FEEL_7_0_7_5_Q04",
+        "type": "multiple_choice",
+        "question": "What happened after the speaker established communication hours?",
+        "options": [
+          "Team members stopped communicating entirely.",
+          "The speaker became responsible for more routine problems.",
+          "The project survey was cancelled.",
+          "Responsibilities became clearer and interruptions decreased."
+        ],
+        "correct_answer": "Responsibilities became clearer and interruptions decreased.",
+        "explanation": "The passage explicitly notes clearer responsibilities and fewer unnecessary interruptions."
+      },
+      {
+        "question_id": "FEEL_7_0_7_5_Q05",
+        "type": "fill_blank",
+        "sentence": "Within six weeks, I began experiencing _____.",
+        "correct_answer": "emotional exhaustion",
+        "accepted_answers": [
+          "emotional exhaustion"
+        ],
+        "explanation": "The phrase describes the speaker’s drained emotional state."
+      },
+      {
+        "question_id": "FEEL_7_0_7_5_Q06",
+        "type": "fill_blank",
+        "sentence": "I gradually recognized the importance of establishing _____.",
+        "correct_answer": "emotional boundaries",
+        "accepted_answers": [
+          "emotional boundaries"
+        ],
+        "explanation": "The speaker introduced limits on availability."
+      },
+      {
+        "question_id": "FEEL_7_0_7_5_Q07",
+        "type": "fill_blank",
+        "sentence": "Over the following weeks, I experimented with different _____, including planning breaks, discussing concerns before they became serious, and reconsidering situations from alternative perspectives.",
+        "correct_answer": "coping mechanisms",
+        "accepted_answers": [
+          "coping mechanisms"
+        ],
+        "explanation": "The speaker describes methods for managing pressure."
+      }
+    ],
+    "listening_config": {
+      "speed": 1.03,
+      "paraphrase_level": "high",
+      "distractor_level": "moderate_high",
+      "complex_sentences": true,
+      "requires_numerical_data": true
+    }
+  },
+  "writing": [
+    {
+      "prompt_id": "FEEL_7_0_7_5_WP01",
+      "target_item_id": "FEEL_7_0_7_5_V05",
+      "accepted_forms": [
+        "emotional boundaries"
+      ],
+      "context": "You lead a student project and receive messages late at night.",
+      "role": "A project leader",
+      "communicative_goal": "Explain how you will limit availability while remaining supportive.",
+      "instruction": "Write 2–3 sentences using “emotional boundaries”."
+    },
+    {
+      "prompt_id": "FEEL_7_0_7_5_WP02",
+      "target_item_id": "FEEL_7_0_7_5_V06",
+      "accepted_forms": [
+        "self-reflection"
+      ],
+      "context": "You realize you assumed that everyone expected you to solve every problem.",
+      "role": "A student reflecting on teamwork",
+      "communicative_goal": "Describe how examining your assumptions changed your behavior.",
+      "instruction": "Write 2–3 sentences using “self-reflection”."
+    },
+    {
+      "prompt_id": "FEEL_7_0_7_5_WP03",
+      "target_item_id": "FEEL_7_0_7_5_V08",
+      "accepted_forms": [
+        "emotional stability"
+      ],
+      "context": "You completed a demanding project but still experienced stressful moments.",
+      "role": "A student sharing a lesson learned",
+      "communicative_goal": "Explain why emotional balance does not mean never feeling stressed.",
+      "instruction": "Write 2–3 sentences using “emotional stability”."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "FEEL_7_0_7_5_A_LISTEN",
+      "source": "tts",
+      "source_text": "Have you ever agreed to help someone despite knowing that you were already struggling with your own responsibilities? At first, being supportive may seem like the right decision. Yet when personal expectations and the needs of others repeatedly compete for our attention, maintaining emotional balance can become surprisingly difficult.\n\nDuring my second year at university, I volunteered to coordinate a student project involving 24 participants. I initially welcomed the opportunity, believing that taking responsibility would strengthen my leadership skills. However, as deadlines approached, I found myself responding to messages late at night, resolving disagreements, and completing tasks that other members had overlooked.\n\nWithin six weeks, I began experiencing emotional exhaustion. Although I was still meeting most deadlines, I struggled to concentrate and no longer felt enthusiastic about activities I had previously enjoyed. What troubled me most was an internal conflict: I wanted to remain a reliable team leader, but I also needed time to manage my studies and personal commitments.\n\nA feedback survey conducted within our project revealed an interesting contrast. Of the 24 participants, 18 described communication as generally effective, while nine reported feeling under considerable pressure. Since participants could select more than one response, these findings were not necessarily contradictory. They suggested that a team could function reasonably well while some members were experiencing difficulties.\n\nInitially, I interpreted criticism as evidence that I was failing. Even minor disagreements became emotional triggers, producing reactions that were stronger than the situations appeared to justify. Rather than questioning my assumptions, I tried to work harder, hoping that greater effort would eliminate the tension.\n\nMy perspective began to change after a conversation with another team leader. She explained that empathy involved understanding other people's concerns, but it did not require accepting responsibility for every problem they encountered. Her observation challenged my belief that supporting others meant remaining available at all times.\n\nI gradually recognized the importance of establishing emotional boundaries. Instead of answering every message immediately, I introduced agreed communication hours and encouraged team members to resolve routine problems independently. At first, I worried that these changes would make me appear uncooperative. Surprisingly, they made responsibilities clearer and reduced unnecessary interruptions.\n\nThrough self-reflection, I also discovered that much of my frustration came from expectations I had never openly discussed. I had assumed that a good leader should solve every difficulty personally, even though no one had explicitly demanded this.\n\nOver the following weeks, I experimented with different coping mechanisms, including planning breaks, discussing concerns before they became serious, and reconsidering situations from alternative perspectives. Not every strategy worked equally well, but the process helped me respond more deliberately.\n\nBy the end of the semester, I had developed a more realistic understanding of emotional stability. It did not mean remaining calm under every circumstance or avoiding disagreement altogether. Instead, it involved recognizing pressure early, communicating limitations, and adapting my responses without ignoring the needs of others.\n\nLooking back, I no longer regard emotional strength as the ability to tolerate unlimited demands. Although perseverance remains valuable, knowing when to seek support or establish boundaries can be equally important. Ultimately, emotional balance depends not on controlling every situation, but on understanding which responsibilities we can reasonably manage and how our decisions affect both ourselves and the people around us.",
+      "voice": "af_heart",
+      "speed": 1.03,
+      "file_name": "feelings_7.0-7.5.wav",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate": 24000,
+      "status": "ready_for_upload",
+      "review_status": "pending"
+    }
+  ]
+}

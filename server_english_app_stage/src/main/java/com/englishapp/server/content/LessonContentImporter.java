@@ -11,6 +11,8 @@ import java.nio.file.Path;
 import java.util.Comparator;
 import java.util.List;
 import java.util.UUID;
+import javax.sound.sampled.AudioSystem;
+import javax.sound.sampled.UnsupportedAudioFileException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
@@ -75,6 +77,7 @@ public class LessonContentImporter implements ApplicationRunner {
         if (bandId == null || bandId.isBlank()) bandId = toBandId(band);
         String sourceKey = root.relativize(file).toString().replace('\\', '/');
         String audioPath = findAudio(root, file.getParent());
+        if (audioPath != null) applyListeningAudioDuration(payload, root.resolve(audioPath));
         UUID id = UUID.nameUUIDFromBytes(sourceKey.getBytes(StandardCharsets.UTF_8));
         db.update("INSERT INTO lesson_content(content_id,source_key,lesson_id,version,title,band,band_id,topic,topic_id,status,"
                         + "payload,audio_relative_path,payload_checksum_sha256) VALUES (?,?,?,?,?,?,?,?,?,?,?::jsonb,?,?) "
@@ -117,7 +120,10 @@ public class LessonContentImporter implements ApplicationRunner {
         }
         db.update("INSERT INTO onboarding_topic(topic_id,label,sort_order,active) "
                         + "SELECT ?, ?, COALESCE(MAX(sort_order),0)+1, TRUE FROM onboarding_topic "
-                        + "ON CONFLICT (topic_id) DO UPDATE SET label=EXCLUDED.label, active=TRUE",
+                        + "ON CONFLICT (topic_id) DO UPDATE SET "
+                        + "label=CASE WHEN onboarding_topic.admin_managed THEN onboarding_topic.label ELSE EXCLUDED.label END, "
+                        + "active=CASE WHEN onboarding_topic.admin_managed THEN onboarding_topic.active ELSE TRUE END, "
+                        + "updated_at=now()",
                 topicId, label);
     }
 
@@ -149,6 +155,36 @@ public class LessonContentImporter implements ApplicationRunner {
                     .sorted().map(root::relativize).map(Path::toString).map(path -> path.replace('\\', '/'))
                     .findFirst().orElse(null);
         }
+    }
+
+    static Double wavDurationSeconds(Path path) {
+        try {
+            var audio = AudioSystem.getAudioFileFormat(path.toFile());
+            float frameRate = audio.getFormat().getFrameRate();
+            int frameLength = audio.getFrameLength();
+            if (frameRate <= 0 || frameLength <= 0) return null;
+            return frameLength / (double) frameRate;
+        } catch (IOException | UnsupportedAudioFileException | IllegalArgumentException invalidAudio) {
+            return null;
+        }
+    }
+
+    static void applyListeningAudioDuration(JsonNode payload, Path audioFile) {
+        if (!(payload instanceof ObjectNode lesson)) return;
+        String listeningAssetId = text(lesson.path("listening"), "audio_asset_id");
+        if (listeningAssetId == null || !(lesson.path("audio_assets") instanceof tools.jackson.databind.node.ArrayNode assets)) return;
+        Double duration = wavDurationSeconds(audioFile);
+        if (duration == null) {
+            log.warn("Could not read WAV duration for listening asset {} from {}", listeningAssetId, audioFile.getFileName());
+            return;
+        }
+        for (JsonNode node : assets) {
+            if (node instanceof ObjectNode asset && listeningAssetId.equals(text(asset, "asset_id"))) {
+                asset.put("duration_seconds", duration);
+                return;
+            }
+        }
+        log.warn("Listening audio asset {} is not declared in audio_assets for {}", listeningAssetId, audioFile.getFileName());
     }
 
     private static String datasetBand(Path root, Path file, JsonNode payload) throws IOException {

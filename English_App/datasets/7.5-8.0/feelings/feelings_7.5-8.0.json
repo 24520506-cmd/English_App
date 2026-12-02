@@ -1,0 +1,334 @@
+{
+  "lesson_id": "L005",
+  "version": 1,
+  "title": "The Complexity of Human Emotions",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1",
+  "topic": "Feelings & Emotions",
+  "status": "draft",
+  "learning_objective": "Understand and discuss complex emotional responses, competing beliefs, and approaches to emotional well-being.",
+  "vocabulary": [
+    {
+      "item_id": "L005_VOC_001",
+      "headword": "emotional regulation",
+      "description_vi": "Khả năng nhận biết và điều chỉnh cách trải nghiệm hoặc biểu lộ cảm xúc",
+      "explanation_en": "The ability to recognize and manage emotional responses.",
+      "ipa": "/ɪˈmoʊʃənəl ˌrɛɡjəˈleɪʃən/",
+      "accepted_forms": [
+        "emotional regulation"
+      ],
+      "audio_asset_id": null,
+      "example": "She practiced emotional regulation before responding to the criticism.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How did you stay calm during the argument?"
+        },
+        {
+          "speaker": "B",
+          "text": "I used emotional regulation to avoid reacting impulsively."
+        }
+      ],
+      "usage_situation": "A workplace disagreement where someone chooses a measured response."
+    },
+    {
+      "item_id": "L005_VOC_002",
+      "headword": "cognitive dissonance",
+      "description_vi": "Sự bất hòa nhận thức khi niềm tin và hành động mâu thuẫn",
+      "explanation_en": "Mental discomfort caused by conflicting beliefs or behavior.",
+      "ipa": "/ˈkɑːɡnətɪv ˈdɪsənəns/",
+      "accepted_forms": [
+        "cognitive dissonance"
+      ],
+      "audio_asset_id": null,
+      "example": "He experienced cognitive dissonance when his actions contradicted his values.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why does accepting extra work bother you?"
+        },
+        {
+          "speaker": "B",
+          "text": "It creates cognitive dissonance because I value work-life balance."
+        }
+      ],
+      "usage_situation": "A person acts against a strongly held value."
+    },
+    {
+      "item_id": "L005_VOC_003",
+      "headword": "emotional detachment",
+      "description_vi": "Sự tách biệt hoặc giữ khoảng cách về mặt cảm xúc",
+      "explanation_en": "A degree of psychological distance from feelings or situations.",
+      "ipa": "/ɪˈmoʊʃənəl dɪˈtætʃmənt/",
+      "accepted_forms": [
+        "emotional detachment"
+      ],
+      "audio_asset_id": null,
+      "example": "Some emotional detachment helped her evaluate the situation objectively.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why did he seem so distant during the discussion?"
+        },
+        {
+          "speaker": "B",
+          "text": "His emotional detachment helped him stay objective, but it upset his friends."
+        }
+      ],
+      "usage_situation": "Keeping distance during a difficult decision."
+    },
+    {
+      "item_id": "L005_VOC_004",
+      "headword": "vulnerability",
+      "description_vi": "Sự dễ bị tổn thương; sự cởi mở khi thừa nhận điểm yếu hoặc cảm xúc",
+      "explanation_en": "Openness to emotional risk or the possibility of being hurt.",
+      "ipa": "/ˌvʌlnərəˈbɪləti/",
+      "accepted_forms": [
+        "vulnerability",
+        "vulnerabilities"
+      ],
+      "audio_asset_id": null,
+      "example": "Showing vulnerability can strengthen trust within a team.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Was it difficult to admit you needed help?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, showing vulnerability felt uncomfortable at first."
+        }
+      ],
+      "usage_situation": "Admitting uncertainty in a professional environment."
+    },
+    {
+      "item_id": "L005_VOC_005",
+      "headword": "introspection",
+      "description_vi": "Sự tự xem xét suy nghĩ và cảm xúc của bản thân",
+      "explanation_en": "The examination of one’s own thoughts and feelings.",
+      "ipa": "/ˌɪntrəˈspɛkʃən/",
+      "accepted_forms": [
+        "introspection"
+      ],
+      "audio_asset_id": null,
+      "example": "Introspection helped him understand why the feedback upset him.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How did you figure out why you reacted so strongly?"
+        },
+        {
+          "speaker": "B",
+          "text": "Through introspection, I recognized my assumptions."
+        }
+      ],
+      "usage_situation": "Reflecting on a reaction to criticism."
+    },
+    {
+      "item_id": "L005_VOC_006",
+      "headword": "ambivalence",
+      "description_vi": "Trạng thái có cảm xúc hoặc thái độ trái ngược cùng lúc",
+      "explanation_en": "Having conflicting feelings about the same situation.",
+      "ipa": "/æmˈbɪvələns/",
+      "accepted_forms": [
+        "ambivalence"
+      ],
+      "audio_asset_id": null,
+      "example": "She felt ambivalence about accepting the promotion.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Are you excited about your new role?"
+        },
+        {
+          "speaker": "B",
+          "text": "I feel ambivalence because I am proud but also worried."
+        }
+      ],
+      "usage_situation": "Considering an opportunity with benefits and costs."
+    },
+    {
+      "item_id": "L005_VOC_007",
+      "headword": "psychological resilience",
+      "description_vi": "Khả năng thích nghi và phục hồi về mặt tâm lý",
+      "explanation_en": "The capacity to adapt to adversity and recover over time.",
+      "ipa": "/ˌsaɪkəˈlɑːdʒɪkəl rɪˈzɪliəns/",
+      "accepted_forms": [
+        "psychological resilience"
+      ],
+      "audio_asset_id": null,
+      "example": "Psychological resilience helped her adapt after a setback.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Did the setback stop you from trying again?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, psychological resilience helped me adjust and continue."
+        }
+      ],
+      "usage_situation": "Adapting to a setback while seeking support."
+    },
+    {
+      "item_id": "L005_VOC_008",
+      "headword": "emotional suppression",
+      "description_vi": "Sự kìm nén biểu hiện cảm xúc",
+      "explanation_en": "Deliberately limiting or concealing the expression of emotions.",
+      "ipa": "/ɪˈmoʊʃənəl səˈprɛʃən/",
+      "accepted_forms": [
+        "emotional suppression"
+      ],
+      "audio_asset_id": null,
+      "example": "Constant emotional suppression made it harder for him to discuss his concerns.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why did she hide her frustration?"
+        },
+        {
+          "speaker": "B",
+          "text": "She relied on emotional suppression to appear confident."
+        }
+      ],
+      "usage_situation": "Concealing feelings instead of addressing a concern."
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "L005_AUDIO_LISTEN",
+    "transcript": "Human emotions are often portrayed as straightforward reactions to external circumstances. Happiness follows success, disappointment accompanies failure, and anxiety emerges when uncertainty arises. Yet such descriptions overlook a fundamental characteristic of emotional experience: our feelings are frequently contradictory, influenced by unconscious assumptions, and difficult to interpret even through careful reflection.\n\nConsider the experience of a young professional who has recently been promoted to a managerial position. Although the promotion represents a significant achievement, the individual may experience ambivalence, feeling both proud of the recognition and apprehensive about the responsibilities ahead. What initially appears to be a positive development can therefore generate considerable psychological tension.\n\nThis tension may become particularly noticeable when a person's actions conflict with their deeply held beliefs, a phenomenon known as cognitive dissonance. For instance, someone who values maintaining a healthy balance between work and personal life may nevertheless accept increasingly demanding assignments to demonstrate professional commitment. The resulting discomfort does not necessarily indicate poor decision-making; rather, it highlights the difficulty of reconciling competing priorities.\n\nOne common response to such discomfort is emotional suppression. Instead of acknowledging frustration or uncertainty, individuals may deliberately conceal their feelings to maintain an appearance of confidence. Although this approach can be useful temporarily, relying on it continuously may make it more difficult to recognize unresolved concerns.\n\nHowever, emotional suppression should not be confused with emotional regulation. Whereas suppression primarily involves restricting the outward expression of feelings, regulation refers to a broader ability to recognize emotions and influence how they are experienced or expressed. For example, a manager who feels frustrated during a disagreement might pause, reconsider the situation from another perspective, and respond calmly rather than reacting impulsively.\n\nAnother response to emotionally demanding situations is emotional detachment. Maintaining some psychological distance can occasionally help individuals make difficult decisions without becoming overwhelmed. Nevertheless, excessive detachment may weaken personal relationships if it prevents people from expressing empathy or engaging meaningfully with others.\n\nDeveloping a healthier understanding of emotions often requires introspection. By examining the assumptions underlying their reactions, individuals may discover that their initial interpretations were incomplete. A person who interprets constructive criticism as personal rejection, for instance, might eventually recognize that the feedback was intended to support professional development.\n\nSuch reflection also requires a degree of vulnerability. Admitting uncertainty or acknowledging personal limitations can feel uncomfortable, particularly in environments where confidence is highly valued. Yet openness does not necessarily undermine credibility. In some circumstances, it can encourage trust and more constructive communication.\n\nThese processes contribute to psychological resilience, although resilience should not be mistaken for an absence of distress. Rather than remaining unaffected by difficult experiences, resilient individuals may gradually adapt their expectations, seek appropriate support, and develop more effective responses to future challenges.\n\nUltimately, emotional intelligence is not simply the ability to identify what we feel. It involves recognizing the complex relationship between emotions, beliefs, and behavior. The capacity to tolerate uncertainty, reconsider our assumptions, and respond thoughtfully may be more valuable than the unrealistic expectation of maintaining complete emotional control.",
+    "questions": [
+      {
+        "question_id": "L005_Q001",
+        "type": "multiple_choice",
+        "question": "Why might a promotion create ambivalence?",
+        "options": [
+          "It guarantees an easier workload.",
+          "It may bring pride alongside anxiety about responsibilities.",
+          "It removes all uncertainty.",
+          "It makes emotional reflection unnecessary."
+        ],
+        "correct_answer": "It may bring pride alongside anxiety about responsibilities.",
+        "explanation": "The promotion is rewarding but also creates apprehension about new duties."
+      },
+      {
+        "question_id": "L005_Q002",
+        "type": "multiple_choice",
+        "question": "Which situation best illustrates cognitive dissonance in the transcript?",
+        "options": [
+          "Turning down a job that conflicts with personal values.",
+          "Feeling relaxed after a holiday.",
+          "Accepting demanding work despite valuing work-life balance.",
+          "Asking colleagues for feedback."
+        ],
+        "correct_answer": "Accepting demanding work despite valuing work-life balance.",
+        "explanation": "The person’s behavior conflicts with a deeply held belief."
+      },
+      {
+        "question_id": "L005_Q003",
+        "type": "multiple_choice",
+        "question": "How does emotional regulation differ from emotional suppression?",
+        "options": [
+          "Regulation only hides outward reactions.",
+          "Suppression always improves relationships.",
+          "Regulation includes recognizing and influencing feelings, while suppression restricts expression.",
+          "They refer to exactly the same process."
+        ],
+        "correct_answer": "Regulation includes recognizing and influencing feelings, while suppression restricts expression.",
+        "explanation": "The speaker explicitly distinguishes the broader process of regulation from restricting emotional expression."
+      },
+      {
+        "question_id": "L005_Q004",
+        "type": "multiple_choice",
+        "question": "What is the speaker’s final view of emotional intelligence?",
+        "options": [
+          "It requires eliminating negative feelings.",
+          "It means never expressing uncertainty.",
+          "It involves understanding emotions, beliefs, and behavior and responding thoughtfully.",
+          "It is mainly about remaining cheerful."
+        ],
+        "correct_answer": "It involves understanding emotions, beliefs, and behavior and responding thoughtfully.",
+        "explanation": "The conclusion emphasizes recognizing complexity and reconsidering assumptions rather than total control."
+      },
+      {
+        "question_id": "L005_Q005",
+        "type": "fill_blank",
+        "sentence": "Although the promotion represents a significant achievement, the individual may experience _____, feeling both proud of the recognition and apprehensive about the responsibilities ahead.",
+        "correct_answer": "ambivalence",
+        "accepted_answers": [
+          "ambivalence"
+        ],
+        "explanation": "Ambivalence describes conflicting feelings about the same event."
+      },
+      {
+        "question_id": "L005_Q006",
+        "type": "fill_blank",
+        "sentence": "Developing a healthier understanding of emotions often requires _____.",
+        "correct_answer": "introspection",
+        "accepted_answers": [
+          "introspection"
+        ],
+        "explanation": "Introspection means examining one’s own thoughts and feelings."
+      },
+      {
+        "question_id": "L005_Q007",
+        "type": "fill_blank",
+        "sentence": "These processes contribute to _____, although resilience should not be mistaken for an absence of distress.",
+        "correct_answer": "psychological resilience",
+        "accepted_answers": [
+          "psychological resilience"
+        ],
+        "explanation": "The transcript describes resilience as adaptation rather than being unaffected."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "L005_WP001",
+      "target_item_id": "L005_VOC_006",
+      "accepted_forms": [
+        "ambivalence"
+      ],
+      "context": "You have been offered a promotion with better pay but much greater responsibility.",
+      "role": "Employee speaking to a close colleague",
+      "communicative_goal": "Express your conflicting feelings about the offer.",
+      "instruction": "Write one sentence explaining your reaction, using \"ambivalence\"."
+    },
+    {
+      "prompt_id": "L005_WP002",
+      "target_item_id": "L005_VOC_001",
+      "accepted_forms": [
+        "emotional regulation"
+      ],
+      "context": "A teammate criticizes your proposal during a meeting, and you feel frustrated.",
+      "role": "Team member explaining a professional response",
+      "communicative_goal": "Describe how you will manage your reaction before replying.",
+      "instruction": "Write one sentence about your response, using \"emotional regulation\"."
+    },
+    {
+      "prompt_id": "L005_WP003",
+      "target_item_id": "L005_VOC_005",
+      "accepted_forms": [
+        "introspection"
+      ],
+      "context": "You interpreted a teacher’s feedback as a personal rejection, but later reconsidered it.",
+      "role": "Student reflecting with a mentor",
+      "communicative_goal": "Explain how reflecting on your assumptions changed your understanding.",
+      "instruction": "Write one sentence using \"introspection\"."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "L005_AUDIO_LISTEN",
+      "source": "tts",
+      "source_text": "Human emotions are often portrayed as straightforward reactions to external circumstances. Happiness follows success, disappointment accompanies failure, and anxiety emerges when uncertainty arises. Yet such descriptions overlook a fundamental characteristic of emotional experience: our feelings are frequently contradictory, influenced by unconscious assumptions, and difficult to interpret even through careful reflection.\n\nConsider the experience of a young professional who has recently been promoted to a managerial position. Although the promotion represents a significant achievement, the individual may experience ambivalence, feeling both proud of the recognition and apprehensive about the responsibilities ahead. What initially appears to be a positive development can therefore generate considerable psychological tension.\n\nThis tension may become particularly noticeable when a person's actions conflict with their deeply held beliefs, a phenomenon known as cognitive dissonance. For instance, someone who values maintaining a healthy balance between work and personal life may nevertheless accept increasingly demanding assignments to demonstrate professional commitment. The resulting discomfort does not necessarily indicate poor decision-making; rather, it highlights the difficulty of reconciling competing priorities.\n\nOne common response to such discomfort is emotional suppression. Instead of acknowledging frustration or uncertainty, individuals may deliberately conceal their feelings to maintain an appearance of confidence. Although this approach can be useful temporarily, relying on it continuously may make it more difficult to recognize unresolved concerns.\n\nHowever, emotional suppression should not be confused with emotional regulation. Whereas suppression primarily involves restricting the outward expression of feelings, regulation refers to a broader ability to recognize emotions and influence how they are experienced or expressed. For example, a manager who feels frustrated during a disagreement might pause, reconsider the situation from another perspective, and respond calmly rather than reacting impulsively.\n\nAnother response to emotionally demanding situations is emotional detachment. Maintaining some psychological distance can occasionally help individuals make difficult decisions without becoming overwhelmed. Nevertheless, excessive detachment may weaken personal relationships if it prevents people from expressing empathy or engaging meaningfully with others.\n\nDeveloping a healthier understanding of emotions often requires introspection. By examining the assumptions underlying their reactions, individuals may discover that their initial interpretations were incomplete. A person who interprets constructive criticism as personal rejection, for instance, might eventually recognize that the feedback was intended to support professional development.\n\nSuch reflection also requires a degree of vulnerability. Admitting uncertainty or acknowledging personal limitations can feel uncomfortable, particularly in environments where confidence is highly valued. Yet openness does not necessarily undermine credibility. In some circumstances, it can encourage trust and more constructive communication.\n\nThese processes contribute to psychological resilience, although resilience should not be mistaken for an absence of distress. Rather than remaining unaffected by difficult experiences, resilient individuals may gradually adapt their expectations, seek appropriate support, and develop more effective responses to future challenges.\n\nUltimately, emotional intelligence is not simply the ability to identify what we feel. It involves recognizing the complex relationship between emotions, beliefs, and behavior. The capacity to tolerate uncertainty, reconsider our assumptions, and respond thoughtfully may be more valuable than the unrealistic expectation of maintaining complete emotional control.",
+      "voice": "af_heart",
+      "speed": 1.05,
+      "file_url": "feelings_7.5-8.0.wav",
+      "duration_seconds": null,
+      "review_status": "pending",
+      "sample_rate_hz": 24000
+    }
+  ]
+}
