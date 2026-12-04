@@ -29,29 +29,28 @@ public class AuthService {
     }
 
     public record User(UUID id, String username, String passwordHash, String role, String status,
-                       String email, String phone, String displayName, Instant emailVerifiedAt,
-                       Instant phoneVerifiedAt) { }
+                       String email, String displayName, Instant emailVerifiedAt) { }
     private record Session(UUID id, UUID userId, String deviceLabel, String platform,
                            Instant created, Instant lastActivity, Instant absoluteExpiry,
                            Instant accessExpiry, Instant revoked) { }
 
     private User userByName(String username) {
-        return db.query("SELECT user_id, username, password_hash, role, status, email, phone, display_name, "
-                        + "email_verified_at, phone_verified_at FROM app_user WHERE username = ?",
+        return db.query("SELECT user_id, username, password_hash, role, status, email, display_name, "
+                        + "email_verified_at FROM app_user WHERE username = ?",
                 (rs, ignored) -> new User((UUID) rs.getObject("user_id"), rs.getString("username"),
                         rs.getString("password_hash"), rs.getString("role"), rs.getString("status"),
-                        rs.getString("email"), rs.getString("phone"), rs.getString("display_name"),
-                        instant(rs.getTimestamp("email_verified_at")), instant(rs.getTimestamp("phone_verified_at"))),
+                        rs.getString("email"), rs.getString("display_name"),
+                        instant(rs.getTimestamp("email_verified_at"))),
                 username).stream().findFirst().orElse(null);
     }
 
     private User userById(UUID id) {
-        return db.query("SELECT user_id, username, password_hash, role, status, email, phone, display_name, "
-                        + "email_verified_at, phone_verified_at FROM app_user WHERE user_id = ?",
+        return db.query("SELECT user_id, username, password_hash, role, status, email, display_name, "
+                        + "email_verified_at FROM app_user WHERE user_id = ?",
                 (rs, ignored) -> new User((UUID) rs.getObject("user_id"), rs.getString("username"),
                         rs.getString("password_hash"), rs.getString("role"), rs.getString("status"),
-                        rs.getString("email"), rs.getString("phone"), rs.getString("display_name"),
-                        instant(rs.getTimestamp("email_verified_at")), instant(rs.getTimestamp("phone_verified_at"))),
+                        rs.getString("email"), rs.getString("display_name"),
+                        instant(rs.getTimestamp("email_verified_at"))),
                 id).stream().findFirst().orElse(null);
     }
 
@@ -103,7 +102,6 @@ public class AuthService {
     private static Map<String, Object> account(User user) {
         Map<String, Object> contacts = new LinkedHashMap<>();
         contacts.put("email", contact(user.email(), user.emailVerifiedAt()));
-        contacts.put("phone", contact(user.phone(), user.phoneVerifiedAt()));
         contacts.put("pending_change", null);
         Map<String, Object> profile = new LinkedHashMap<>();
         profile.put("display_name", user.displayName());
@@ -134,33 +132,22 @@ public class AuthService {
     }
 
     @Transactional
-    public Map<String, Object> register(String username, String password, String email, String phone) {
+    public Map<String, Object> register(String username, String password, String email) {
         if (username == null || !USERNAME.matcher(username).matches() || password == null || password.length() < 8)
             throw new ApiFailure("VALIDATION_ERROR", HttpStatus.BAD_REQUEST, "Thông tin đăng ký không hợp lệ.");
         if (email != null && (!email.matches("[^\\s@]+@[^\\s@]+\\.[^\\s@]+") || email.length() > 320))
             throw new ApiFailure("VALIDATION_ERROR", HttpStatus.BAD_REQUEST, "Email không hợp lệ.");
-        phone = normalizePhone(phone);
-        if (phone != null && !phone.matches("\\+[1-9][0-9]{8,14}"))
-            throw new ApiFailure("VALIDATION_ERROR", HttpStatus.BAD_REQUEST, "Số điện thoại không hợp lệ.");
         String normalized = username.toLowerCase(Locale.ROOT);
         if (userByName(normalized) != null)
             throw new ApiFailure("VALIDATION_ERROR", HttpStatus.BAD_REQUEST, "Tên đăng nhập đã được sử dụng.");
         UUID id = UUID.randomUUID();
         try {
-            db.update("INSERT INTO app_user(user_id, username, password_hash, email, phone) VALUES (?, ?, ?, ?, ?)",
-                    id, normalized, passwords.encode(password), email, phone);
+            db.update("INSERT INTO app_user(user_id, username, password_hash, email) VALUES (?, ?, ?, ?)",
+                    id, normalized, passwords.encode(password), email);
         } catch (DuplicateKeyException duplicate) {
             throw new ApiFailure("VALIDATION_ERROR", HttpStatus.BAD_REQUEST, "Tên đăng nhập đã được sử dụng.");
         }
         return account(userById(id));
-    }
-
-    static String normalizePhone(String phone) {
-        if (phone == null || phone.isBlank()) return null;
-        String compact = phone.trim().replaceAll("[ .()-]", "");
-        if (compact.matches("0[0-9]{9}")) return "+84" + compact.substring(1);
-        if (compact.matches("84[0-9]{9}")) return "+" + compact;
-        return compact;
     }
 
     private void countLoginRequest(String username, String ip, Instant now) {
@@ -298,7 +285,8 @@ public class AuthService {
         Map<String, Object> contacts = (Map<String, Object>) result.get("contacts");
         Map<String, Object> pending = db.query("SELECT change_id,contact_kind,candidate_value,expires_at "
                         + "FROM pending_contact_change WHERE user_id=? AND completed_at IS NULL "
-                        + "AND invalidated_at IS NULL AND expires_at>now() ORDER BY created_at DESC LIMIT 1",
+                        + "AND contact_kind='email' AND invalidated_at IS NULL AND expires_at>now() "
+                        + "ORDER BY created_at DESC LIMIT 1",
                 (rs, ignored) -> Map.<String, Object>of("change_id", rs.getObject("change_id").toString(),
                         "kind", rs.getString("contact_kind"), "masked_value", mask(rs.getString("candidate_value")),
                         "expires_at", rs.getTimestamp("expires_at").toInstant().toString()), userId)

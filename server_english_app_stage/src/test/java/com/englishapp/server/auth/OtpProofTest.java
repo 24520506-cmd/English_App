@@ -21,9 +21,4 @@ class OtpProofTest {
         assertNotEquals(value, proof.hash("challenge-a", "654321"));
     }
 
-    @Test void vietnamesePhonesAreNormalizedToE164() {
-        assertEquals("+84325569553", AuthService.normalizePhone("0325569553"));
-        assertEquals("+84325569553", AuthService.normalizePhone("84325569553"));
-        assertEquals("+84325569553", AuthService.normalizePhone("+84325569553"));
-    }
 }

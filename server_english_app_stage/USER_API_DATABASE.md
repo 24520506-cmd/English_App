@@ -33,7 +33,7 @@ app_user (user_id PK)
   └── idempotency_receipt (user_id, endpoint, idempotency_key PK)
 ```
 
-Current email/phone remain on `app_user`; a candidate lives separately until proof succeeds. Verified current contacts have partial unique indexes and a shared `verified_contact_claim` registry synchronized with `google_identity` by triggers. Unverified contacts may be shared and recovery must disambiguate by login identifier. Google `sub` is globally unique. The existing service creates learners only; admin provisioning is operational.
+Email remains an active account contact on `app_user`; phone columns are legacy schema retained for existing data and are no longer read or written by the application. An email candidate lives separately until proof succeeds. Verified emails have a shared `verified_contact_claim` registry synchronized with Google identity by triggers. Unverified emails may be shared and recovery must disambiguate by login identifier. Google `sub` is globally unique. The existing service creates learners only; admin provisioning is operational.
 
 ## Transaction and security protocol
 
@@ -56,7 +56,7 @@ Idempotency receipts are scoped by user, endpoint and UUID key. Body SHA-256 mis
 | API-U06–U07 | `app_user`, `pending_contact_change` | Existing current profile only; pending state not yet wired |
 | API-U08–U11 | `app_user`, `user_session`, `security_event` | Existing |
 | API-U12–U15 | `otp_challenge`, `otp_send_attempt`, `password_reset_grant` | Schema/routines added; HTTP not yet implemented |
-| API-U16–U18 | `otp_challenge`, `otp_send_attempt`, `app_user.phone_verified_at` | Schema/routines added; HTTP not yet implemented |
+| API-U16–U18 | Legacy phone OTP schema and `app_user.phone_verified_at` | Retained for existing database compatibility; phone routes are removed and the application does not use these fields |
 | API-U19–U20 | `reauth_proof`, `pending_contact_change`, verified claims | Schema/routines added; HTTP not yet implemented |
 | API-U21–U22 | `reauth_proof`, `google_link_attempt`, `google_identity`, verified claims | Schema added; provider/HTTP not yet implemented |
 | API-U23 | `user_session.last_activity_at` | Existing |
@@ -75,7 +75,7 @@ Idempotency receipts are scoped by user, endpoint and UUID key. Body SHA-256 mis
 
 | ID | Status | Working assumption |
 |---|---|---|
-| DEC-U02 | Open | Keep existing username/password/display-name validation. This schema requires E.164 for a **verified** phone and lowercase canonical email for new proof records; existing unverified local phone values remain untouched and need normalization or replacement before verification. Exact formats need Product Owner approval. |
+| DEC-U02 | Resolved for the active API | Keep existing username/password/display-name validation. Phone is not accepted or used by the application; legacy phone values remain in the database and are not normalized or exposed. Email proof records use lowercase canonical addresses. |
 | DEC-U05 | Open | Schema can represent email candidate proof by OTP or Google, but does not choose non-Gmail delivery or Gmail sequence. A saved email is never proof. |
 | DEC-U07 | Open | Apply draft API-06 minimum 24-hour receipt retention; agree audit/receipt purge and privacy policy before production. |
 | API-06 | Draft contract | Idempotency semantics are proposed, not a Product Owner approved rule. |

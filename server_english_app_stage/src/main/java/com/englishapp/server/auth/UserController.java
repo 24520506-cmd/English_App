@@ -26,34 +26,31 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/api/v1")
 public class UserController {
     private final AuthService auth;
-    private final PhoneVerificationService phoneVerification;
     private final EmailVerificationService emailVerification;
     private final ContactChangeService contactChange;
     private final GoogleLinkService googleLink;
 
-    public UserController(AuthService auth, PhoneVerificationService phoneVerification,
-            EmailVerificationService emailVerification, ContactChangeService contactChange,
+    public UserController(AuthService auth, EmailVerificationService emailVerification,
+            ContactChangeService contactChange,
             GoogleLinkService googleLink) {
         this.auth = auth;
-        this.phoneVerification = phoneVerification;
         this.emailVerification = emailVerification;
         this.contactChange = contactChange;
         this.googleLink = googleLink;
     }
 
-    public record RegisterRequest(String username, String password, String email, String phone) { }
+    public record RegisterRequest(String username, String password, String email) { }
     public record PasswordChangeRequest(String current_password, String new_password) { }
     public record PreferencesRequest(String band, List<String> topic_ids) { }
     public record OtpVerifyRequest(String code) { }
     public record ContactChangeRequest(String kind, String new_value, String current_password) { }
-    public record ContactChangeVerifyRequest(String otp) { }
     public record GoogleLinkStartRequest(String current_password, String change_id) { }
 
     @Operation(security = {})
     @PostMapping("/users")
     ResponseEntity<Map<String, Object>> register(@RequestBody RegisterRequest request) {
         return ResponseEntity.status(HttpStatus.CREATED).body(auth.register(
-                request.username(), request.password(), request.email(), request.phone()));
+                request.username(), request.password(), request.email()));
     }
 
     @GetMapping("/me")
@@ -86,15 +83,9 @@ public class UserController {
 
     @PostMapping("/me/contact-changes")
     ResponseEntity<Map<String, Object>> startContactChange(@RequestHeader("Authorization") String header,
-            @RequestBody ContactChangeRequest request, HttpServletRequest http) {
+            @RequestBody ContactChangeRequest request) {
         return ResponseEntity.accepted().body(contactChange.start(BearerToken.extract(header), request.kind(),
-                request.new_value(), request.current_password(), http.getRemoteAddr()));
-    }
-
-    @PostMapping("/me/contact-changes/{changeId}/verify")
-    Map<String, Object> verifyContactChange(Authentication principal, @PathVariable UUID changeId,
-            @RequestBody ContactChangeVerifyRequest request) {
-        return contactChange.verify(UUID.fromString(principal.getName()), changeId, request.otp());
+                request.new_value(), request.current_password()));
     }
 
     @PostMapping("/me/google-link/start")
@@ -143,26 +134,6 @@ public class UserController {
     ResponseEntity<Void> revokeAllSessions(@RequestHeader("Authorization") String header) {
         auth.revokeAllSessions(BearerToken.extract(header));
         return ResponseEntity.noContent().build();
-    }
-
-    @PostMapping("/me/phone-verifications")
-    ResponseEntity<Map<String, Object>> startPhoneVerification(Authentication principal,
-            HttpServletRequest http) {
-        return ResponseEntity.accepted().body(phoneVerification.create(
-                UUID.fromString(principal.getName()), http.getRemoteAddr()));
-    }
-
-    @PostMapping("/me/phone-verifications/{challengeId}/resend")
-    ResponseEntity<Map<String, Object>> resendPhoneVerification(Authentication principal,
-            @PathVariable UUID challengeId, HttpServletRequest http) {
-        return ResponseEntity.accepted().body(phoneVerification.resend(
-                UUID.fromString(principal.getName()), challengeId, http.getRemoteAddr()));
-    }
-
-    @PostMapping("/me/phone-verifications/{challengeId}/verify")
-    Map<String, Object> verifyPhone(Authentication principal, @PathVariable UUID challengeId,
-            @RequestBody OtpVerifyRequest request) {
-        return phoneVerification.verify(UUID.fromString(principal.getName()), challengeId, request.code());
     }
 
     @PostMapping("/me/email-verifications")
