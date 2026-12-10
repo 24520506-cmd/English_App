@@ -2,12 +2,9 @@ package com.englishapp.server.content;
 
 import com.englishapp.server.auth.ApiFailure;
 import io.swagger.v3.oas.annotations.Operation;
-import java.nio.file.Files;
-import java.nio.file.Path;
+import java.net.URI;
 import java.util.Map;
 import java.util.UUID;
-import org.springframework.beans.factory.annotation.Value;
-import org.springframework.core.io.FileSystemResource;
 import org.springframework.core.io.Resource;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
@@ -29,11 +26,10 @@ import tools.jackson.databind.ObjectMapper;
 @RequestMapping("/api/v1/me")
 public class ReviewController {
     private final ReviewService review;
-    private final Path dataRoot;
+    private final ContentMediaStorage media;
     private final ObjectMapper json;
-    public ReviewController(ReviewService review, ObjectMapper json, @Value("${app.content.data-dir:}") String dataDir) {
-        this.review = review; this.json = json;
-        this.dataRoot = dataDir == null || dataDir.isBlank() ? null : Path.of(dataDir).toAbsolutePath().normalize();
+    public ReviewController(ReviewService review, ObjectMapper json, ContentMediaStorage media) {
+        this.review = review; this.json = json; this.media = media;
     }
 
     public record DraftRequest(JsonNode answer) { }
@@ -62,10 +58,11 @@ public class ReviewController {
     @Operation(summary = "Stream audio for an owned review snapshot, including hidden lessons")
     ResponseEntity<Resource> audio(Authentication principal, @PathVariable UUID reviewAttemptId) {
         String relative = review.audioRelativePath(learnerId(principal), reviewAttemptId);
-        if (dataRoot == null) throw notFound();
-        Path file = dataRoot.resolve(relative).normalize();
-        if (!file.startsWith(dataRoot) || !Files.isRegularFile(file)) throw notFound();
-        return ResponseEntity.ok().contentType(MediaType.parseMediaType("audio/wav")).body(new FileSystemResource(file));
+        String cdn = media.cdnUrl(relative);
+        if (cdn != null) return ResponseEntity.status(HttpStatus.FOUND).location(URI.create(cdn)).build();
+        Resource resource = media.resource(relative);
+        if (resource == null) throw notFound();
+        return ResponseEntity.ok().contentType(MediaType.parseMediaType("audio/wav")).body(resource);
     }
 
     @PutMapping("/reviews/attempts/{reviewAttemptId}/drafts/{kind}/{itemId}")
@@ -95,8 +92,8 @@ public class ReviewController {
     @Operation(summary = "Read paged review history")
     Map<String, Object> history(Authentication principal, @RequestParam(defaultValue = "0") int page,
             @RequestParam(defaultValue = "50") int size) {
-        if (page < 0 || size < 1 || size > 100) throw validation();
-        return review.history(learnerId(principal), page, size);
+        PageWindow window = PageWindow.of(page, size);
+        return review.history(learnerId(principal), window.page(), window.size());
     }
 
     @GetMapping("/review-reminders")

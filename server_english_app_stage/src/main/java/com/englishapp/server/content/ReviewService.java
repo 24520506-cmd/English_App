@@ -76,7 +76,7 @@ public class ReviewService {
                             + "AND due_local_date=(now() AT TIME ZONE timezone_snapshot)::date ORDER BY milestone_day LIMIT 1",
                     (rs, row) -> rs.getObject(1, UUID.class), sourceAttemptId);
             reviewId = db.queryForObject("INSERT INTO review_attempt(user_id,source_attempt_id,lesson_version,lesson_snapshot,selected_prompt_id,milestone_id) "
-                            + "VALUES (?,?,?,?,?,?) RETURNING review_attempt_id", UUID.class,
+                            + "VALUES (?,?,?,?::jsonb,?,?) RETURNING review_attempt_id", UUID.class,
                     userId, sourceAttemptId, source.version(), source.snapshot(), promptId, active.isEmpty() ? null : active.getFirst());
         }
         return reviewAttempt(userId, reviewId);
@@ -198,7 +198,7 @@ public class ReviewService {
                         + "r.status,r.started_at,r.completed_at,s.response_body::text,lc.title FROM review_attempt r "
                         + "JOIN learning_attempt a ON a.attempt_id=r.source_attempt_id JOIN lesson_content lc ON lc.content_id=a.content_id "
                         + "LEFT JOIN review_submission s ON s.review_attempt_id=r.review_attempt_id WHERE r.user_id=? "
-                        + "ORDER BY r.started_at DESC LIMIT ? OFFSET ?", (rs, row) -> {
+                        + "ORDER BY r.started_at DESC,r.review_attempt_id DESC LIMIT ? OFFSET ?", (rs, row) -> {
                     Map<String, Object> item = new LinkedHashMap<>();
                     item.put("review_attempt_id", rs.getObject(1).toString()); item.put("source_attempt_id", rs.getObject(2).toString());
                     item.put("lesson_version", rs.getInt(3)); item.put("prompt_id", rs.getString(4));
@@ -207,8 +207,10 @@ public class ReviewService {
                     item.put("result", rs.getString(8) == null ? null : read(rs.getString(8)));
                     item.put("lesson_title", rs.getString(9)); return item;
                 }, userId, size, (long) page * size);
-        Integer total = db.queryForObject("SELECT count(*) FROM review_attempt WHERE user_id=?", Integer.class, userId);
-        return Map.of("items", items, "page", page, "size", size, "total", total == null ? 0 : total);
+        Long total = db.queryForObject("SELECT count(*) FROM review_attempt WHERE user_id=?", Long.class, userId);
+        long count = total == null ? 0 : total;
+        return Map.of("items", items, "page", page, "size", size, "total", count,
+                "pagination", new PageWindow(page, size, (long) page * size).metadata(count));
     }
 
     @Transactional

@@ -21,6 +21,6 @@ aggregated across content versions sharing the same `lesson_id`.
 
 Preferred topics only change display order. Learners can still discover lessons
 under unselected topics and can request a different active band at any time.
-The existing `GET /api/v1/lessons` and lesson detail/audio routes remain
-available for compatibility; the new `/me/catalog` route adds personalized
-ordering and learner progress.
+The existing `GET /api/v1/lessons` and lesson detail/audio routes also require
+a learner bearer token; they return published content without personalized
+progress. The `/me/catalog` route adds preferred ordering and learner progress.

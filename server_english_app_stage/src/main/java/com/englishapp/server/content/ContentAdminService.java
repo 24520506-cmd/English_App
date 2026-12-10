@@ -1,8 +1,8 @@
 package com.englishapp.server.content;
 
 import com.englishapp.server.auth.ApiFailure;
-import java.nio.charset.StandardCharsets;
 import java.nio.file.Path;
+import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
@@ -13,10 +13,11 @@ import java.util.Set;
 import java.util.UUID;
 import java.util.regex.Pattern;
 import org.springframework.http.HttpStatus;
+import org.springframework.core.io.Resource;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-import org.springframework.web.multipart.MultipartFile;
+import org.springframework.transaction.support.TransactionTemplate;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.ObjectMapper;
 import tools.jackson.databind.node.ArrayNode;
@@ -27,10 +28,11 @@ public class ContentAdminService {
     private final JdbcTemplate db;
     private final ObjectMapper json;
     private final ContentMediaStorage media;
-    private final TtsProvider tts;
+    private final TransactionTemplate transactions;
 
-    public ContentAdminService(JdbcTemplate db, ObjectMapper json, ContentMediaStorage media, TtsProvider tts) {
-        this.db = db; this.json = json; this.media = media; this.tts = tts;
+    public ContentAdminService(JdbcTemplate db, ObjectMapper json, ContentMediaStorage media,
+            TransactionTemplate transactions) {
+        this.db = db; this.json = json; this.media = media; this.transactions = transactions;
     }
 
     public Map<String, Object> topics() {
@@ -100,9 +102,9 @@ public class ContentAdminService {
         return topics();
     }
 
-    public Map<String, Object> lessons(String status) {
+    public Map<String, Object> lessons(String status, PageWindow window) {
         List<Map<String, Object>> items = db.query("SELECT content_id,admin_entry_id,lesson_id,version,title,band_id,topic_id,status,updated_at "
-                        + "FROM lesson_content WHERE (?::varchar IS NULL OR status=?::varchar) ORDER BY updated_at DESC,title",
+                        + "FROM lesson_content WHERE (?::varchar IS NULL OR status=?::varchar) ORDER BY updated_at DESC,title,content_id LIMIT ? OFFSET ?",
                 (rs, row) -> {
                     Map<String, Object> item = new LinkedHashMap<>();
                     item.put("content_id", rs.getObject(1).toString());
@@ -110,8 +112,11 @@ public class ContentAdminService {
                     item.put("lesson_id", rs.getString(3)); item.put("version", rs.getInt(4)); item.put("title", rs.getString(5));
                     item.put("band_id", rs.getString(6)); item.put("topic_id", rs.getString(7)); item.put("status", rs.getString(8));
                     item.put("updated_at", rs.getTimestamp(9).toInstant().toString()); return item;
-                }, status, status);
-        return Map.of("lessons", items);
+                }, status, status, window.size(), window.offset());
+        Long total = db.queryForObject("SELECT count(*) FROM lesson_content WHERE (?::varchar IS NULL OR status=?::varchar)",
+                Long.class, status, status);
+        Map<String, Object> response = new LinkedHashMap<>(); response.put("lessons", items);
+        response.put("pagination", window.metadata(total == null ? 0 : total)); return response;
     }
 
     @Transactional
@@ -223,72 +228,66 @@ public class ContentAdminService {
         return Map.of("content_id", contentId.toString(), "status", "revoked", "reason", cleanReason, "affected_learners", affected);
     }
 
-    public Map<String, Object> events(UUID entryId) {
+    public Map<String, Object> events(UUID entryId, PageWindow window) {
         List<Map<String, Object>> items = db.query("SELECT content_id,action,actor_id,reason,details::text,created_at "
-                        + "FROM content_admin_event WHERE entry_id=? ORDER BY created_at DESC", (rs, row) -> {
+                        + "FROM content_admin_event WHERE entry_id=? ORDER BY created_at DESC,event_id DESC LIMIT ? OFFSET ?", (rs, row) -> {
                     Map<String, Object> item = new LinkedHashMap<>();
                     item.put("content_id", rs.getObject(1) == null ? "" : rs.getObject(1).toString());
                     item.put("action", rs.getString(2)); item.put("actor_id", rs.getObject(3).toString());
                     item.put("reason", rs.getString(4)); item.put("details", read(rs.getString(5)));
                     item.put("created_at", rs.getTimestamp(6).toInstant().toString()); return item;
-                }, entryId);
-        return Map.of("events", items);
+                }, entryId, window.size(), window.offset());
+        Long total = db.queryForObject("SELECT count(*) FROM content_admin_event WHERE entry_id=?", Long.class, entryId);
+        Map<String, Object> response = new LinkedHashMap<>(); response.put("events", items);
+        response.put("pagination", window.metadata(total == null ? 0 : total)); return response;
     }
 
-    public Map<String, Object> topicEvents(String topicId) {
+    public Map<String, Object> topicEvents(String topicId, PageWindow window) {
         String id = topicId(topicId);
         List<Map<String, Object>> items = db.query("SELECT action,actor_id,reason,details::text,created_at "
-                        + "FROM content_admin_event WHERE topic_id=? ORDER BY created_at DESC", (rs, row) -> {
+                        + "FROM content_admin_event WHERE topic_id=? ORDER BY created_at DESC,event_id DESC LIMIT ? OFFSET ?", (rs, row) -> {
                     Map<String, Object> item = new LinkedHashMap<>(); item.put("action", rs.getString(1));
                     item.put("actor_id", rs.getObject(2).toString()); item.put("reason", rs.getString(3));
                     item.put("details", read(rs.getString(4))); item.put("created_at", rs.getTimestamp(5).toInstant().toString());
                     return item;
-                }, id);
-        return Map.of("events", items);
+                }, id, window.size(), window.offset());
+        Long total = db.queryForObject("SELECT count(*) FROM content_admin_event WHERE topic_id=?", Long.class, id);
+        Map<String, Object> response = new LinkedHashMap<>(); response.put("events", items);
+        response.put("pagination", window.metadata(total == null ? 0 : total)); return response;
     }
 
-    @Transactional
-    public Map<String, Object> uploadAudio(UUID actor, UUID contentId, String assetId, MultipartFile file) {
+    public Map<String, Object> processAudioUpload(UUID actor, UUID contentId, String assetId, Path stagedFile) {
         LessonRow row = draft(contentId);
         ObjectNode lesson = object(read(row.payload()));
-        ObjectNode asset = referencedAsset(lesson, assetId);
-        ContentMediaStorage.StoredMedia stored = media.save(row.entryId(), row.version(), file);
-        updateAsset(asset, stored, "upload", null, null, actor);
-        String listenId = lesson.path("listening").path("audio_asset_id").asString("");
-        String listeningPath = listenId.equals(assetId) ? stored.relativePath() : row.audioPath();
-        db.update("UPDATE lesson_content SET payload=?::jsonb,audio_relative_path=?,updated_at=now() WHERE content_id=?",
-                lesson.toString(), listeningPath, contentId);
-        event("lesson", null, row.entryId(), contentId, "media_uploaded", actor, null,
-                Map.of("asset_id", assetId, "sha256", stored.sha256(), "duration_seconds", stored.durationSeconds()));
-        return Map.of("content_id", contentId.toString(), "asset_id", assetId, "file_name", stored.relativePath(),
-                "duration_seconds", stored.durationSeconds(), "sample_rate_hz", stored.sampleRateHz(),
-                "sha256", stored.sha256(), "approval_status", "pending");
+        referencedAsset(lesson, assetId);
+        ContentMediaStorage.StoredMedia stored = media.save(row.entryId(), row.version(), stagedFile);
+        try {
+            return transactions.execute(status -> {
+                LessonRow current = draft(contentId);
+                if (!row.entryId().equals(current.entryId()) || row.version() != current.version())
+                    throw conflict("AUDIO_UPLOAD_STALE", "Bản nháp đã thay đổi trong khi xử lý audio.");
+                ObjectNode currentLesson = object(read(current.payload()));
+                ObjectNode asset = referencedAsset(currentLesson, assetId);
+                updateAsset(asset, stored, "upload", null, null, actor);
+                String listeningPath = currentLesson.path("listening").path("audio_asset_id").asString("").equals(assetId)
+                        ? stored.relativePath() : current.audioPath();
+                db.update("UPDATE lesson_content SET payload=?::jsonb,audio_relative_path=?,updated_at=now() WHERE content_id=?",
+                        currentLesson.toString(), listeningPath, contentId);
+                event("lesson", null, current.entryId(), contentId, "media_uploaded", actor, null,
+                        Map.of("asset_id", assetId, "sha256", stored.sha256(), "duration_seconds", stored.durationSeconds()));
+                return Map.of("content_id", contentId.toString(), "asset_id", assetId, "file_name", stored.relativePath(),
+                        "duration_seconds", stored.durationSeconds(), "sample_rate_hz", stored.sampleRateHz(),
+                        "sha256", stored.sha256(), "approval_status", "pending");
+            });
+        } catch (RuntimeException failure) {
+            media.delete(stored.relativePath());
+            throw failure;
+        }
     }
 
-    @Transactional
-    public Map<String, Object> generateTts(UUID actor, UUID contentId, String assetId, String text, String voice) {
+    public void ensureAudioUploadTarget(UUID contentId, String assetId) {
         LessonRow row = draft(contentId);
-        if (!tts.isConfigured()) throw new ApiFailure("TTS_NOT_CONFIGURED", HttpStatus.SERVICE_UNAVAILABLE,
-                "Nhà cung cấp TTS chưa được cấu hình.");
-        if (text == null || text.isBlank() || text.length() > 20000) throw validation("Văn bản TTS bắt buộc và tối đa 20000 ký tự.");
-        String cleanVoice = voice == null || voice.isBlank() ? "default" : required(voice, 80, "voice");
-        ObjectNode lesson = object(read(row.payload()));
-        ObjectNode asset = referencedAsset(lesson, assetId);
-        byte[] wav;
-        try { wav = tts.synthesizeWav(text, cleanVoice); }
-        catch (ApiFailure failure) { throw failure; }
-        catch (Exception failure) { throw new ApiFailure("TTS_GENERATION_FAILED", HttpStatus.BAD_GATEWAY, "Không tạo được audio TTS."); }
-        ContentMediaStorage.StoredMedia stored = media.save(row.entryId(), row.version(), wav);
-        updateAsset(asset, stored, "tts", text, cleanVoice, actor);
-        String listeningPath = lesson.path("listening").path("audio_asset_id").asString("").equals(assetId)
-                ? stored.relativePath() : row.audioPath();
-        db.update("UPDATE lesson_content SET payload=?::jsonb,audio_relative_path=?,updated_at=now() WHERE content_id=?",
-                lesson.toString(), listeningPath, contentId);
-        event("lesson", null, row.entryId(), contentId, "media_generated", actor, null,
-                Map.of("asset_id", assetId, "voice", cleanVoice, "sha256", stored.sha256(), "duration_seconds", stored.durationSeconds()));
-        return Map.of("content_id", contentId.toString(), "asset_id", assetId, "file_name", stored.relativePath(),
-                "source_text", text, "voice", cleanVoice, "duration_seconds", stored.durationSeconds(),
-                "sample_rate_hz", stored.sampleRateHz(), "sha256", stored.sha256(), "approval_status", "pending");
+        referencedAsset(object(read(row.payload())), assetId);
     }
 
     @Transactional
@@ -299,9 +298,8 @@ public class ContentAdminService {
         String relative = asset.path("file_name").asString("");
         if (lesson.path("listening").path("audio_asset_id").asString("").equals(assetId) && row.audioPath() != null)
             relative = row.audioPath();
-        Path path = media.resolve(relative);
-        if (path == null) throw conflict("AUDIO_NOT_AVAILABLE", "Tệp audio chưa tải lên hoặc không phát được.");
-        ContentMediaStorage.WavInfo info = media.inspect(path);
+        if (!media.exists(relative)) throw conflict("AUDIO_NOT_AVAILABLE", "Tệp audio chưa tải lên hoặc không phát được.");
+        ContentMediaStorage.WavInfo info = media.inspect(relative);
         asset.put("duration_seconds", info.durationSeconds()); asset.put("sample_rate_hz", info.sampleRateHz());
         asset.put("approval_status", "approved"); asset.put("status", "approved");
         asset.put("reviewed_by", actor.toString()); asset.put("reviewed_at", java.time.Instant.now().toString());
@@ -312,16 +310,16 @@ public class ContentAdminService {
                 "duration_seconds", info.durationSeconds(), "sample_rate_hz", info.sampleRateHz());
     }
 
-    public Path previewAudio(UUID actor, UUID contentId, String assetId) {
+    public Resource previewAudio(UUID actor, UUID contentId, String assetId) {
         LessonRow row = row(contentId);
         ObjectNode lesson = object(read(row.payload()));
         ObjectNode asset = referencedAsset(lesson, assetId);
         String relative = asset.path("file_name").asString("");
         if (lesson.path("listening").path("audio_asset_id").asString("").equals(assetId) && row.audioPath() != null)
             relative = row.audioPath();
-        Path file = media.resolve(relative);
-        if (file == null) throw notFound();
-        return file;
+        Resource resource = media.resource(relative);
+        if (resource == null) throw notFound();
+        return resource;
     }
 
     private Map<String, Object> validateLesson(JsonNode lesson, String listeningPath) {
@@ -416,9 +414,8 @@ public class ContentAdminService {
         if (!"approved".equalsIgnoreCase(status)) add(errors, field, "Admin phải nghe và duyệt audio trước khi xuất bản.");
         String path = listeningPath != null && assetId.equals(lesson.path("listening").path("audio_asset_id").asString(""))
                 ? listeningPath : asset.path("file_name").asString("");
-        Path file = media.resolve(path);
-        if (file == null) { add(errors, field, "Tệp audio không tồn tại hoặc không truy cập được."); return; }
-        try { if (media.inspect(file).durationSeconds() <= 0) add(errors, field, "Audio phải có thời lượng lớn hơn 0."); }
+        if (!media.exists(path)) { add(errors, field, "Tệp audio không tồn tại hoặc không truy cập được."); return; }
+        try { if (media.inspect(path).durationSeconds() <= 0) add(errors, field, "Audio phải có thời lượng lớn hơn 0."); }
         catch (RuntimeException invalid) { add(errors, field, "Audio WAV không giải mã được."); }
     }
 
@@ -427,7 +424,7 @@ public class ContentAdminService {
         JsonNode asset = findAsset(lesson, assetId);
         String relative = path == null ? "" : path;
         if ((relative.isBlank()) && asset != null) relative = asset.path("file_name").asString("");
-        return media.resolve(relative) != null;
+        return media.exists(relative);
     }
 
     private static void warnMissingTranscriptTargets(List<String> warnings, JsonNode lesson) {

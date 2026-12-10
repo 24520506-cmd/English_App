@@ -131,7 +131,7 @@ public class LearningService {
         if (expectedAsset.isBlank() || !expectedAsset.equals(audioAssetId)) throw validation("Mã audio không thuộc bài học.");
         if (durationMs <= 0) throw new ApiFailure("LESSON_CONTENT_INCOMPLETE", HttpStatus.CONFLICT,
                 "Bài học chưa có thời lượng audio được duyệt.");
-        if (playedMs < durationMs) throw validation("Cần phát hết audio trước khi nộp bài nghe.");
+        if (playedMs < durationMs) throw validation("Chỉ xác nhận hoàn thành khi audio đã phát hết.");
         db.update("INSERT INTO learning_audio_completion(attempt_id,audio_asset_id,reported_played_ms) VALUES (?,?,?) "
                         + "ON CONFLICT(attempt_id) DO UPDATE SET audio_asset_id=EXCLUDED.audio_asset_id, "
                         + "reported_played_ms=GREATEST(learning_audio_completion.reported_played_ms,EXCLUDED.reported_played_ms)",
@@ -153,8 +153,6 @@ public class LearningService {
         previous = replay(attemptId, "listening", key, hash);
         if (previous != null) return previous;
         if (!vocabularyComplete(attemptId, lesson)) throw validation("Hoàn thành phần từ vựng trước khi nộp bài nghe.");
-        Boolean played = db.queryForObject("SELECT EXISTS(SELECT 1 FROM learning_audio_completion WHERE attempt_id=?)", Boolean.class, attemptId);
-        if (!Boolean.TRUE.equals(played)) throw validation("Cần xác nhận đã phát hết audio trước khi nộp.");
         ensureAttemptOpen(attemptId);
         JsonNode questions = lesson.path("listening").path("questions");
         JsonNode answers = request;
@@ -342,7 +340,7 @@ public class LearningService {
                         + "COALESCE((SELECT s.response_body->>'accuracy' FROM learning_submission s WHERE s.attempt_id=la.attempt_id AND s.kind='listening' ORDER BY (s.response_body->>'accuracy')::numeric DESC,s.created_at LIMIT 1),'') AS best_listening_accuracy, "
                         + "COALESCE((SELECT s.response_body->>'feedback_status' FROM learning_submission s WHERE s.attempt_id=la.attempt_id AND s.kind='writing' LIMIT 1),'') AS writing_feedback_status "
                         + "FROM learning_attempt la JOIN lesson_content lc ON lc.content_id=la.content_id "
-                        + "WHERE la.user_id=? ORDER BY la.started_at DESC LIMIT ? OFFSET ?",
+                        + "WHERE la.user_id=? ORDER BY la.started_at DESC,la.attempt_id DESC LIMIT ? OFFSET ?",
                 (rs, n) -> {
                     Map<String, Object> item = new LinkedHashMap<>();
                     item.put("attempt_id", rs.getObject("attempt_id").toString());

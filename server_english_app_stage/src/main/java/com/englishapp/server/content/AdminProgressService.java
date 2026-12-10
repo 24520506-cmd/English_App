@@ -15,12 +15,12 @@ public class AdminProgressService {
     private final JdbcTemplate db;
     public AdminProgressService(JdbcTemplate db) { this.db = db; }
 
-    public Map<String, Object> reports(String status) {
+    public Map<String, Object> reports(String status, PageWindow window) {
         if (status != null && !List.of("open", "hidden", "dismissed").contains(status)) throw invalid("status không hợp lệ.");
         List<Map<String, Object>> items = db.query("SELECT r.report_id,r.profile_id,r.reporter_user_id,r.reported_name,r.reason,"
                 + "r.details,r.status,r.reviewed_by,r.reviewed_at,r.review_note,r.created_at,p.public_alias,p.hidden_by_admin "
                 + "FROM public_name_report r JOIN public_ranking_profile p ON p.profile_id=r.profile_id "
-                + "WHERE (?::varchar IS NULL OR r.status=?::varchar) ORDER BY r.created_at LIMIT 500", (rs, row) -> {
+                + "WHERE (?::varchar IS NULL OR r.status=?::varchar) ORDER BY r.created_at,r.report_id LIMIT ? OFFSET ?", (rs, row) -> {
                     Map<String, Object> item = new LinkedHashMap<>(); item.put("report_id", rs.getObject(1).toString());
                     item.put("public_profile_id", rs.getObject(2).toString()); item.put("reporter_user_id", rs.getObject(3).toString());
                     item.put("reported_name", rs.getString(4)); item.put("reason", rs.getString(5)); item.put("details", rs.getString(6));
@@ -28,8 +28,13 @@ public class AdminProgressService {
                     item.put("reviewed_at", rs.getTimestamp(9) == null ? null : rs.getTimestamp(9).toInstant().toString());
                     item.put("review_note", rs.getString(10)); item.put("created_at", rs.getTimestamp(11).toInstant().toString());
                     item.put("public_alias", rs.getString(12)); item.put("hidden_by_admin", rs.getBoolean(13)); return item;
-                }, status, status);
-        return Map.of("reports", items);
+                }, status, status, window.size(), window.offset());
+        Long total = db.queryForObject("SELECT count(*) FROM public_name_report r "
+                        + "WHERE (?::varchar IS NULL OR r.status=?::varchar)", Long.class, status, status);
+        Map<String, Object> response = new LinkedHashMap<>();
+        response.put("reports", items);
+        response.put("pagination", window.metadata(total == null ? 0 : total));
+        return response;
     }
 
     @Transactional

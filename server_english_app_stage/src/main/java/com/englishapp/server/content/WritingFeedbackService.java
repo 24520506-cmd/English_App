@@ -99,15 +99,16 @@ public class WritingFeedbackService {
 
     public Map<String, Object> getFeedback(UUID userId, UUID attemptId) {
         ensureOwner(userId, attemptId);
-        List<Map<String, Object>> jobs = db.query("SELECT job_kind,prompt_id,version,generation,status,response_body::text,retry_after_at,last_error_code "
+        List<Map<String, Object>> jobs = db.query("SELECT job_id,job_kind,prompt_id,version,generation,status,response_body::text,retry_after_at,last_error_code "
                         + "FROM writing_feedback_job WHERE attempt_id=? ORDER BY created_at,job_id",
                 (rs, row) -> {
                     Map<String, Object> item = new LinkedHashMap<>();
-                    item.put("job_kind", rs.getString(1)); item.put("prompt_id", rs.getString(2));
-                    item.put("version", rs.getInt(3)); item.put("generation", rs.getInt(4)); item.put("status", rs.getString(5));
-                    item.put("feedback", rs.getString(6) == null ? null : read(rs.getString(6)));
-                    item.put("retry_after_at", rs.getTimestamp(7) == null ? null : rs.getTimestamp(7).toInstant().toString());
-                    item.put("error_code", rs.getString(8));
+                    item.put("job_id", rs.getObject(1, UUID.class).toString());
+                    item.put("job_kind", rs.getString(2)); item.put("prompt_id", rs.getString(3));
+                    item.put("version", rs.getInt(4)); item.put("generation", rs.getInt(5)); item.put("status", rs.getString(6));
+                    item.put("feedback", rs.getString(7) == null ? null : read(rs.getString(7)));
+                    item.put("retry_after_at", rs.getTimestamp(8) == null ? null : rs.getTimestamp(8).toInstant().toString());
+                    item.put("error_code", rs.getString(9));
                     return item;
                 }, attemptId);
         List<Map<String, Object>> revisions = db.query("SELECT prompt_id,version,learner_text,created_at FROM writing_feedback_revision "

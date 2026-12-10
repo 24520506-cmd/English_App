@@ -1,6 +1,6 @@
 # English App backend
 
-Java 21, Spring Boot 4.1.2, PostgreSQL, Flyway, and Spring Security are configured. The User API includes registration, authentication/session management, profile/preferences, email OTP password recovery, Gmail contact verification through Google OAuth, and Google account linking. Phone is not an active account or recovery feature. Admin endpoints and lesson APIs remain separate slices.
+Java 21, Spring Boot 4.1.2, PostgreSQL, Flyway, and Spring Security are configured. The User API includes registration, authentication/session management, profile/preferences, email OTP password recovery, and Gmail contact verification. Google account linking is not supported. Phone is not an active account or recovery feature. Admin endpoints and lesson APIs remain separate slices.
 
 Run `mvn test` for unit tests. To also run HTTP and database integration tests, provide a disposable PostgreSQL database with `TEST_DATABASE_URL=jdbc:postgresql://host:port/database`, plus `TEST_DATABASE_USER` and `TEST_DATABASE_PASSWORD` if different from the defaults, then run `mvn test`. Flyway applies migrations to that test database. The integration tests are skipped when `TEST_DATABASE_URL` is absent.
 
@@ -41,15 +41,15 @@ Topic catalog and learner endpoints are:
 - `GET /api/v1/bands` (public; returns band IDs from imported lessons, with labels in display order)
 - `GET /api/v1/lessons?band=...&topic=...`
 - `GET /api/v1/me/catalog?band=...&topic=...` (learner bearer; prioritized topics and per-lesson learner status)
-- `GET /api/v1/lessons/{content_id}`
-- `GET /api/v1/lessons/{content_id}/audio`
-- `GET /api/v1/lessons/{content_id}/audio-assets/{asset_id}`
-- `GET /api/v1/me/lessons/{content_id}/progress` (learner bearer token; returns both stage flags)
-- `PUT /api/v1/me/lessons/{content_id}/progress/{stage_id}` with `{ "completed": true }`; `stage_id` is `stage_1` or `stage_2`
+- `GET /api/v1/lessons/{lessonId}`
+- `GET /api/v1/lessons/{lessonId}/audio`
+- `GET /api/v1/lessons/{lessonId}/audio-assets/{asset_id}`
+- `GET /api/v1/me/lessons/{lessonId}/progress` (learner bearer token; returns both stage flags)
+- `PUT /api/v1/me/lessons/{lessonId}/progress/{stage_id}` with `{ "completed": true }`; `stage_id` is `stage_1` or `stage_2`
 - Learning attempts, vocabulary/listening/writing submissions, history, auth rules, response shapes, and Android integration notes are documented in [`LEARNING_API_CONTRACT.md`](LEARNING_API_CONTRACT.md).
 - Personalized catalog filters and response fields are documented in [`CATALOG_API_CONTRACT.md`](CATALOG_API_CONTRACT.md).
 - Writing feedback jobs/corrections, review milestones/sessions, and reminder endpoints are covered in the same contract; configure the AI and push gateway variables in `.env` to enable external delivery.
-- Admin content routes and payload rules are covered in [`CONTENT_ADMIN_API_CONTRACT.md`](CONTENT_ADMIN_API_CONTRACT.md); access requires an authenticated account with the `admin` role. Configure `CONTENT_ADMIN_MEDIA_DIR` and `HOST_ADMIN_MEDIA_DIR` for admin WAV storage. TTS is optional and uses `TTS_ENDPOINT` plus `TTS_API_KEY`; provider requests ask for JSON input and a WAV response.
+- Admin content routes and payload rules are covered in [`CONTENT_ADMIN_API_CONTRACT.md`](CONTENT_ADMIN_API_CONTRACT.md); access requires an authenticated account with the `admin` role. Configure `CONTENT_ADMIN_MEDIA_DIR` and `HOST_ADMIN_MEDIA_DIR` for admin WAV staging and storage. Audio uploads return a job ID while WAV validation and storage run in the background.
 - Progress summaries, streak/points, ranking, public names and admin moderation/anomaly routes are covered in [`PROGRESS_API_CONTRACT.md`](PROGRESS_API_CONTRACT.md).
 
 For a VPS, install Docker Engine with the Compose plugin, clone the repository,
@@ -108,23 +108,21 @@ five-minute, one-use `reset_grant`, which can only call
 sessions. Unsupported recovery channels return the same generic response and do
 not create or deliver a challenge.
 
-## Contact changes and Google OAuth
+## Contact changes
 
 Email changes currently accept Gmail addresses only. Start one with
-`POST /api/v1/me/contact-changes` using `kind: "email"`, `new_value`, and
-`current_password`; pass its returned
-`change_id` and `current_password` to `POST /api/v1/me/google-link/start` to get
-the Google authorization URL. Google's verified address must exactly match
-the pending candidate. The callback then commits the contact change and
-revokes all sessions.
+`POST /api/v1/me/contacts/changes` using `kind: "email"`, `new_value`, and
+`current_password`. The server sends an OTP to the candidate email and returns
+a `change_id`; resend or verify the code through the corresponding
+`/api/v1/me/contacts/changes/{changeId}/...` routes. A successful verification
+commits the contact change and revokes all sessions.
 
-Configure these deployment variables for Google OAuth:
+## Account deletion
 
-- `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` from the Google OAuth client.
-- `GOOGLE_CALLBACK_URI`, an HTTPS redirect URI registered for that client.
-- `GOOGLE_MOBILE_RETURN_URI`, the app link/scheme opened after callback.
-- `GOOGLE_PKCE_ENCRYPTION_KEY`, a Base64-encoded random 32-byte AES key for
-  encrypting PKCE verifiers stored temporarily in PostgreSQL.
-
-Google OAuth remains unavailable until all variables are set. Do not commit
-provider secrets or encryption keys.
+Learners can delete their account from the app with `DELETE /api/v1/me` and a
+current-password confirmation in the JSON body. The public web deletion page is
+`/delete-account.html`; host the API over HTTPS before linking to it. Deletion
+removes the public ranking profile, learning/review history, saved answers,
+contact and session data, and clears account PII. A disabled pseudonymous
+account row remains for referential integrity; its username and password hash
+are replaced and it cannot sign in.

@@ -14,17 +14,18 @@ import org.springframework.transaction.annotation.Transactional;
 public class EmailVerificationService {
     private final JdbcTemplate db;
     private final OtpProof proof;
-    private final EmailOtpSender sender;
+    private final EmailOtpOutbox outbox;
     private final int ipHourLimit;
 
-    EmailVerificationService(JdbcTemplate db, OtpProof proof, EmailOtpSender sender,
+    EmailVerificationService(JdbcTemplate db, OtpProof proof, EmailOtpOutbox outbox,
             @Value("${app.otp.ip-hour-limit:20}") int ipHourLimit) {
         this.db = db;
         this.proof = proof;
-        this.sender = sender;
+        this.outbox = outbox;
         this.ipHourLimit = ipHourLimit;
     }
 
+    @Transactional(noRollbackFor = ApiFailure.class)
     public Map<String, Object> create(UUID userId, String ip) {
         String email = currentEmail(userId);
         UUID challenge = UUID.randomUUID();
@@ -42,18 +43,22 @@ public class EmailVerificationService {
             db.update("UPDATE otp_challenge SET invalidated_at=now() WHERE challenge_id=?", challenge);
             throw failure;
         }
-        deliver(challenge, email, code);
+        outbox.enqueue(challenge, email, code, "email_verification");
         return Map.of("challenge_id", challenge.toString(), "masked_email", mask(email),
                 "resend_after_at", now.plusSeconds(60).toString());
     }
 
+    @Transactional
     public Map<String, Object> resend(UUID userId, UUID challenge, String ip) {
         String email = currentEmail(userId);
         String code = proof.newCode();
-        Boolean accepted = db.queryForObject("SELECT resend_user_otp(?,?,?,?,?)", Boolean.class,
-                challenge, userId, proof.hash(challenge.toString(), code), ip, ipHourLimit);
+        Boolean accepted = db.queryForObject("SELECT CASE WHEN EXISTS (SELECT 1 FROM otp_challenge "
+                        + "WHERE challenge_id=? AND user_id=? AND purpose='email_verification' AND contact_value=?) "
+                        + "THEN resend_user_otp(?,?,?,?::inet,?) ELSE false END",
+                Boolean.class, challenge, userId, email, challenge, userId,
+                proof.hash(challenge.toString(), code), ip, ipHourLimit);
         if (!Boolean.TRUE.equals(accepted)) throw limited();
-        deliver(challenge, email, code);
+        outbox.enqueue(challenge, email, code, "email_verification");
         return Map.of("challenge_id", challenge.toString(), "masked_email", mask(email),
                 "resend_after_at", Instant.now().plusSeconds(60).toString());
     }
@@ -72,20 +77,6 @@ public class EmailVerificationService {
         Boolean accepted = db.queryForObject("SELECT reserve_otp_send(?,?,'email',?,'gmail',?::inet,?)",
                 Boolean.class, challenge, userId, email, ip, ipHourLimit);
         if (!Boolean.TRUE.equals(accepted)) throw limited();
-    }
-
-    private void deliver(UUID challenge, String email, String code) {
-        try {
-            sender.send(email, code);
-            db.update("UPDATE otp_send_attempt SET delivery_state='sent' WHERE challenge_id=? "
-                    + "AND delivery_state='reserved'", challenge);
-        } catch (RuntimeException failure) {
-            db.update("UPDATE otp_send_attempt SET delivery_state='failed' WHERE challenge_id=? "
-                    + "AND delivery_state='reserved'", challenge);
-            db.update("UPDATE otp_challenge SET invalidated_at=now() WHERE challenge_id=?", challenge);
-            throw new ApiFailure("OTP_DELIVERY_FAILED", HttpStatus.SERVICE_UNAVAILABLE,
-                    "Không thể gửi mã qua Gmail. Vui lòng thử lại sau.");
-        }
     }
 
     private String currentEmail(UUID userId) {

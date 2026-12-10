@@ -12,7 +12,7 @@ ID. Admin routes require a bearer token with role `admin`.
 | `GET /api/v1/me/ranking?period=week&page=0&size=50` | Return `week`, `month`, or `all_time` ranking, ordered by awarded points; tied scores share a rank. Week/month boundaries are fixed to `Asia/Ho_Chi_Minh`; a user's first-listening accuracy appears separately and does not affect ranking. Page size is 1–100. |
 | `GET /api/v1/me/public-name` | Return random stable alias, custom public name if set, moderation visibility and next permitted change time. |
 | `PUT /api/v1/me/public-name` | Set or clear `{ "display_name":"..." }`. Names are 2–30 characters after whitespace normalization and cannot include markup, control characters, email, phone, or an active admin-blocked term. Initial custom naming is unrestricted; later changes are limited to one per 720 hours. A cooldown returns `429 PUBLIC_NAME_CHANGE_COOLDOWN` and `error.next_change_at`. Admin-hidden names stay hidden after learner edits. |
-| `POST /api/v1/me/public-name/reports` | Body `{ "public_profile_id":"...", "reason":"inappropriate|impersonation|personal_information|other", "details":"..." }`; creates at most one open report per reporter/profile and snapshots the displayed name. |
+| `POST /api/v1/me/public-name/reports` | Body `{ "public_profile_id":"...", "reason":"inappropriate|impersonation|personal_information|other", "details":"..." }`; blocks self-reports, returns an existing open report for duplicate submissions, snapshots the displayed name, and allows up to five new reports per hour. |
 
 ## Admin routes (`/api/v1/admin/progress`)
 

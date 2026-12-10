@@ -8,7 +8,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 import java.util.regex.Pattern;
-import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Service;
@@ -17,6 +16,7 @@ import org.springframework.transaction.annotation.Transactional;
 @Service
 public class PublicNameService {
     private static final Duration RENAME_INTERVAL = Duration.ofHours(720);
+    private static final int REPORT_HOURLY_LIMIT = 5;
     private static final Pattern EMAIL = Pattern.compile("(?i)(?<![\\w.+-])[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}(?![\\w.-])");
     private static final Pattern PHONE = Pattern.compile("(?<!\\w)(?:\\+?\\d[\\d\\s().-]{6,}\\d)(?!\\w)");
     private final JdbcTemplate db;
@@ -59,13 +59,20 @@ public class PublicNameService {
         if (reason == null || !List.of("inappropriate", "impersonation", "personal_information", "other").contains(reason))
             throw invalid("Chọn một lý do báo cáo hợp lệ.");
         if (details != null && details.length() > 500) throw invalid("Chi tiết tối đa 500 ký tự.");
-        ReportTarget target = db.query("SELECT user_id,COALESCE(display_name,public_alias) FROM public_ranking_profile WHERE profile_id=?",
+        ReportTarget target = db.query("SELECT profile.user_id, CASE WHEN profile.hidden_by_admin THEN profile.public_alias ELSE account.username END " +
+                        "FROM public_ranking_profile profile JOIN app_user account ON account.user_id=profile.user_id WHERE profile.profile_id=?",
                 (rs, row) -> new ReportTarget(rs.getObject(1, UUID.class), rs.getString(2)), profileId)
                 .stream().findFirst().orElseThrow(PublicNameService::notFound);
         if (target.userId().equals(reporter)) throw invalid("Không thể báo cáo tên công khai của chính bạn.");
+        db.queryForObject("SELECT user_id FROM app_user WHERE user_id=? FOR UPDATE", UUID.class, reporter);
         UUID open = db.query("SELECT report_id FROM public_name_report WHERE profile_id=? AND reporter_user_id=? AND status='open'",
                 (rs, row) -> rs.getObject(1, UUID.class), profileId, reporter).stream().findFirst().orElse(null);
         if (open != null) return Map.of("report_id", open.toString(), "status", "open", "created", false);
+        Integer recentReports = db.queryForObject("SELECT count(*) FROM public_name_report "
+                + "WHERE reporter_user_id=? AND created_at>=now()-interval '1 hour'", Integer.class, reporter);
+        if (recentReports != null && recentReports >= REPORT_HOURLY_LIMIT)
+            throw new ApiFailure("PUBLIC_NAME_REPORT_RATE_LIMITED", HttpStatus.TOO_MANY_REQUESTS,
+                    "Đã đạt giới hạn báo cáo tên công khai trong giờ vừa qua.");
         List<UUID> inserted = db.query("INSERT INTO public_name_report(profile_id,reporter_user_id,reported_name,reason,details) "
                         + "VALUES (?,?,?,?,?) ON CONFLICT(profile_id,reporter_user_id) WHERE status='open' DO NOTHING RETURNING report_id",
                 (rs, row) -> rs.getObject(1, UUID.class), profileId, reporter, target.reportedName(), reason, clean(details));

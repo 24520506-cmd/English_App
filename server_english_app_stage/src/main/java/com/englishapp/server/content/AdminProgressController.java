@@ -16,7 +16,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/api/v1/admin/progress")
+@RequestMapping({"/api/v1/admin/progress", "/api/v1/admin/public-names"})
 public class AdminProgressController {
     private final AdminProgressService service;
     public AdminProgressController(AdminProgressService service) { this.service = service; }
@@ -26,8 +26,10 @@ public class AdminProgressController {
     public record BlockedTermRequest(String term) { }
 
     @GetMapping("/name-reports")
-    Map<String, Object> reports(Authentication auth, @RequestParam(defaultValue = "open") String status) {
-        adminId(auth); return service.reports(status.equals("all") ? null : status);
+    Map<String, Object> reports(Authentication auth, @RequestParam(defaultValue = "open") String status,
+            @RequestParam(defaultValue = "0") int page, @RequestParam(defaultValue = "50") int size) {
+        adminId(auth); PageWindow window = PageWindow.of(page, size);
+        return service.reports(status.equals("all") ? null : status, window);
     }
 
     @PostMapping("/name-reports/{reportId}/resolve")

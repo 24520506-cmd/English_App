@@ -15,13 +15,23 @@ final class EmailOtpSender {
         this.from = from;
     }
 
-    void send(String email, String code) {
+    void sendQueued(String email, String code, String purpose) {
+        String subject = switch (purpose) {
+            case "email_verification" -> "xác thực email";
+            case "password_reset" -> "khôi phục mật khẩu";
+            case "contact_change" -> "đổi Gmail";
+            default -> throw new IllegalArgumentException("Unsupported email OTP purpose");
+        };
+        send(email, code, subject);
+    }
+
+    private void send(String email, String code, String purpose) {
         if (from.isBlank()) throw new IllegalStateException("Gmail delivery is not configured");
         SimpleMailMessage message = new SimpleMailMessage();
         message.setFrom(from);
         message.setTo(email);
-        message.setSubject("English App - Mã xác thực email");
-        message.setText("Mã xác thực English App của bạn là: " + code
+        message.setSubject("English App - Mã " + purpose);
+        message.setText("Mã " + purpose + " English App của bạn là: " + code
                 + "\n\nMã có hiệu lực trong 5 phút. Không chia sẻ mã này với người khác.");
         mail.send(message);
     }

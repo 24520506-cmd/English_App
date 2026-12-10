@@ -33,7 +33,12 @@ app_user (user_id PK)
   └── idempotency_receipt (user_id, endpoint, idempotency_key PK)
 ```
 
-Email remains an active account contact on `app_user`; phone columns are legacy schema retained for existing data and are no longer read or written by the application. An email candidate lives separately until proof succeeds. Verified emails have a shared `verified_contact_claim` registry synchronized with Google identity by triggers. Unverified emails may be shared and recovery must disambiguate by login identifier. Google `sub` is globally unique. The existing service creates learners only; admin provisioning is operational.
+Email remains an active account contact on `app_user`; phone columns are legacy schema retained for existing data and are no longer read or written by the application. An email candidate lives separately until OTP proof succeeds. Verified emails have a shared `verified_contact_claim` registry; old Google identity tables and triggers remain in migration history, but Google account linking is not supported by the application. Unverified emails may be shared and recovery must disambiguate by login identifier. The existing service creates learners only; admin provisioning is operational.
+
+Learner deletion clears account PII and learner-owned history, removes the public
+ranking profile, revokes sessions, and leaves a disabled pseudonymous `app_user`
+row for foreign-key and audit references. This database design document predates
+the deletion behavior; aggregate-only analytics are not retained separately.
 
 ## Transaction and security protocol
 

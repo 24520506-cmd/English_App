@@ -1,6 +1,8 @@
 package com.englishapp.server.content;
 
 import com.englishapp.server.auth.ApiFailure;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Component;
 import tools.jackson.databind.JsonNode;
@@ -8,6 +10,8 @@ import tools.jackson.databind.ObjectMapper;
 
 @Component
 public class WritingFeedbackWorker {
+    private static final Logger log = LoggerFactory.getLogger(WritingFeedbackWorker.class);
+
     private final WritingFeedbackService feedback;
     private final AiFeedbackProvider provider;
     private final ObjectMapper json;
@@ -26,10 +30,18 @@ public class WritingFeedbackWorker {
             JsonNode result = provider.review(masked);
             feedback.saveSuccess(job, result);
         } catch (Exception failure) {
-            String code = failure instanceof ApiFailure apiFailure && "AI_SCHEMA_INVALID".equals(apiFailure.code())
-                    || "AI_SCHEMA_INVALID".equals(failure.getMessage())
-                    ? "invalid_schema" : "provider_error";
-            feedback.saveFailure(job, code);
+            if (failure instanceof HttpAiFeedbackProvider.ProviderHttpException providerFailure) {
+                String code = providerFailure.errorCode();
+                log.warn("Writing feedback AI provider HTTP error: job_id={} code={} message={}",
+                        job.jobId(), code, providerFailure.providerMessage());
+                feedback.saveFailure(job, code);
+            } else {
+                String code = failure instanceof ApiFailure apiFailure && "AI_SCHEMA_INVALID".equals(apiFailure.code())
+                        || "AI_SCHEMA_INVALID".equals(failure.getMessage()) ? "invalid_schema" : "provider_error";
+                log.warn("Writing feedback provider error: job_id={} code={} exception={}",
+                        job.jobId(), code, failure.getClass().getSimpleName());
+                feedback.saveFailure(job, code);
+            }
         }
     }
 }

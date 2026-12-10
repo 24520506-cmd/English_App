@@ -139,24 +139,34 @@ public class ProgressService {
                 + "WHERE e.event_type='lesson_completed' AND e.awarded_at>=? AND e.awarded_at<? GROUP BY e.user_id), "
                 + "ranked AS (SELECT row_number() OVER(ORDER BY score.points DESC,profile.profile_id) AS row_num, "
                 + "rank() OVER(ORDER BY score.points DESC) AS rank,score.user_id,profile.profile_id,profile.public_alias, "
-                + "profile.display_name,profile.hidden_by_admin,score.points,accuracy.correct,accuracy.total "
+                + "account.username,"
+                + "profile.hidden_by_admin,score.points,accuracy.correct,accuracy.total "
                 + "FROM score JOIN public_ranking_profile profile ON profile.user_id=score.user_id "
+                + "JOIN app_user account ON account.user_id=score.user_id AND account.status='active' "
                 + "LEFT JOIN accuracy ON accuracy.user_id=score.user_id) "
                 + "SELECT * FROM ranked WHERE row_num>? AND row_num<=? OR user_id=? ORDER BY row_num";
-        int first = page * size;
+        long first = (long) page * size;
         List<Map<String, Object>> rows = db.query(query, (rs, row) -> {
             Map<String, Object> item = new LinkedHashMap<>(); item.put("rank", rs.getLong("rank"));
             item.put("public_profile_id", rs.getObject("profile_id").toString());
-            item.put("name", rs.getBoolean("hidden_by_admin") || rs.getString("display_name") == null
-                    ? rs.getString("public_alias") : rs.getString("display_name"));
+            String name = rs.getBoolean("hidden_by_admin") ? rs.getString("public_alias")
+                    : rs.getString("username");
+            item.put("name", name);
             item.put("points", rs.getInt("points"));
             int total = rs.getInt("total"); item.put("first_listening_accuracy", total == 0 ? null
                     : Math.round(rs.getInt("correct") * 10000.0 / total) / 100.0);
             item.put("is_me", userId.equals(rs.getObject("user_id", UUID.class))); return item;
         }, java.sql.Timestamp.from(from.toInstant()), java.sql.Timestamp.from(until.toInstant()),
                 java.sql.Timestamp.from(from.toInstant()), java.sql.Timestamp.from(until.toInstant()), first, first + size, userId);
+        Long total = db.queryForObject("SELECT count(*) FROM (SELECT l.user_id FROM activity_point_ledger l "
+                        + "JOIN public_ranking_profile p ON p.user_id=l.user_id "
+                        + "JOIN app_user u ON u.user_id=l.user_id AND u.status='active' "
+                        + "WHERE l.awarded_at>=? AND l.awarded_at<? GROUP BY l.user_id HAVING sum(l.awarded_points)>0) ranked",
+                Long.class, java.sql.Timestamp.from(from.toInstant()), java.sql.Timestamp.from(until.toInstant()));
+        long totalElements = total == null ? 0 : total;
         return Map.of("period", period, "timezone_id", VIETNAM.getId(), "period_start", from.toInstant().toString(),
-                "period_end", until.toInstant().toString(), "items", rows, "page", page, "size", size);
+                "period_end", until.toInstant().toString(), "items", rows, "page", page, "size", size,
+                "pagination", new PageWindow(page, size, (long) page * size).metadata(totalElements));
     }
 
     @Transactional

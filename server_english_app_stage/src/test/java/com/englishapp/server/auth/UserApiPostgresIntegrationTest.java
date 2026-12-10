@@ -21,6 +21,7 @@ import org.springframework.boot.test.web.server.LocalServerPort;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
+import org.springframework.test.context.bean.override.mockito.MockitoBean;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -29,6 +30,7 @@ import static org.junit.jupiter.api.Assertions.*;
 class UserApiPostgresIntegrationTest {
     @DynamicPropertySource
     static void database(DynamicPropertyRegistry registry) {
+        registry.add("app.otp.hmac-secret", () -> "test-only-gmail-change-secret-value");
         registry.add("spring.datasource.url", () -> System.getenv("TEST_DATABASE_URL"));
         registry.add("spring.datasource.username", () -> System.getenv().getOrDefault("TEST_DATABASE_USER", "english_app"));
         registry.add("spring.datasource.password", () -> System.getenv().getOrDefault("TEST_DATABASE_PASSWORD", ""));
@@ -36,6 +38,7 @@ class UserApiPostgresIntegrationTest {
 
     @LocalServerPort int port;
     @Autowired JdbcTemplate db;
+    @MockitoBean EmailOtpSender mail;
     private final HttpClient http = HttpClient.newHttpClient();
 
     @BeforeEach void resetLoopbackLoginRateLimit() {
@@ -79,6 +82,81 @@ class UserApiPostgresIntegrationTest {
         return request("POST", "/auth/login", null, "{\"username\":\"" + username
                 + "\",\"password\":\"Password123!\",\"device_label\":\"" + device
                 + "\",\"platform\":\"android\"}");
+    }
+
+    @Test void accountDeletionAnonymizesAccountAndRevokesAccess() throws Exception {
+        String username = register();
+        String access = JsonPath.read(login(username, "delete-account").body(), "$.access_token");
+        UUID userId = db.queryForObject("SELECT user_id FROM app_user WHERE username=?", UUID.class, username);
+
+        var deleted = request("DELETE", "/me", access, "{\"current_password\":\"Password123!\"}");
+        assertEquals(204, deleted.statusCode(), deleted.body());
+        assertEquals("disabled", db.queryForObject("SELECT status FROM app_user WHERE user_id=?", String.class, userId));
+        assertNull(db.queryForObject("SELECT email FROM app_user WHERE user_id=?", String.class, userId));
+        assertNull(db.queryForObject("SELECT display_name FROM app_user WHERE user_id=?", String.class, userId));
+        assertEquals(0, db.queryForObject("SELECT count(*) FROM public_ranking_profile WHERE user_id=?", Integer.class, userId));
+        assertEquals(0, db.queryForObject("SELECT count(*) FROM user_session WHERE user_id=? AND revoked_at IS NULL", Integer.class, userId));
+        assertEquals(401, request("GET", "/me", access, null).statusCode());
+    }
+
+    @Test void gmailChangeUsesItsOwnCodeAndRevokesAllSessions() throws Exception {
+        String username = register();
+        String token = JsonPath.read(login(username, "deviceA").body(), "$.access_token");
+        String second = JsonPath.read(login(username, "deviceB").body(), "$.access_token");
+        UUID userId = UUID.fromString(JsonPath.read(request("GET", "/me", token, null).body(), "$.user_id"));
+        String oldEmail = username + "@gmail.com";
+        String newEmail = username + ".new@gmail.com";
+        db.update("UPDATE app_user SET email=? WHERE user_id=?", oldEmail, userId);
+        var codes = new java.util.concurrent.CopyOnWriteArrayList<String>();
+        org.mockito.Mockito.doAnswer(invocation -> {
+            codes.add(invocation.getArgument(1, String.class));
+            return null;
+        }).when(mail).sendQueued(org.mockito.ArgumentMatchers.eq(newEmail),
+            org.mockito.ArgumentMatchers.anyString(), org.mockito.ArgumentMatchers.eq("contact_change"));
+
+        var started = request("POST", "/me/contact-changes", token, """
+            {"kind":"email","new_value":"%s","current_password":"Password123!"}
+            """.formatted(newEmail));
+        assertEquals(202, started.statusCode(), started.body());
+        assertEquals("email_otp", JsonPath.read(started.body(), "$.verification_method"));
+        org.mockito.Mockito.verify(mail, org.mockito.Mockito.timeout(5000).times(1)).sendQueued(
+                org.mockito.ArgumentMatchers.eq(newEmail), org.mockito.ArgumentMatchers.anyString(),
+                org.mockito.ArgumentMatchers.eq("contact_change"));
+        assertEquals(1, codes.size());
+        String changeId = JsonPath.read(started.body(), "$.change_id");
+        String path = "/me/contact-changes/" + changeId;
+        assertEquals(oldEmail, db.queryForObject("SELECT email FROM app_user WHERE user_id=?", String.class, userId));
+        assertEquals(400, request("POST", path + "/verify", second,
+            codeBody(codes.getFirst())).statusCode());
+        assertEquals(429, request("POST", path + "/resend", token, null).statusCode());
+        UUID challengeId = db.queryForObject("SELECT challenge_id FROM otp_challenge WHERE change_id=?",
+            UUID.class, UUID.fromString(changeId));
+        assertEquals(400, request("POST", "/me/email-verifications/" + challengeId + "/verify", token,
+            codeBody(codes.getFirst())).statusCode());
+        db.update("UPDATE otp_send_attempt SET attempted_at=now()-interval '61 seconds' WHERE challenge_id=?",
+            challengeId);
+        assertEquals(429, request("POST", "/me/email-verifications/" + challengeId + "/resend", token, null).statusCode());
+        assertEquals(202, request("POST", path + "/resend", token, null).statusCode());
+        org.mockito.Mockito.verify(mail, org.mockito.Mockito.timeout(5000).times(2)).sendQueued(
+                org.mockito.ArgumentMatchers.eq(newEmail), org.mockito.ArgumentMatchers.anyString(),
+                org.mockito.ArgumentMatchers.eq("contact_change"));
+        assertEquals(2, codes.size());
+        assertNotEquals(codes.getFirst(), codes.getLast());
+        assertEquals(400, request("POST", path + "/verify", token, codeBody(codes.getFirst())).statusCode());
+        assertEquals(200, request("POST", path + "/verify", token, codeBody(codes.getLast())).statusCode());
+        assertEquals(newEmail, db.queryForObject("SELECT email FROM app_user WHERE user_id=?", String.class, userId));
+        assertNotNull(db.queryForObject("SELECT email_verified_at FROM app_user WHERE user_id=?",
+            java.sql.Timestamp.class, userId));
+        assertEquals(401, request("GET", "/me", token, null).statusCode());
+        assertEquals(401, request("GET", "/me", second, null).statusCode());
+        String fresh = JsonPath.read(login(username, "deviceC").body(), "$.access_token");
+        assertEquals(400, request("POST", path + "/verify", fresh, codeBody(codes.getLast())).statusCode());
+    }
+
+    private static String codeBody(String code) {
+        return """
+            {"code":"%s"}
+            """.formatted(code);
     }
 
     @Test void profileUpdatePersistsAndRejectsContactPatch() throws Exception {

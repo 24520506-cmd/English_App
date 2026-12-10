@@ -20,16 +20,16 @@ class PasswordRecoveryService {
     private final JdbcTemplate db;
     private final OtpProof proof;
     private final PasswordEncoder passwords;
-    private final EmailOtpSender emailSender;
+    private final EmailOtpOutbox emailOutbox;
     private final int ipHourLimit;
 
     PasswordRecoveryService(JdbcTemplate db, OtpProof proof, PasswordEncoder passwords,
-            EmailOtpSender emailSender,
+            EmailOtpOutbox emailOutbox,
             @Value("${app.otp.ip-hour-limit:20}") int ipHourLimit) {
         this.db = db;
         this.proof = proof;
         this.passwords = passwords;
-        this.emailSender = emailSender;
+        this.emailOutbox = emailOutbox;
         this.ipHourLimit = ipHourLimit;
     }
 
@@ -62,7 +62,7 @@ class PasswordRecoveryService {
                 proof.hash(challengeId.toString(), code), Timestamp.from(now), Timestamp.from(now.plusSeconds(300)));
         Boolean reserved = db.queryForObject("SELECT reserve_otp_send(?,?,?,?,?,?::inet,?)", Boolean.class,
                 challengeId, userId, "email", contact, "gmail", ip, ipHourLimit);
-        if (Boolean.TRUE.equals(reserved)) deliver(challengeId, contact, code);
+        if (Boolean.TRUE.equals(reserved)) emailOutbox.enqueue(challengeId, contact, code, "password_reset");
         else invalidate(challengeId);
         return generic(challengeId);
     }
@@ -81,7 +81,7 @@ class PasswordRecoveryService {
                     challengeId, challenge.userId(), proof.hash(challengeId.toString(), code), ip, ipHourLimit);
             if (Boolean.TRUE.equals(accepted) && "gmail".equals(challenge.channel())
                     && "email".equals(challenge.kind()))
-                deliver(challengeId, challenge.contact(), code);
+                emailOutbox.enqueue(challengeId, challenge.contact(), code, "password_reset");
         }
         return generic(challengeId == null ? UUID.randomUUID() : challengeId);
     }
@@ -119,19 +119,6 @@ class PasswordRecoveryService {
         if (!Boolean.TRUE.equals(completed))
             throw new ApiFailure("RESET_GRANT_INVALID", HttpStatus.BAD_REQUEST,
                     "Yêu cầu đặt lại mật khẩu không hợp lệ hoặc đã hết hạn.");
-    }
-
-    private void deliver(UUID challengeId, String contact, String code) {
-        try {
-            emailSender.send(contact, code);
-            db.update("UPDATE otp_send_attempt SET delivery_state='sent' WHERE send_id=(SELECT send_id "
-                    + "FROM otp_send_attempt WHERE challenge_id=? AND delivery_state='reserved' "
-                    + "ORDER BY attempted_at DESC LIMIT 1)", challengeId);
-        } catch (RuntimeException failure) {
-            db.update("UPDATE otp_send_attempt SET delivery_state='failed' WHERE challenge_id=? "
-                    + "AND delivery_state='reserved'", challengeId);
-            invalidate(challengeId);
-        }
     }
 
     private void invalidate(UUID challengeId) {

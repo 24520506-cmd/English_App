@@ -26,12 +26,14 @@ public class LessonContentImporter implements ApplicationRunner {
     private static final Logger log = LoggerFactory.getLogger(LessonContentImporter.class);
     private final JdbcTemplate db;
     private final ObjectMapper json;
+    private final ContentMediaStorage media;
     private final String configuredDataDir;
 
     public LessonContentImporter(JdbcTemplate db, ObjectMapper json,
-            @Value("${app.content.data-dir:}") String configuredDataDir) {
+            ContentMediaStorage media, @Value("${app.content.data-dir:}") String configuredDataDir) {
         this.db = db;
         this.json = json;
+        this.media = media;
         this.configuredDataDir = configuredDataDir;
     }
 
@@ -77,7 +79,15 @@ public class LessonContentImporter implements ApplicationRunner {
         if (bandId == null || bandId.isBlank()) bandId = toBandId(band);
         String sourceKey = root.relativize(file).toString().replace('\\', '/');
         String audioPath = findAudio(root, file.getParent());
-        if (audioPath != null) applyListeningAudioDuration(payload, root.resolve(audioPath));
+        if (audioPath != null) {
+            Path audioFile = root.resolve(audioPath);
+            applyListeningAudioDuration(payload, audioFile);
+            if (media.usesObjectStorage()) {
+                String objectPath = media.importDatasetAudio(audioFile, audioPath);
+                externalizeAudioAssetPaths(payload, audioFile.getFileName().toString(), objectPath);
+                audioPath = objectPath;
+            }
+        }
         UUID id = UUID.nameUUIDFromBytes(sourceKey.getBytes(StandardCharsets.UTF_8));
         db.update("INSERT INTO lesson_content(content_id,source_key,lesson_id,version,title,band,band_id,topic,topic_id,status,"
                         + "payload,audio_relative_path,payload_checksum_sha256) VALUES (?,?,?,?,?,?,?,?,?,?,?::jsonb,?,?) "
@@ -88,6 +98,11 @@ public class LessonContentImporter implements ApplicationRunner {
                         + "payload_checksum_sha256=EXCLUDED.payload_checksum_sha256,updated_at=now()",
                 id, sourceKey, lessonId, version, title, band, bandId, topic, topicId, status, payload.toString(), audioPath,
                 TokenCodec.sha256(new String(raw, StandardCharsets.UTF_8)));
+        if (audioPath != null && audioPath.startsWith("@s3/")) {
+            db.update("UPDATE learning_attempt SET audio_relative_path_snapshot=? WHERE content_id=?", audioPath, id);
+            db.update("UPDATE review_attempt r SET audio_relative_path_snapshot=? FROM learning_attempt a "
+                    + "WHERE r.source_attempt_id=a.attempt_id AND a.content_id=?", audioPath, id);
+        }
         syncTopic(topicId, topicLabel);
         syncBand(bandId, band);
     }
@@ -154,6 +169,20 @@ public class LessonContentImporter implements ApplicationRunner {
                     .filter(path -> path.getFileName().toString().toLowerCase().endsWith(".wav"))
                     .sorted().map(root::relativize).map(Path::toString).map(path -> path.replace('\\', '/'))
                     .findFirst().orElse(null);
+        }
+    }
+
+    private static void externalizeAudioAssetPaths(JsonNode payload, String localName, String objectPath) {
+        if (!(payload instanceof ObjectNode lesson) || !lesson.path("audio_assets").isArray()) return;
+        for (JsonNode node : lesson.path("audio_assets")) {
+            if (!(node instanceof ObjectNode asset)) continue;
+            for (String field : List.of("file_url", "file_name")) {
+                String value = text(asset, field);
+                if (value == null || value.isBlank()) continue;
+                try {
+                    if (Path.of(value).getFileName().toString().equals(localName)) asset.put(field, objectPath);
+                } catch (RuntimeException ignored) { }
+            }
         }
     }
 

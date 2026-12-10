@@ -24,7 +24,9 @@ public class CatalogController {
     @GetMapping
     @Operation(summary = "List published lessons with learner progress and preferred topics first")
     Map<String, Object> catalog(Authentication principal, @RequestParam(required = false) String band,
-            @RequestParam(required = false) String topic) {
+            @RequestParam(required = false) String topic, @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "50") int size) {
+        PageWindow window = PageWindow.of(page, size);
         UUID userId = learnerId(principal);
         String preferredBand = db.query("SELECT p.band FROM learner_preferences p JOIN onboarding_band b "
                         + "ON b.band_id=p.band AND b.active=true WHERE p.user_id=?",
@@ -61,7 +63,7 @@ public class CatalogController {
                         + "ORDER BY CASE WHEN EXISTS (SELECT 1 FROM learner_preference_topic preferred "
                         + "WHERE preferred.user_id=? AND preferred.topic_id=lc.topic_id) THEN 0 ELSE 1 END,"
                         + "COALESCE((SELECT position FROM learner_preference_topic preferred WHERE preferred.user_id=? "
-                        + "AND preferred.topic_id=lc.topic_id),32767),b.sort_order,t.sort_order,lc.title,lc.lesson_id",
+                        + "AND preferred.topic_id=lc.topic_id),32767),b.sort_order,t.sort_order,lc.title,lc.lesson_id,lc.content_id LIMIT ? OFFSET ?",
                 (rs, row) -> {
                     Map<String, Object> item = new LinkedHashMap<>(); item.put("content_id", rs.getObject("content_id").toString());
                     item.put("lesson_id", rs.getString("lesson_id")); item.put("version", rs.getInt("version"));
@@ -74,11 +76,20 @@ public class CatalogController {
                     Timestamp last = rs.getTimestamp("last_activity_at"), done = rs.getTimestamp("completed_at");
                     item.put("last_activity_at", last == null ? null : last.toInstant().toString());
                     item.put("completed_at", done == null ? null : done.toInstant().toString()); return item;
-                }, userId, effectiveBand, effectiveBand, effectiveBand, clean(topic), clean(topic), clean(topic), userId, userId);
+                }, userId, effectiveBand, effectiveBand, effectiveBand, clean(topic), clean(topic), clean(topic), userId, userId,
+                window.size(), window.offset());
+        Long total = db.queryForObject("SELECT count(*) FROM lesson_content lc "
+                        + "JOIN onboarding_topic t ON t.topic_id=lc.topic_id AND t.active=true "
+                        + "JOIN onboarding_band b ON b.band_id=lc.band_id AND b.active=true "
+                        + "WHERE lc.status='published' AND (?::varchar IS NULL OR lc.band_id=? OR lower(b.label)=lower(?)) "
+                        + "AND (?::varchar IS NULL OR lc.topic_id=? OR lower(t.label)=lower(?))", Long.class,
+                effectiveBand, effectiveBand, effectiveBand, clean(topic), clean(topic), clean(topic));
         Map<String, Object> filters = new LinkedHashMap<>(); filters.put("band", effectiveBand); filters.put("topic", clean(topic));
         Map<String, Object> response = new LinkedHashMap<>(); response.put("lessons", lessons);
         response.put("topics", topics); response.put("bands", bands); response.put("preferred_topic_ids", preferredTopics);
-        response.put("filters", filters); return response;
+        response.put("filters", filters);
+        response.put("pagination", window.metadata(total == null ? 0 : total));
+        return response;
     }
 
     private static String clean(String value) { return value == null || value.isBlank() ? null : value.trim(); }
