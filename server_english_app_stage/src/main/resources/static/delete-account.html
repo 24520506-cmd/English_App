@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Delete your English App account</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.55 system-ui, sans-serif; color: #172033; background: #f4f6fb; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+    main { width: min(100%, 480px); box-sizing: border-box; padding: 32px; background: white; border: 1px solid #dfe4ee; border-radius: 16px; box-shadow: 0 12px 40px #17203312; }
+    h1 { margin: 0 0 12px; font-size: 1.6rem; line-height: 1.2; }
+    p { color: #4a556b; }
+    label { display: block; margin: 20px 0 6px; font-weight: 650; }
+    input[type=text], input[type=password] { width: 100%; box-sizing: border-box; border: 1px solid #aeb8ca; border-radius: 8px; padding: 12px; font: inherit; }
+    input:focus-visible, button:focus-visible { outline: 3px solid #7898ff; outline-offset: 2px; }
+    .confirm { display: flex; gap: 10px; align-items: flex-start; margin: 18px 0; }
+    .confirm input { margin-top: 6px; }
+    button { border: 0; border-radius: 8px; padding: 12px 16px; background: #b42318; color: white; font: inherit; font-weight: 700; cursor: pointer; }
+    button:disabled { opacity: .55; cursor: wait; }
+    #message { min-height: 1.5em; margin-top: 16px; }
+    #message[role=alert] { color: #a32118; }
+    .note { border-left: 3px solid #7898ff; padding-left: 12px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Delete your English App account</h1>
+  <p>Deletion is permanent. Your account details, public ranking profile, learning history, review history, saved answers, and active sessions will be removed. A pseudonymous disabled account record may remain to preserve database integrity and audit references.</p>
+  <p class="note">If you want to keep your account, close this page without submitting.</p>
+  <form id="delete-form">
+    <label for="username">Username</label>
+    <input id="username" name="username" autocomplete="username" required>
+    <label for="password">Current password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <label class="confirm"><input id="confirm" type="checkbox" required><span>I understand that account deletion cannot be undone.</span></label>
+    <button id="submit" type="submit">Delete account</button>
+  </form>
+  <p id="message" aria-live="polite"></p>
+</main>
+<script>
+  const form = document.querySelector('#delete-form');
+  const button = document.querySelector('#submit');
+  const message = document.querySelector('#message');
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    button.disabled = true;
+    message.removeAttribute('role');
+    message.textContent = 'Processing…';
+    const username = document.querySelector('#username').value.trim();
+    const password = document.querySelector('#password').value;
+    let accessToken;
+    try {
+      const login = await fetch('/api/v1/auth/login', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ username, password, device_label: 'account-deletion-web', platform: 'web' })
+      });
+      if (!login.ok) throw new Error('Login failed. Check your username and password, then try again.');
+      accessToken = (await login.json()).access_token;
+      const deletion = await fetch('/api/v1/me', {
+        method: 'DELETE',
+        headers: { 'Authorization': `Bearer ${accessToken}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ current_password: password })
+      });
+      if (deletion.status !== 204) {
+        const body = await deletion.json().catch(() => null);
+        throw new Error(body?.error?.message || 'The account could not be deleted.');
+      }
+      form.hidden = true;
+      message.textContent = 'Your account and associated personal data have been deleted.';
+    } catch (error) {
+      if (accessToken) fetch('/api/v1/auth/logout', { method: 'POST', headers: { 'Authorization': `Bearer ${accessToken}` } }).catch(() => {});
+      message.setAttribute('role', 'alert');
+      message.textContent = error.message;
+      button.disabled = false;
+    } finally {
+      document.querySelector('#password').value = '';
+    }
+  });
+</script>
+</body>
+</html>

@@ -15,23 +15,21 @@ import org.springframework.transaction.annotation.Transactional;
 @Service
 class PasswordRecoveryService {
     private static final String GENERIC_MESSAGE =
-            "Nếu thông tin phù hợp, mã khôi phục sẽ được gửi qua kênh đã chọn";
+            "Nếu thông tin phù hợp, mã khôi phục sẽ được gửi qua email đã lưu";
 
     private final JdbcTemplate db;
     private final OtpProof proof;
     private final PasswordEncoder passwords;
-    private final EmailOtpSender emailSender;
-    private final SmsOtpSender smsSender;
+    private final EmailOtpOutbox emailOutbox;
     private final int ipHourLimit;
 
     PasswordRecoveryService(JdbcTemplate db, OtpProof proof, PasswordEncoder passwords,
-            EmailOtpSender emailSender, SmsOtpSender smsSender,
+            EmailOtpOutbox emailOutbox,
             @Value("${app.otp.ip-hour-limit:20}") int ipHourLimit) {
         this.db = db;
         this.proof = proof;
         this.passwords = passwords;
-        this.emailSender = emailSender;
-        this.smsSender = smsSender;
+        this.emailOutbox = emailOutbox;
         this.ipHourLimit = ipHourLimit;
     }
 
@@ -39,30 +37,16 @@ class PasswordRecoveryService {
     Map<String, Object> start(String channel, String loginIdentifier, String rawContact, String ip) {
         UUID challengeId = UUID.randomUUID();
         String normalizedChannel = channel == null ? "" : channel.trim().toLowerCase(Locale.ROOT);
-        String kind;
-        String storedChannel;
-        String contact;
-        if ("gmail".equals(normalizedChannel)) {
-            kind = "email";
-            storedChannel = "gmail";
-            contact = rawContact == null ? "" : rawContact.trim().toLowerCase();
-            if (!contact.matches("[^\\s@]+@[^\\s@]+\\.[^\\s@]+") || contact.length() > 320) {
-                return generic(challengeId);
-            }
-        } else if ("zalo".equals(normalizedChannel)) {
-            kind = "phone";
-            storedChannel = "sms";
-            contact = AuthService.normalizePhone(rawContact);
-            if (contact == null || !contact.matches("\\+[1-9][0-9]{8,14}")) return generic(challengeId);
-        } else {
+        if (!"gmail".equals(normalizedChannel)) return generic(challengeId);
+        String contact = rawContact == null ? "" : rawContact.trim().toLowerCase(Locale.ROOT);
+        if (!contact.matches("[^\\s@]+@[^\\s@]+\\.[^\\s@]+") || contact.length() > 320)
             return generic(challengeId);
-        }
 
         if (loginIdentifier == null || !loginIdentifier.matches("[A-Za-z0-9_]{3,30}"))
             return generic(challengeId);
         String username = loginIdentifier.toLowerCase(Locale.ROOT);
-        UUID userId = db.query("SELECT user_id FROM app_user WHERE lower(username)=? AND "
-                        + ("email".equals(kind) ? "lower(btrim(email))=?" : "phone=?"),
+        UUID userId = db.query("SELECT user_id FROM app_user WHERE lower(username)=? "
+                        + "AND lower(btrim(email))=?",
                 (rs, ignored) -> (UUID) rs.getObject(1), username, contact).stream().findFirst().orElse(null);
         if (userId == null) return generic(challengeId);
 
@@ -74,11 +58,11 @@ class PasswordRecoveryService {
         Instant now = Instant.now();
         db.update("INSERT INTO otp_challenge(challenge_id,user_id,purpose,channel,contact_kind,contact_value,"
                         + "verification_hash,issued_at,expires_at) VALUES (?,?,'password_reset',?,?,?,?,?,?)",
-                challengeId, userId, storedChannel, kind, contact,
+                challengeId, userId, "gmail", "email", contact,
                 proof.hash(challengeId.toString(), code), Timestamp.from(now), Timestamp.from(now.plusSeconds(300)));
         Boolean reserved = db.queryForObject("SELECT reserve_otp_send(?,?,?,?,?,?::inet,?)", Boolean.class,
-                challengeId, userId, kind, contact, storedChannel, ip, ipHourLimit);
-        if (Boolean.TRUE.equals(reserved)) deliver(challengeId, storedChannel, contact, code);
+                challengeId, userId, "email", contact, "gmail", ip, ipHourLimit);
+        if (Boolean.TRUE.equals(reserved)) emailOutbox.enqueue(challengeId, contact, code, "password_reset");
         else invalidate(challengeId);
         return generic(challengeId);
     }
@@ -86,7 +70,8 @@ class PasswordRecoveryService {
     @Transactional
     Map<String, Object> resend(UUID challengeId, String ip) {
         var challenge = db.query("SELECT user_id, channel, contact_kind, contact_value FROM otp_challenge "
-                        + "WHERE challenge_id=? AND purpose='password_reset'",
+                        + "WHERE challenge_id=? AND purpose='password_reset' "
+                        + "AND channel='gmail' AND contact_kind='email'",
                 (rs, ignored) -> new RecoveryChallenge((UUID) rs.getObject("user_id"),
                         rs.getString("channel"), rs.getString("contact_kind"), rs.getString("contact_value")),
                 challengeId).stream().findFirst().orElse(null);
@@ -94,7 +79,9 @@ class PasswordRecoveryService {
             String code = proof.newCode();
             Boolean accepted = db.queryForObject("SELECT resend_user_otp(?,?,?,?::inet,?)", Boolean.class,
                     challengeId, challenge.userId(), proof.hash(challengeId.toString(), code), ip, ipHourLimit);
-            if (Boolean.TRUE.equals(accepted)) deliver(challengeId, challenge.channel(), challenge.contact(), code);
+            if (Boolean.TRUE.equals(accepted) && "gmail".equals(challenge.channel())
+                    && "email".equals(challenge.kind()))
+                emailOutbox.enqueue(challengeId, challenge.contact(), code, "password_reset");
         }
         return generic(challengeId == null ? UUID.randomUUID() : challengeId);
     }
@@ -103,7 +90,8 @@ class PasswordRecoveryService {
     Map<String, Object> verify(UUID challengeId, String otp) {
         if (challengeId == null || otp == null || !otp.matches("[0-9]{6}")) throw invalidOtp();
         var challenge = db.query("SELECT user_id, channel, contact_kind, contact_value FROM otp_challenge "
-                        + "WHERE challenge_id=? AND purpose='password_reset'",
+                        + "WHERE challenge_id=? AND purpose='password_reset' "
+                        + "AND channel='gmail' AND contact_kind='email'",
                 (rs, ignored) -> new RecoveryChallenge((UUID) rs.getObject("user_id"),
                         rs.getString("channel"), rs.getString("contact_kind"), rs.getString("contact_value")),
                 challengeId).stream().findFirst().orElse(null);
@@ -131,20 +119,6 @@ class PasswordRecoveryService {
         if (!Boolean.TRUE.equals(completed))
             throw new ApiFailure("RESET_GRANT_INVALID", HttpStatus.BAD_REQUEST,
                     "Yêu cầu đặt lại mật khẩu không hợp lệ hoặc đã hết hạn.");
-    }
-
-    private void deliver(UUID challengeId, String channel, String contact, String code) {
-        try {
-            if ("gmail".equals(channel)) emailSender.send(contact, code);
-            else smsSender.send(contact, code, challengeId.toString().replace("-", ""));
-            db.update("UPDATE otp_send_attempt SET delivery_state='sent' WHERE send_id=(SELECT send_id "
-                    + "FROM otp_send_attempt WHERE challenge_id=? AND delivery_state='reserved' "
-                    + "ORDER BY attempted_at DESC LIMIT 1)", challengeId);
-        } catch (RuntimeException failure) {
-            db.update("UPDATE otp_send_attempt SET delivery_state='failed' WHERE challenge_id=? "
-                    + "AND delivery_state='reserved'", challengeId);
-            invalidate(challengeId);
-        }
     }
 
     private void invalidate(UUID challengeId) {

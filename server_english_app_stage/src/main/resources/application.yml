@@ -5,10 +5,14 @@ spring:
     password: ${DATABASE_PASSWORD:}
   flyway:
     enabled: true
+  task:
+    scheduling:
+      pool:
+        size: 4
   servlet:
     multipart:
       max-file-size: 20MB
-      max-request-size: 20MB
+      max-request-size: 21MB
   mail:
     host: smtp.gmail.com
     port: 587
@@ -18,29 +22,40 @@ spring:
       mail.smtp.auth: true
       mail.smtp.starttls.enable: true
       mail.smtp.starttls.required: true
+      mail.smtp.connectiontimeout: 10000
+      mail.smtp.timeout: 10000
+      mail.smtp.writetimeout: 10000
 server:
   port: ${PORT:8080}
 app:
   content:
     data-dir: ${CONTENT_DATA_DIR:}
+    admin-media-dir: ${CONTENT_ADMIN_MEDIA_DIR:}
+    storage-provider: ${CONTENT_STORAGE_PROVIDER:local}
+    cdn-base-url: ${CONTENT_CDN_BASE_URL:}
+    s3:
+      bucket: ${CONTENT_S3_BUCKET:}
+      region: ${CONTENT_S3_REGION:us-east-1}
+      endpoint: ${CONTENT_S3_ENDPOINT:}
+      access-key: ${CONTENT_S3_ACCESS_KEY:}
+      secret-key: ${CONTENT_S3_SECRET_KEY:}
+      path-style: ${CONTENT_S3_PATH_STYLE:true}
+  audio-upload:
+    poll-ms: ${AUDIO_UPLOAD_POLL_MS:2000}
+    max-concurrent: ${AUDIO_UPLOAD_MAX_CONCURRENT:2}
   api-logging:
     include-bodies: ${API_BODY_LOGGING:false}
   otp:
     # At least 32 random bytes. Never commit the real value.
     hmac-secret: ${OTP_HMAC_SECRET:}
     ip-hour-limit: ${OTP_IP_HOUR_LIMIT:20}
-  esms:
-    api-key: ${ESMS_API_KEY:}
-    secret-key: ${ESMS_SECRET_KEY:}
-    brandname: ${ESMS_BRANDNAME:}
-    # Must exactly match the SMS template registered with the provider/carriers.
-    content-template: ${ESMS_OTP_CONTENT_TEMPLATE:[EnglishApp] Ma xac thuc cua ban la {code}}
   mail:
     from: ${GMAIL_USERNAME:}
-  google:
-    client-id: ${GOOGLE_CLIENT_ID:}
-    client-secret: ${GOOGLE_CLIENT_SECRET:}
-    callback-uri: ${GOOGLE_CALLBACK_URI:}
-    mobile-return-uri: "${GOOGLE_MOBILE_RETURN_URI:englishapp://auth/google-link}"
-    # Base64-encoded 32-byte AES key used to encrypt PKCE verifiers at rest.
-    pkce-encryption-key: ${GOOGLE_PKCE_ENCRYPTION_KEY:}
+  feedback:
+    openrouter-model: ${OPENROUTER_MODEL:openrouter/free}
+    openrouter-api-key: ${OPENROUTER_API_KEY:}
+    poll-ms: ${AI_FEEDBACK_POLL_MS:5000}
+    daily-call-limit: ${AI_FEEDBACK_DAILY_LIMIT:30}
+  push:
+    endpoint: ${PUSH_GATEWAY_ENDPOINT:}
+    api-key: ${PUSH_GATEWAY_API_KEY:}

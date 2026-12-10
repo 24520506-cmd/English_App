@@ -1,0 +1,338 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "B1_001",
+  "version": 1,
+  "title": "Feelings & Emotions",
+  "topic": "Emotions",
+  "status": "draft",
+  "objective": "Understand and use vocabulary about feelings and emotions in everyday situations.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "feeling",
+      "description_vi": "cảm giác hoặc trạng thái cảm xúc",
+      "explanation_en": "An emotional state or reaction.",
+      "ipa": "/ˈfiːlɪŋ/",
+      "accepted_forms": [
+        "feeling",
+        "feelings"
+      ],
+      "audio_asset_id": null,
+      "example": "My feelings changed after the conversation.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How are you feeling today?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am feeling much better."
+        }
+      ],
+      "usage_situation": "Describing how your mood changes during a day"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "emotion",
+      "description_vi": "cảm xúc, chẳng hạn như vui, buồn hoặc lo lắng",
+      "explanation_en": "A feeling such as happiness, sadness, or fear.",
+      "ipa": "/ɪˈmoʊʃən/",
+      "accepted_forms": [
+        "emotion",
+        "emotions"
+      ],
+      "audio_asset_id": null,
+      "example": "It can be difficult to explain an emotion.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why did you react that way?"
+        },
+        {
+          "speaker": "B",
+          "text": "I was trying to understand my emotions."
+        }
+      ],
+      "usage_situation": "Talking about how emotions affect decisions"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "curious",
+      "description_vi": "tò mò, muốn tìm hiểu điều mới",
+      "explanation_en": "Interested in learning or knowing more.",
+      "ipa": "/ˈkjʊriəs/",
+      "accepted_forms": [
+        "curious"
+      ],
+      "audio_asset_id": null,
+      "example": "I feel curious when I learn a new skill.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why are you reading about astronomy?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am curious about how stars form."
+        }
+      ],
+      "usage_situation": "Explaining your interest in a new subject"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "jealous",
+      "description_vi": "ghen tị với thành tích hoặc điều người khác có",
+      "explanation_en": "Unhappy because someone has something you want.",
+      "ipa": "/ˈdʒeləs/",
+      "accepted_forms": [
+        "jealous"
+      ],
+      "audio_asset_id": null,
+      "example": "He felt jealous of his classmate’s success.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Are you upset about her award?"
+        },
+        {
+          "speaker": "B",
+          "text": "A little. I feel jealous, but I am happy for her too."
+        }
+      ],
+      "usage_situation": "Talking about comparing your progress with a friend"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "anxious",
+      "description_vi": "lo lắng về điều có thể xảy ra",
+      "explanation_en": "Worried or nervous about something.",
+      "ipa": "/ˈæŋkʃəs/",
+      "accepted_forms": [
+        "anxious"
+      ],
+      "audio_asset_id": null,
+      "example": "I feel anxious before an important presentation.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "You seem worried. What happened?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am anxious about tomorrow’s exam."
+        }
+      ],
+      "usage_situation": "Explaining worries before an exam"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "depressed",
+      "description_vi": "buồn bã, chán nản kéo dài; trong một số ngữ cảnh liên quan trầm cảm",
+      "explanation_en": "Very unhappy or low in mood; the word may also relate to depression.",
+      "ipa": "/dɪˈprest/",
+      "accepted_forms": [
+        "depressed"
+      ],
+      "audio_asset_id": null,
+      "example": "She felt depressed during a difficult period.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How has your friend been lately?"
+        },
+        {
+          "speaker": "B",
+          "text": "He has felt depressed and may need support."
+        }
+      ],
+      "usage_situation": "Describing a difficult emotional period with care"
+    },
+    {
+      "item_id": "VOC_007",
+      "headword": "cheerful",
+      "description_vi": "vui vẻ, lạc quan",
+      "explanation_en": "Happy and positive in mood.",
+      "ipa": "/ˈtʃɪrfəl/",
+      "accepted_forms": [
+        "cheerful"
+      ],
+      "audio_asset_id": null,
+      "example": "She sounded cheerful after hearing the news.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How was your sister today?"
+        },
+        {
+          "speaker": "B",
+          "text": "She was cheerful and excited."
+        }
+      ],
+      "usage_situation": "Describing a positive mood after good news"
+    },
+    {
+      "item_id": "VOC_008",
+      "headword": "disappointed",
+      "description_vi": "thất vọng vì kết quả không như mong đợi",
+      "explanation_en": "Unhappy because something did not happen as hoped.",
+      "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+      "accepted_forms": [
+        "disappointed"
+      ],
+      "audio_asset_id": null,
+      "example": "I felt disappointed with my exam result.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How did your presentation go?"
+        },
+        {
+          "speaker": "B",
+          "text": "I was disappointed with my grade."
+        }
+      ],
+      "usage_situation": "Explaining how you felt after an unexpected result"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_LISTEN_001",
+    "transcript": "Have you ever wondered why your feelings can change so quickly? One moment, you might feel cheerful and confident, but a few hours later, you could become anxious about something that hasn't even happened yet. Although these changes may seem confusing, they are a natural part of our emotional lives.\n\nOur emotions are often influenced by our experiences, expectations, and relationships with other people. For instance, when I start learning a new skill, I usually feel curious and motivated because I want to discover something unfamiliar. However, if I struggle to make progress while others seem to improve faster, I sometimes become jealous of their achievements.\n\nI have also experienced disappointment when things didn't turn out the way I expected. Last semester, I spent several weeks preparing for an important presentation. Unfortunately, despite all my effort, I received a lower grade than I had hoped for. At first, I felt disappointed and questioned my abilities. Eventually, I realized that one disappointing result didn't mean I was incapable of improving.\n\nSometimes, when people experience several difficult situations in a short period, they may feel depressed or lose interest in activities they normally enjoy. In such situations, talking to someone they trust and seeking support can make a difference. If these feelings continue, professional support may also be helpful.\n\nLearning to understand our feelings doesn't mean we can control every emotion. Instead, it allows us to recognize what we're experiencing and respond more thoughtfully. The more we understand ourselves, the easier it becomes to communicate with others and deal with life's challenges.",
+    "questions": [
+      {
+        "question_id": "Q001",
+        "type": "multiple_choice",
+        "question": "According to the speaker, what can influence our emotions?",
+        "options": [
+          "Only our grades",
+          "Experiences, expectations, and relationships",
+          "Only our physical environment",
+          "The time of day alone"
+        ],
+        "correct_answer": "Experiences, expectations, and relationships",
+        "explanation": "The speaker explicitly lists these three influences."
+      },
+      {
+        "question_id": "Q002",
+        "type": "multiple_choice",
+        "question": "Why does the speaker sometimes feel jealous?",
+        "options": [
+          "Others seem to improve faster",
+          "A friend refuses to help",
+          "A new skill is too easy",
+          "The speaker dislikes learning"
+        ],
+        "correct_answer": "Others seem to improve faster",
+        "explanation": "The speaker compares personal progress with other people’s achievements."
+      },
+      {
+        "question_id": "Q003",
+        "type": "multiple_choice",
+        "question": "What did the speaker learn after receiving a lower grade?",
+        "options": [
+          "Preparing is pointless",
+          "One result does not determine the ability to improve",
+          "Presentations should be avoided",
+          "Grades never matter"
+        ],
+        "correct_answer": "One result does not determine the ability to improve",
+        "explanation": "The speaker realizes that one disappointing result does not mean improvement is impossible."
+      },
+      {
+        "question_id": "Q004",
+        "type": "multiple_choice",
+        "question": "What does the speaker suggest when difficult feelings continue?",
+        "options": [
+          "Ignore them completely",
+          "Compare yourself with others",
+          "Consider professional support",
+          "Stop talking to friends"
+        ],
+        "correct_answer": "Consider professional support",
+        "explanation": "The speaker says professional support may be helpful if those feelings continue."
+      },
+      {
+        "question_id": "Q005",
+        "type": "fill_blank",
+        "sentence": "I usually feel _____ and motivated because I want to discover something unfamiliar.",
+        "correct_answer": "curious",
+        "accepted_answers": [
+          "curious"
+        ],
+        "explanation": "The word describes an interest in learning something new."
+      },
+      {
+        "question_id": "Q006",
+        "type": "fill_blank",
+        "sentence": "At first, I felt _____ and questioned my abilities.",
+        "correct_answer": "disappointed",
+        "accepted_answers": [
+          "disappointed"
+        ],
+        "explanation": "The speaker felt disappointed after a lower grade."
+      },
+      {
+        "question_id": "Q007",
+        "type": "fill_blank",
+        "sentence": "One moment, you might feel _____ and confident.",
+        "correct_answer": "cheerful",
+        "accepted_answers": [
+          "cheerful"
+        ],
+        "explanation": "The word describes a positive mood."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "WP001",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "anxious"
+      ],
+      "context": "You have an important presentation tomorrow and are worried about it.",
+      "role": "A student speaking to a classmate",
+      "communicative_goal": "Explain your worry about the presentation.",
+      "instruction": "Write one sentence to your classmate using “anxious”."
+    },
+    {
+      "prompt_id": "WP002",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "curious"
+      ],
+      "context": "Your friend has started learning a new language and asks why you want to join.",
+      "role": "A friend replying to another friend",
+      "communicative_goal": "Express interest in learning something unfamiliar.",
+      "instruction": "Write one sentence using “curious”."
+    },
+    {
+      "prompt_id": "WP003",
+      "target_item_id": "VOC_008",
+      "accepted_forms": [
+        "disappointed"
+      ],
+      "context": "You prepared carefully for an exam but received a lower score than expected.",
+      "role": "A student explaining the result to a friend",
+      "communicative_goal": "Describe how you felt about the result.",
+      "instruction": "Write one sentence using “disappointed”."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_LISTEN_001",
+      "source": "tts",
+      "source_text": "Have you ever wondered why your feelings can change so quickly? One moment, you might feel cheerful and confident, but a few hours later, you could become anxious about something that hasn't even happened yet. Although these changes may seem confusing, they are a natural part of our emotional lives.\n\nOur emotions are often influenced by our experiences, expectations, and relationships with other people. For instance, when I start learning a new skill, I usually feel curious and motivated because I want to discover something unfamiliar. However, if I struggle to make progress while others seem to improve faster, I sometimes become jealous of their achievements.\n\nI have also experienced disappointment when things didn't turn out the way I expected. Last semester, I spent several weeks preparing for an important presentation. Unfortunately, despite all my effort, I received a lower grade than I had hoped for. At first, I felt disappointed and questioned my abilities. Eventually, I realized that one disappointing result didn't mean I was incapable of improving.\n\nSometimes, when people experience several difficult situations in a short period, they may feel depressed or lose interest in activities they normally enjoy. In such situations, talking to someone they trust and seeking support can make a difference. If these feelings continue, professional support may also be helpful.\n\nLearning to understand our feelings doesn't mean we can control every emotion. Instead, it allows us to recognize what we're experiencing and respond more thoughtfully. The more we understand ourselves, the easier it becomes to communicate with others and deal with life's challenges.",
+      "voice": "af_heart",
+      "speed": 1.0,
+      "file_name": "feelings_b1.wav",
+      "file_url": null,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "duration_seconds": 91.875,
+      "review_status": "pending"
+    }
+  ],
+  "cefr_reference": "B1",
+  "band": "5.5-6.0",
+  "band_id": "5_5_6_0"
+}

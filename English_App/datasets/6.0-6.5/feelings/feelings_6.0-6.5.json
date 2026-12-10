@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "L006",
+  "version": 1,
+  "title": "Dealing with Emotional Challenges",
+  "band_id": "6_0_6_5",
+  "band": "6.0-6.5",
+  "cefr_reference": "B2",
+  "topic": "Feelings & Emotions",
+  "objective": "Understand emotional challenges, self-doubt, reassurance, and constructive coping strategies in a university experience.",
+  "status": "draft",
+  "vocabulary": [
+    {
+      "item_id": "L006_V01",
+      "headword": "frustrated",
+      "description_vi": "Bực bội, nản lòng khi kết quả không như mong đợi",
+      "explanation_en": "Feeling annoyed or discouraged because something is not going as hoped.",
+      "ipa": "/ˈfrʌstreɪtɪd/",
+      "accepted_forms": [
+        "frustrated",
+        "frustrating",
+        "frustrate"
+      ],
+      "audio_asset_id": null,
+      "example": "I felt frustrated after studying hard but receiving a low score.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why do you seem upset?"
+        },
+        {
+          "speaker": "B",
+          "text": "I feel frustrated because my progress is slow."
+        }
+      ],
+      "usage_situation": "Describing disappointment with slow progress."
+    },
+    {
+      "item_id": "L006_V02",
+      "headword": "insecure",
+      "description_vi": "Thiếu tự tin, cảm thấy không chắc chắn về bản thân",
+      "explanation_en": "Not confident about yourself or your abilities.",
+      "ipa": "/ˌɪnsɪˈkjʊr/",
+      "accepted_forms": [
+        "insecure"
+      ],
+      "audio_asset_id": null,
+      "example": "I felt insecure when I compared myself with other students.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Do you feel ready for the presentation?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. I feel insecure about my English."
+        }
+      ],
+      "usage_situation": "Talking about self-doubt in a new situation."
+    },
+    {
+      "item_id": "L006_V03",
+      "headword": "reassurance",
+      "description_vi": "Sự trấn an, lời động viên giúp bớt lo lắng",
+      "explanation_en": "Words or actions that make someone feel less worried.",
+      "ipa": "/ˌriːəˈʃʊrəns/",
+      "accepted_forms": [
+        "reassurance"
+      ],
+      "audio_asset_id": null,
+      "example": "My friend offered reassurance after my disappointing test result.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "I am worried that I will fail."
+        },
+        {
+          "speaker": "B",
+          "text": "You have prepared well. I hope that gives you some reassurance."
+        }
+      ],
+      "usage_situation": "Comforting someone who is worried about performance."
+    },
+    {
+      "item_id": "L006_V04",
+      "headword": "emotional pressure",
+      "description_vi": "Áp lực về mặt cảm xúc",
+      "explanation_en": "Stress or strain caused by emotionally demanding expectations or situations.",
+      "ipa": "/ɪˈmoʊʃənəl ˈpreʃər/",
+      "accepted_forms": [
+        "emotional pressure"
+      ],
+      "audio_asset_id": null,
+      "example": "The emotional pressure increased as the semester continued.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why are you so exhausted lately?"
+        },
+        {
+          "speaker": "B",
+          "text": "I have been dealing with a lot of emotional pressure."
+        }
+      ],
+      "usage_situation": "Discussing stress caused by expectations."
+    },
+    {
+      "item_id": "L006_V05",
+      "headword": "cope with",
+      "description_vi": "Đối phó, xoay xở với khó khăn",
+      "explanation_en": "To manage or deal with a difficult situation or feeling.",
+      "ipa": "/koʊp wɪð/",
+      "accepted_forms": [
+        "cope with",
+        "copes with",
+        "coping with",
+        "coped with"
+      ],
+      "audio_asset_id": null,
+      "example": "I learned to cope with challenges by setting smaller goals.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How do you cope with difficult assignments?"
+        },
+        {
+          "speaker": "B",
+          "text": "I divide them into smaller tasks."
+        }
+      ],
+      "usage_situation": "Explaining strategies for managing challenges."
+    },
+    {
+      "item_id": "L006_V06",
+      "headword": "self-esteem",
+      "description_vi": "Lòng tự trọng, cách đánh giá giá trị bản thân",
+      "explanation_en": "How positively or negatively a person values themselves.",
+      "ipa": "/ˌself ɪˈstiːm/",
+      "accepted_forms": [
+        "self-esteem"
+      ],
+      "audio_asset_id": null,
+      "example": "Small achievements helped improve my self-esteem.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Did finishing the project help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it improved my self-esteem."
+        }
+      ],
+      "usage_situation": "Discussing how experiences influence confidence."
+    },
+    {
+      "item_id": "L006_V07",
+      "headword": "bottled-up emotions",
+      "description_vi": "Những cảm xúc bị dồn nén, không được bộc lộ",
+      "explanation_en": "Feelings that someone has kept inside instead of expressing.",
+      "ipa": "/ˌbɑːtəld ˈʌp ɪˈmoʊʃənz/",
+      "accepted_forms": [
+        "bottled-up emotions",
+        "bottled-up emotion"
+      ],
+      "audio_asset_id": null,
+      "example": "Keeping bottled-up emotions to myself made things harder.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why did you finally talk to your friend?"
+        },
+        {
+          "speaker": "B",
+          "text": "I had too many bottled-up emotions."
+        }
+      ],
+      "usage_situation": "Describing feelings held back over time."
+    },
+    {
+      "item_id": "L006_V08",
+      "headword": "sense of accomplishment",
+      "description_vi": "Cảm giác đạt được thành tựu",
+      "explanation_en": "A feeling of satisfaction after completing something difficult.",
+      "ipa": "/sens əv əˈkɑːmplɪʃmənt/",
+      "accepted_forms": [
+        "sense of accomplishment",
+        "a sense of accomplishment"
+      ],
+      "audio_asset_id": null,
+      "example": "Finishing the programming project gave me a sense of accomplishment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How did you feel when the project was done?"
+        },
+        {
+          "speaker": "B",
+          "text": "I felt a real sense of accomplishment."
+        }
+      ],
+      "usage_situation": "Expressing satisfaction after sustained effort."
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "L006_A_LISTEN",
+    "transcript": "Have you ever felt frustrated because your efforts didn't produce the results you expected? Whether we are preparing for an examination, learning a new skill, or dealing with responsibilities at work, emotional challenges are a normal part of everyday life. However, the way we respond to these situations can significantly influence our confidence and overall well-being.\n\nI experienced this during my first year at university. Although I had always considered myself a hardworking student, I began to feel increasingly insecure when I noticed that some classmates seemed to understand difficult subjects much faster than I did. Instead of focusing on my own progress, I constantly compared my achievements with those of others.\n\nAs the semester continued, the emotional pressure became more difficult to manage. I spent long hours studying, yet my results didn't improve as quickly as I had hoped. At times, I felt frustrated and questioned whether I was capable of meeting the expectations I had set for myself.\n\nOne afternoon, after receiving a disappointing test result, I spoke to a close friend about my concerns. Rather than simply telling me to work harder, she offered reassurance by reminding me that learning is rarely a straightforward process. She explained that struggling with a difficult subject doesn't necessarily mean someone lacks ability; it may simply indicate that they need a different approach.\n\nHer advice encouraged me to reconsider how I cope with challenges. Previously, I had tried to ignore uncomfortable feelings and concentrate entirely on my responsibilities. However, I gradually realized that keeping bottled-up emotions to myself often made situations feel more overwhelming than they actually were.\n\nI decided to make several changes to my routine. Instead of studying for hours without a break, I divided large tasks into smaller, manageable goals. I also started asking questions when I didn't understand something and stopped treating every mistake as a personal failure.\n\nOver time, these changes improved not only my academic performance but also my self-esteem. I began to recognize that confidence doesn't always come from being the best at something. Sometimes, it develops through persistence, patience, and the willingness to learn from difficulties.\n\nOne particularly memorable moment occurred when I finally completed a challenging programming project that had taken me several weeks to finish. Although the result wasn't perfect, I experienced a genuine sense of accomplishment because I knew how much effort I had invested in improving my skills.\n\nLooking back, I realize that emotional challenges cannot always be avoided. There will be moments when we feel uncertain, disappointed, or frustrated. Nevertheless, learning to recognize these emotions, seek reassurance when necessary, and develop healthier ways to cope with difficulties can help us become more confident and adaptable.\n\nUltimately, emotional well-being is not about eliminating every negative feeling. It is about understanding our reactions, accepting that progress takes time, and recognizing that personal growth often begins when we face challenges rather than avoid them.",
+    "questions": [
+      {
+        "question_id": "L006_Q01",
+        "type": "multiple_choice",
+        "explanation": "The speaker repeatedly compared their achievements with those of others.",
+        "correct_answer": "They compared their progress with faster-learning classmates.",
+        "question": "Why did the speaker begin to feel insecure at university?",
+        "options": [
+          "They disliked their major.",
+          "They compared their progress with faster-learning classmates.",
+          "They had no time to study.",
+          "They wanted to change universities."
+        ]
+      },
+      {
+        "question_id": "L006_Q02",
+        "type": "multiple_choice",
+        "explanation": "The friend said difficulty could mean a different approach was needed.",
+        "correct_answer": "A different learning approach might help.",
+        "question": "What did the speaker’s friend suggest about struggling with a subject?",
+        "options": [
+          "It always shows a lack of ability.",
+          "Students should stop asking questions.",
+          "A different learning approach might help.",
+          "Studying longer is the only solution."
+        ]
+      },
+      {
+        "question_id": "L006_Q03",
+        "type": "multiple_choice",
+        "explanation": "The speaker split large tasks into smaller goals and asked questions.",
+        "correct_answer": "Divided large tasks into manageable goals.",
+        "question": "Which change did the speaker make to their study routine?",
+        "options": [
+          "Stopped doing assignments.",
+          "Divided large tasks into manageable goals.",
+          "Studied continuously without breaks.",
+          "Avoided speaking to classmates."
+        ]
+      },
+      {
+        "question_id": "L006_Q04",
+        "type": "multiple_choice",
+        "explanation": "The result was imperfect, but the speaker valued their effort and improvement.",
+        "correct_answer": "Effort and persistence can bring a sense of achievement.",
+        "question": "What did completing the programming project teach the speaker?",
+        "options": [
+          "Only perfect results matter.",
+          "Confidence depends on being the best.",
+          "Effort and persistence can bring a sense of achievement.",
+          "Projects are easier than examinations."
+        ]
+      },
+      {
+        "question_id": "L006_Q05",
+        "type": "fill_blank",
+        "explanation": "The exact word in the transcript is insecure.",
+        "correct_answer": "insecure",
+        "sentence": "I began to feel increasingly _____ when I noticed that some classmates seemed to understand difficult subjects much faster than I did.",
+        "accepted_answers": [
+          "insecure"
+        ]
+      },
+      {
+        "question_id": "L006_Q06",
+        "type": "fill_blank",
+        "explanation": "The friend provided reassurance.",
+        "correct_answer": "reassurance",
+        "sentence": "She offered _____ by reminding me that learning is rarely a straightforward process.",
+        "accepted_answers": [
+          "reassurance"
+        ]
+      },
+      {
+        "question_id": "L006_Q07",
+        "type": "fill_blank",
+        "explanation": "The transcript uses sense of accomplishment for satisfaction after finishing the project.",
+        "correct_answer": "sense of accomplishment",
+        "sentence": "I experienced a genuine _____ because I knew how much effort I had invested in improving my skills.",
+        "accepted_answers": [
+          "sense of accomplishment"
+        ]
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "L006_W01",
+      "target_item_id": "L006_V01",
+      "accepted_forms": [
+        "frustrated"
+      ],
+      "context": "You worked hard for a test but received a lower grade than expected.",
+      "role": "Student talking to a friend",
+      "communicative_goal": "Describe how the result made you feel.",
+      "instruction": "Write one sentence using “frustrated”."
+    },
+    {
+      "prompt_id": "L006_W02",
+      "target_item_id": "L006_V05",
+      "accepted_forms": [
+        "cope with",
+        "copes with",
+        "coping with",
+        "coped with"
+      ],
+      "context": "You are managing several difficult assignments this week.",
+      "role": "Student explaining their study routine",
+      "communicative_goal": "Describe one practical way to manage difficulties.",
+      "instruction": "Write one sentence using a correct form of “cope with”."
+    },
+    {
+      "prompt_id": "L006_W03",
+      "target_item_id": "L006_V08",
+      "accepted_forms": [
+        "sense of accomplishment",
+        "a sense of accomplishment"
+      ],
+      "context": "You have just completed a difficult programming project.",
+      "role": "Student telling a classmate about their experience",
+      "communicative_goal": "Explain the positive feeling you had after finishing.",
+      "instruction": "Write one sentence using “sense of accomplishment”."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "L006_A_LISTEN",
+      "source": "tts",
+      "source_text": "Have you ever felt frustrated because your efforts didn't produce the results you expected? Whether we are preparing for an examination, learning a new skill, or dealing with responsibilities at work, emotional challenges are a normal part of everyday life. However, the way we respond to these situations can significantly influence our confidence and overall well-being.\n\nI experienced this during my first year at university. Although I had always considered myself a hardworking student, I began to feel increasingly insecure when I noticed that some classmates seemed to understand difficult subjects much faster than I did. Instead of focusing on my own progress, I constantly compared my achievements with those of others.\n\nAs the semester continued, the emotional pressure became more difficult to manage. I spent long hours studying, yet my results didn't improve as quickly as I had hoped. At times, I felt frustrated and questioned whether I was capable of meeting the expectations I had set for myself.\n\nOne afternoon, after receiving a disappointing test result, I spoke to a close friend about my concerns. Rather than simply telling me to work harder, she offered reassurance by reminding me that learning is rarely a straightforward process. She explained that struggling with a difficult subject doesn't necessarily mean someone lacks ability; it may simply indicate that they need a different approach.\n\nHer advice encouraged me to reconsider how I cope with challenges. Previously, I had tried to ignore uncomfortable feelings and concentrate entirely on my responsibilities. However, I gradually realized that keeping bottled-up emotions to myself often made situations feel more overwhelming than they actually were.\n\nI decided to make several changes to my routine. Instead of studying for hours without a break, I divided large tasks into smaller, manageable goals. I also started asking questions when I didn't understand something and stopped treating every mistake as a personal failure.\n\nOver time, these changes improved not only my academic performance but also my self-esteem. I began to recognize that confidence doesn't always come from being the best at something. Sometimes, it develops through persistence, patience, and the willingness to learn from difficulties.\n\nOne particularly memorable moment occurred when I finally completed a challenging programming project that had taken me several weeks to finish. Although the result wasn't perfect, I experienced a genuine sense of accomplishment because I knew how much effort I had invested in improving my skills.\n\nLooking back, I realize that emotional challenges cannot always be avoided. There will be moments when we feel uncertain, disappointed, or frustrated. Nevertheless, learning to recognize these emotions, seek reassurance when necessary, and develop healthier ways to cope with difficulties can help us become more confident and adaptable.\n\nUltimately, emotional well-being is not about eliminating every negative feeling. It is about understanding our reactions, accepting that progress takes time, and recognizing that personal growth often begins when we face challenges rather than avoid them.",
+      "voice": "af_heart",
+      "speed": 1.0,
+      "file_url": "feelings_6.0-6.5.wav",
+      "duration_seconds": null,
+      "sample_rate_hz": 24000,
+      "review_status": "pending"
+    }
+  ]
+}

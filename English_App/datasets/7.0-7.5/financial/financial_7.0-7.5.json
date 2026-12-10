@@ -1,0 +1,340 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "FIN_7_0_7_5",
+  "version": 1,
+  "title": "Balancing Financial Security and Future Goals",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "B2+/C1",
+  "topic": "Personal Finance",
+  "objective": "Understand financial trade-offs, compare savings and debt decisions, and infer priorities from a case study.",
+  "status": "draft",
+  "vocabulary": [
+    {
+      "item_id": "FIN_7_0_7_5_V01",
+      "headword": "financial trade-off",
+      "description_vi": "Sự đánh đổi trong quyết định tài chính",
+      "explanation_en": "A choice in which gaining one financial benefit requires giving up another.",
+      "ipa": "/faɪˈnænʃəl ˈtreɪd ˌɔːf/",
+      "accepted_forms": [
+        "financial trade-off",
+        "financial trade-offs"
+      ],
+      "audio_asset_id": null,
+      "example": "Choosing to save instead of travelling is a financial trade-off.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why did Emma postpone her trip?"
+        },
+        {
+          "speaker": "B",
+          "text": "She faced a financial trade-off between travel and savings."
+        }
+      ],
+      "usage_situation": "Discussing competing financial goals."
+    },
+    {
+      "item_id": "FIN_7_0_7_5_V02",
+      "headword": "emergency savings",
+      "description_vi": "Tiền tiết kiệm dự phòng",
+      "explanation_en": "Money set aside for unexpected expenses or loss of income.",
+      "ipa": "/ɪˈmɜːrdʒənsi ˈseɪvɪŋz/",
+      "accepted_forms": [
+        "emergency savings"
+      ],
+      "audio_asset_id": null,
+      "example": "Emergency savings can help cover unexpected repairs.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What if you lose your job?"
+        },
+        {
+          "speaker": "B",
+          "text": "My emergency savings could cover essential bills."
+        }
+      ],
+      "usage_situation": "Planning for unexpected expenses."
+    },
+    {
+      "item_id": "FIN_7_0_7_5_V03",
+      "headword": "debt repayment",
+      "description_vi": "Việc trả nợ",
+      "explanation_en": "The process of paying back money that has been borrowed.",
+      "ipa": "/det rɪˈpeɪmənt/",
+      "accepted_forms": [
+        "debt repayment"
+      ],
+      "audio_asset_id": null,
+      "example": "She increased her debt repayment to reduce future interest costs.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What is your next financial goal?"
+        },
+        {
+          "speaker": "B",
+          "text": "I want to focus on debt repayment this year."
+        }
+      ],
+      "usage_situation": "Explaining a loan repayment plan."
+    },
+    {
+      "item_id": "FIN_7_0_7_5_V04",
+      "headword": "interest rate fluctuations",
+      "description_vi": "Sự biến động lãi suất",
+      "explanation_en": "Changes in interest rates over time.",
+      "ipa": "/ˈɪntrəst reɪt ˌflʌktʃuˈeɪʃənz/",
+      "accepted_forms": [
+        "interest rate fluctuations",
+        "interest rate fluctuation"
+      ],
+      "audio_asset_id": null,
+      "example": "Interest rate fluctuations can affect the cost of new loans.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why are you comparing loan offers?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am concerned about interest rate fluctuations."
+        }
+      ],
+      "usage_situation": "Discussing uncertainty in borrowing costs."
+    },
+    {
+      "item_id": "FIN_7_0_7_5_V05",
+      "headword": "financial resilience",
+      "description_vi": "Khả năng chống chịu trước khó khăn tài chính",
+      "explanation_en": "The ability to withstand and recover from financial setbacks.",
+      "ipa": "/faɪˈnænʃəl rɪˈzɪliəns/",
+      "accepted_forms": [
+        "financial resilience"
+      ],
+      "audio_asset_id": null,
+      "example": "An emergency fund can strengthen financial resilience.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does a high salary guarantee security?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, financial resilience also depends on preparation."
+        }
+      ],
+      "usage_situation": "Discussing readiness for unexpected financial challenges."
+    },
+    {
+      "item_id": "FIN_7_0_7_5_V06",
+      "headword": "retirement planning",
+      "description_vi": "Lập kế hoạch tài chính nghỉ hưu",
+      "explanation_en": "Preparing finances to support living expenses after leaving work.",
+      "ipa": "/rɪˈtaɪərmənt ˈplænɪŋ/",
+      "accepted_forms": [
+        "retirement planning"
+      ],
+      "audio_asset_id": null,
+      "example": "Retirement planning can begin early in a career.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why are you saving so early?"
+        },
+        {
+          "speaker": "B",
+          "text": "I want to make retirement planning a regular habit."
+        }
+      ],
+      "usage_situation": "Explaining long-term savings objectives."
+    },
+    {
+      "item_id": "FIN_7_0_7_5_V07",
+      "headword": "income diversification",
+      "description_vi": "Đa dạng hóa nguồn thu nhập",
+      "explanation_en": "Developing multiple sources of income rather than relying on only one.",
+      "ipa": "/ˈɪnkʌm daɪˌvɜːrsɪfɪˈkeɪʃən/",
+      "accepted_forms": [
+        "income diversification"
+      ],
+      "audio_asset_id": null,
+      "example": "Freelance work may support income diversification.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Are you thinking of freelance work?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, for income diversification, but I need to manage my time."
+        }
+      ],
+      "usage_situation": "Evaluating extra income sources."
+    },
+    {
+      "item_id": "FIN_7_0_7_5_V08",
+      "headword": "financial priorities",
+      "description_vi": "Các ưu tiên tài chính",
+      "explanation_en": "The financial needs or goals considered most important.",
+      "ipa": "/faɪˈnænʃəl praɪˈɔːrətiz/",
+      "accepted_forms": [
+        "financial priorities",
+        "financial priority"
+      ],
+      "audio_asset_id": null,
+      "example": "Financial priorities can change when circumstances change.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What comes first in your budget?"
+        },
+        {
+          "speaker": "B",
+          "text": "My financial priorities are rent, savings, and loan payments."
+        }
+      ],
+      "usage_situation": "Reviewing and ranking money goals."
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "FIN_7_0_7_5_A_LISTEN",
+    "transcript": "When people discuss financial success, they often focus on earning more money or achieving higher investment returns. However, financial security involves a more complicated question: how should individuals distribute limited resources among competing needs? Saving for emergencies, paying off debt, and preparing for retirement may all be sensible goals, yet pursuing them simultaneously is not always straightforward.\n\nConsider the experience of Emma, a marketing professional who recently received a salary increase. Initially, she planned to use the additional income to travel abroad. However, after reviewing her finances, she realized that several other responsibilities required attention. Her situation illustrates a common financial trade-off: choosing one desirable outcome may mean postponing another.\n\nEmma's first concern was her emergency savings. Although she had a stable job, her savings would cover only two months of essential expenses if she suddenly lost her income. She wanted to increase that amount, but doing so would reduce the money available for other goals.\n\nAt the same time, she was considering accelerating her debt repayment. She had an outstanding personal loan of six thousand dollars, with an annual interest rate of approximately nine percent. Paying it off sooner could reduce her future interest costs, although using all her available cash would leave her less prepared for unexpected expenses.\n\nThe decision became more complicated when she read about interest rate fluctuations. While her existing loan had a fixed rate, future borrowing costs could change as economic conditions evolved. She realized that financial decisions should account not only for current circumstances but also for potential changes.\n\nRather than choosing between saving and repaying debt as though only one option could be reasonable, Emma developed a balanced plan. She allocated half of her additional monthly income to her emergency fund, thirty percent to extra loan payments, and the remaining twenty percent to longer-term goals.\n\nThis approach reflected her growing understanding of financial resilience. Financially resilient households are not necessarily those with the highest incomes. They are often better prepared to absorb unexpected costs, adapt to changes, and maintain essential commitments without making rushed decisions.\n\nNevertheless, Emma recognized that short-term stability was only part of the picture. Retirement planning also required attention, even though retirement was several decades away. She initially assumed that she could postpone saving until she earned substantially more. Later, she reconsidered, recognizing that starting earlier could provide more time for savings to grow, although future returns would remain uncertain.\n\nAnother possibility was income diversification. Emma considered developing freelance skills alongside her regular employment. Additional income might reduce her dependence on a single employer, but freelance work would also require time and could interfere with her professional development or personal life.\n\nAfter evaluating these options, Emma concluded that there was no universally correct financial strategy. Someone with expensive debt might prioritize repayment, whereas a person facing uncertain employment might place greater emphasis on accessible savings. The appropriate balance depends on circumstances, obligations, and tolerance for uncertainty.\n\nUltimately, managing money effectively requires regularly reviewing financial priorities rather than following a fixed formula. Financial goals may change as people develop their careers, support family members, or experience unexpected events. The challenge is not to eliminate every financial risk, but to make informed choices that remain realistic as circumstances evolve.",
+    "questions": [
+      {
+        "question_id": "FIN_7_0_7_5_Q01",
+        "type": "multiple_choice",
+        "question": "What is the central challenge discussed in the passage?",
+        "options": [
+          "Choosing the highest-paying job",
+          "Balancing limited resources across competing financial goals",
+          "Avoiding all forms of borrowing",
+          "Predicting investment returns accurately"
+        ],
+        "correct_answer": "Balancing limited resources across competing financial goals",
+        "explanation": "The passage emphasizes trade-offs among savings, debt, and long-term goals."
+      },
+      {
+        "question_id": "FIN_7_0_7_5_Q02",
+        "type": "multiple_choice",
+        "question": "Why did Emma reconsider travelling abroad?",
+        "options": [
+          "Her employer cancelled her leave",
+          "She was unable to travel internationally",
+          "Other financial responsibilities became more urgent",
+          "She had already retired"
+        ],
+        "correct_answer": "Other financial responsibilities became more urgent",
+        "explanation": "She reviewed her finances and identified competing responsibilities."
+      },
+      {
+        "question_id": "FIN_7_0_7_5_Q03",
+        "type": "multiple_choice",
+        "question": "What proportion of Emma’s additional monthly income went to extra loan payments?",
+        "options": [
+          "20 percent",
+          "30 percent",
+          "50 percent",
+          "70 percent"
+        ],
+        "correct_answer": "30 percent",
+        "explanation": "The allocation was 50% emergency savings, 30% extra loan payments, and 20% longer-term goals."
+      },
+      {
+        "question_id": "FIN_7_0_7_5_Q04",
+        "type": "multiple_choice",
+        "question": "Which statement best reflects the speaker’s view of income diversification?",
+        "options": [
+          "It always guarantees financial security",
+          "It is impossible for full-time employees",
+          "It may reduce reliance on one employer but creates time demands",
+          "It should replace emergency savings"
+        ],
+        "correct_answer": "It may reduce reliance on one employer but creates time demands",
+        "explanation": "Freelance work could provide another income source but could interfere with other commitments."
+      },
+      {
+        "question_id": "FIN_7_0_7_5_Q05",
+        "type": "fill_blank",
+        "sentence": "Her situation illustrates a common _____: choosing one desirable outcome may mean postponing another.",
+        "correct_answer": "financial trade-off",
+        "accepted_answers": [
+          "financial trade-off"
+        ],
+        "explanation": "The phrase describes the choice between competing financial goals."
+      },
+      {
+        "question_id": "FIN_7_0_7_5_Q06",
+        "type": "fill_blank",
+        "sentence": "This approach reflected her growing understanding of _____.",
+        "correct_answer": "financial resilience",
+        "accepted_answers": [
+          "financial resilience"
+        ],
+        "explanation": "The passage connects preparedness with resilience."
+      },
+      {
+        "question_id": "FIN_7_0_7_5_Q07",
+        "type": "fill_blank",
+        "sentence": "Ultimately, managing money effectively requires regularly reviewing _____ rather than following a fixed formula.",
+        "correct_answer": "financial priorities",
+        "accepted_answers": [
+          "financial priorities"
+        ],
+        "explanation": "The conclusion emphasizes revisiting priorities."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "FIN_7_0_7_5_WP01",
+      "target_item_id": "FIN_7_0_7_5_V01",
+      "accepted_forms": [
+        "financial trade-off",
+        "financial trade-offs"
+      ],
+      "context": "You can either save for a course or take a holiday, but not both this month.",
+      "role": "A student planning a budget",
+      "communicative_goal": "Explain the benefit you would postpone and why.",
+      "instruction": "Write 2–3 sentences using “financial trade-off”."
+    },
+    {
+      "prompt_id": "FIN_7_0_7_5_WP02",
+      "target_item_id": "FIN_7_0_7_5_V05",
+      "accepted_forms": [
+        "financial resilience"
+      ],
+      "context": "Your family wants to prepare for unexpected expenses after a recent repair bill.",
+      "role": "A family member",
+      "communicative_goal": "Explain how planning could improve the ability to handle setbacks.",
+      "instruction": "Write 2–3 sentences using “financial resilience”."
+    },
+    {
+      "prompt_id": "FIN_7_0_7_5_WP03",
+      "target_item_id": "FIN_7_0_7_5_V07",
+      "accepted_forms": [
+        "income diversification"
+      ],
+      "context": "You are considering freelance work while keeping your main job.",
+      "role": "A young professional",
+      "communicative_goal": "Discuss one advantage and one possible drawback of having multiple income sources.",
+      "instruction": "Write 2–3 sentences using “income diversification”."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "FIN_7_0_7_5_A_LISTEN",
+      "source": "tts",
+      "source_text": "When people discuss financial success, they often focus on earning more money or achieving higher investment returns. However, financial security involves a more complicated question: how should individuals distribute limited resources among competing needs? Saving for emergencies, paying off debt, and preparing for retirement may all be sensible goals, yet pursuing them simultaneously is not always straightforward.\n\nConsider the experience of Emma, a marketing professional who recently received a salary increase. Initially, she planned to use the additional income to travel abroad. However, after reviewing her finances, she realized that several other responsibilities required attention. Her situation illustrates a common financial trade-off: choosing one desirable outcome may mean postponing another.\n\nEmma's first concern was her emergency savings. Although she had a stable job, her savings would cover only two months of essential expenses if she suddenly lost her income. She wanted to increase that amount, but doing so would reduce the money available for other goals.\n\nAt the same time, she was considering accelerating her debt repayment. She had an outstanding personal loan of six thousand dollars, with an annual interest rate of approximately nine percent. Paying it off sooner could reduce her future interest costs, although using all her available cash would leave her less prepared for unexpected expenses.\n\nThe decision became more complicated when she read about interest rate fluctuations. While her existing loan had a fixed rate, future borrowing costs could change as economic conditions evolved. She realized that financial decisions should account not only for current circumstances but also for potential changes.\n\nRather than choosing between saving and repaying debt as though only one option could be reasonable, Emma developed a balanced plan. She allocated half of her additional monthly income to her emergency fund, thirty percent to extra loan payments, and the remaining twenty percent to longer-term goals.\n\nThis approach reflected her growing understanding of financial resilience. Financially resilient households are not necessarily those with the highest incomes. They are often better prepared to absorb unexpected costs, adapt to changes, and maintain essential commitments without making rushed decisions.\n\nNevertheless, Emma recognized that short-term stability was only part of the picture. Retirement planning also required attention, even though retirement was several decades away. She initially assumed that she could postpone saving until she earned substantially more. Later, she reconsidered, recognizing that starting earlier could provide more time for savings to grow, although future returns would remain uncertain.\n\nAnother possibility was income diversification. Emma considered developing freelance skills alongside her regular employment. Additional income might reduce her dependence on a single employer, but freelance work would also require time and could interfere with her professional development or personal life.\n\nAfter evaluating these options, Emma concluded that there was no universally correct financial strategy. Someone with expensive debt might prioritize repayment, whereas a person facing uncertain employment might place greater emphasis on accessible savings. The appropriate balance depends on circumstances, obligations, and tolerance for uncertainty.\n\nUltimately, managing money effectively requires regularly reviewing financial priorities rather than following a fixed formula. Financial goals may change as people develop their careers, support family members, or experience unexpected events. The challenge is not to eliminate every financial risk, but to make informed choices that remain realistic as circumstances evolve.",
+      "voice": "af_heart",
+      "speed": 1.03,
+      "file_name": "financial_7.0-7.5.wav",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate": 24000,
+      "status": "ready_for_upload",
+      "review_status": "pending"
+    }
+  ]
+}

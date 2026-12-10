@@ -19,7 +19,7 @@ import org.springframework.web.bind.annotation.RestController;
 import com.englishapp.server.auth.ApiFailure;
 
 @RestController
-@RequestMapping("/api/v1/me/lessons/{contentId}/progress")
+@RequestMapping("/api/v1/me/lessons/{lessonId}/progress")
 public class LessonProgressController {
     private static final List<String> STAGES = List.of("stage_1", "stage_2");
     private static final Set<String> ALLOWED_STAGES = Set.copyOf(STAGES);
@@ -32,7 +32,7 @@ public class LessonProgressController {
     public record ProgressRequest(Boolean completed) { }
 
     @GetMapping
-    public Map<String, Object> getProgress(Authentication principal, @PathVariable UUID contentId) {
+    public Map<String, Object> getProgress(Authentication principal, @PathVariable("lessonId") UUID contentId) {
         UUID userId = learnerId(principal);
         ensureLessonExists(contentId);
 
@@ -51,7 +51,7 @@ public class LessonProgressController {
     }
 
     @PutMapping("/{stageId}")
-    public Map<String, Object> setProgress(Authentication principal, @PathVariable UUID contentId,
+    public Map<String, Object> setProgress(Authentication principal, @PathVariable("lessonId") UUID contentId,
             @PathVariable String stageId, @RequestBody ProgressRequest request) {
         UUID userId = learnerId(principal);
         if (!ALLOWED_STAGES.contains(stageId) || request == null || request.completed() == null)

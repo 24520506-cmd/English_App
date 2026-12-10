@@ -3,6 +3,8 @@ package com.englishapp.server.auth;
 import java.util.Map;
 import org.junit.jupiter.api.Test;
 import org.springframework.mock.web.MockHttpServletRequest;
+import org.springframework.mock.http.MockHttpInputMessage;
+import org.springframework.http.converter.HttpMessageNotReadableException;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -31,5 +33,14 @@ class ApiFailureHandlerTest {
         @SuppressWarnings("unchecked")
         Map<String, Object> error = (Map<String, Object>) body.get("error");
         assertEquals(requestId, error.get("request_id"));
+    }
+
+    @Test void malformedJsonUsesSharedValidationErrorEnvelope() {
+        MockHttpServletRequest request = new MockHttpServletRequest("POST", "/api/v1/me/lessons");
+        HttpMessageNotReadableException malformed = new HttpMessageNotReadableException("malformed",
+                new MockHttpInputMessage(new byte[] {'{'}));
+        var response = new ApiFailureHandler().malformedJson(malformed, request);
+        assertEquals(400, response.getStatusCode().value());
+        assertEquals("VALIDATION_ERROR", ((Map<?, ?>) response.getBody().get("error")).get("code"));
     }
 }

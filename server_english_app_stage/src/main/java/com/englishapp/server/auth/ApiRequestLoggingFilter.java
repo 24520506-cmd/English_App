@@ -78,9 +78,12 @@ public class ApiRequestLoggingFilter extends OncePerRequestFilter {
             Object userId = request.getAttribute(AUTHENTICATED_USER_ID_ATTRIBUTE);
             String outcome = escapedWithError ? "exception" : outcome(status);
             Object errorCode = request.getAttribute(ERROR_CODE_ATTRIBUTE);
-            String requestBody = cachedRequest == null ? "-" : bodyForLog(request.getContentType(),
+            boolean learningRoute = isLearningRoute(request.getRequestURI());
+            boolean sensitiveRoute = learningRoute || request.getRequestURI().startsWith("/api/v1/admin/")
+                    || request.getRequestURI().startsWith("/api/v1/me/public-name");
+            String requestBody = cachedRequest == null || sensitiveRoute ? "-" : bodyForLog(request.getContentType(),
                     cachedRequest.getContentAsByteArray());
-            String responseBody = cachedResponse == null ? "-" : bodyForLog(responseToUse.getContentType(),
+            String responseBody = cachedResponse == null || sensitiveRoute ? "-" : bodyForLog(responseToUse.getContentType(),
                     cachedResponse.getContentAsByteArray());
             try {
                 String line = "API_REQUEST request_id={} method={} route={} status={} outcome={} error_code={} duration_ms={} user_id={} remote_ip={} request_body={} response_body={}";
@@ -113,6 +116,11 @@ public class ApiRequestLoggingFilter extends OncePerRequestFilter {
     private static String route(HttpServletRequest request) {
         Object pattern = request.getAttribute(HandlerMapping.BEST_MATCHING_PATTERN_ATTRIBUTE);
         return pattern instanceof String value ? value : request.getRequestURI();
+    }
+
+    private static boolean isLearningRoute(String path) {
+        return path.startsWith("/api/v1/me/lessons/") || path.startsWith("/api/v1/me/learning/")
+                || path.startsWith("/api/v1/me/review");
     }
 
     private static String outcome(int status) {

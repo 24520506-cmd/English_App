@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "FIN_5_5_6_0",
+  "version": 1,
+  "title": "Building Better Money Habits",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B1+/B2",
+  "topic": "Personal Finance",
+  "objective": "Understand basic money management, budgeting, savings, and responsible spending through a student’s experience.",
+  "status": "draft",
+  "vocabulary": [
+    {
+      "item_id": "FIN_5_5_6_0_V01",
+      "headword": "income",
+      "description_vi": "Thu nhập",
+      "explanation_en": "Money earned from work or other sources.",
+      "ipa": "/ˈɪnkʌm/",
+      "accepted_forms": [
+        "income",
+        "incomes"
+      ],
+      "audio_asset_id": null,
+      "example": "My monthly income comes from my part-time job.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How much income do you earn each month?"
+        },
+        {
+          "speaker": "B",
+          "text": "I earn a small income from tutoring."
+        }
+      ],
+      "usage_situation": "Talking about earnings from part-time work."
+    },
+    {
+      "item_id": "FIN_5_5_6_0_V02",
+      "headword": "expense",
+      "description_vi": "Khoản chi phí, khoản tiền phải trả",
+      "explanation_en": "Money spent on something that is needed or wanted.",
+      "ipa": "/ɪkˈspens/",
+      "accepted_forms": [
+        "expense",
+        "expenses"
+      ],
+      "audio_asset_id": null,
+      "example": "Food delivery was an unnecessary expense.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What is your biggest monthly expense?"
+        },
+        {
+          "speaker": "B",
+          "text": "Rent is my biggest expense."
+        }
+      ],
+      "usage_situation": "Discussing regular and occasional costs."
+    },
+    {
+      "item_id": "FIN_5_5_6_0_V03",
+      "headword": "savings",
+      "description_vi": "Tiền tiết kiệm",
+      "explanation_en": "Money that has been kept rather than spent.",
+      "ipa": "/ˈseɪvɪŋz/",
+      "accepted_forms": [
+        "savings",
+        "saving"
+      ],
+      "audio_asset_id": null,
+      "example": "I put part of my income into savings every month.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Do you have any savings?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I save a little money every month."
+        }
+      ],
+      "usage_situation": "Discussing money set aside for the future."
+    },
+    {
+      "item_id": "FIN_5_5_6_0_V04",
+      "headword": "budget",
+      "description_vi": "Ngân sách, kế hoạch thu chi",
+      "explanation_en": "A plan for how much money to earn, spend, and save.",
+      "ipa": "/ˈbʌdʒɪt/",
+      "accepted_forms": [
+        "budget",
+        "budgets",
+        "budgeting"
+      ],
+      "audio_asset_id": null,
+      "example": "I created a monthly budget to control my spending.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How do you avoid spending too much?"
+        },
+        {
+          "speaker": "B",
+          "text": "I follow a monthly budget."
+        }
+      ],
+      "usage_situation": "Planning how to use a limited amount of money."
+    },
+    {
+      "item_id": "FIN_5_5_6_0_V05",
+      "headword": "emergency fund",
+      "description_vi": "Quỹ dự phòng khẩn cấp",
+      "explanation_en": "Money saved to pay for unexpected essential expenses.",
+      "ipa": "/ɪˈmɝːdʒənsi fʌnd/",
+      "accepted_forms": [
+        "emergency fund",
+        "emergency funds"
+      ],
+      "audio_asset_id": null,
+      "example": "My emergency fund can help pay for laptop repairs.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why are you saving extra money?"
+        },
+        {
+          "speaker": "B",
+          "text": "I want to build an emergency fund."
+        }
+      ],
+      "usage_situation": "Preparing for unexpected costs."
+    },
+    {
+      "item_id": "FIN_5_5_6_0_V06",
+      "headword": "debt",
+      "description_vi": "Khoản nợ",
+      "explanation_en": "Money that someone owes to another person or organization.",
+      "ipa": "/det/",
+      "accepted_forms": [
+        "debt",
+        "debts"
+      ],
+      "audio_asset_id": null,
+      "example": "I try to avoid unnecessary debt.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why did you delay buying the laptop?"
+        },
+        {
+          "speaker": "B",
+          "text": "I did not want to take on debt."
+        }
+      ],
+      "usage_situation": "Discussing borrowing and repayment."
+    },
+    {
+      "item_id": "FIN_5_5_6_0_V07",
+      "headword": "affordable",
+      "description_vi": "Có thể chi trả được, hợp túi tiền",
+      "explanation_en": "Not too expensive for someone to pay for.",
+      "ipa": "/əˈfɔːrdəbəl/",
+      "accepted_forms": [
+        "affordable"
+      ],
+      "audio_asset_id": null,
+      "example": "The new laptop is not affordable within my budget.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Can you afford that phone?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. I need a more affordable option."
+        }
+      ],
+      "usage_situation": "Judging whether a purchase fits a budget."
+    },
+    {
+      "item_id": "FIN_5_5_6_0_V08",
+      "headword": "financial goal",
+      "description_vi": "Mục tiêu tài chính",
+      "explanation_en": "A specific money-related result someone plans to achieve.",
+      "ipa": "/faɪˈnænʃəl ɡoʊl/",
+      "accepted_forms": [
+        "financial goal",
+        "financial goals"
+      ],
+      "audio_asset_id": null,
+      "example": "My financial goal is to save for a new computer.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What is your financial goal this year?"
+        },
+        {
+          "speaker": "B",
+          "text": "I want to save enough for my tuition."
+        }
+      ],
+      "usage_situation": "Setting realistic savings targets."
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "FIN_5_5_6_0_A_LISTEN",
+    "transcript": "Have you ever reached the end of the month and wondered where all your money went? Many people experience this situation, especially when they first start earning their own income. Although having a regular salary can provide financial security, managing money effectively requires planning and discipline.\n\nWhen I started working part-time at university, my monthly income was quite limited. At first, I was excited because I could finally pay for some of my personal needs without asking my parents for money. However, I soon realized that earning money was only one part of becoming financially independent.\n\nMy biggest problem was that I didn't keep track of every expense. I regularly bought coffee, ordered food online, and occasionally purchased clothes that I didn't really need. Each purchase seemed affordable, but when I added everything together, I was surprised by how much I had spent.\n\nTo improve my situation, I decided to create a monthly budget. I divided my income into three main categories: essential expenses, personal spending, and savings. For example, I used around 60 percent of my income for necessary costs, 25 percent for entertainment and other personal activities, and saved the remaining 15 percent.\n\nOne of my first financial goals was to build an emergency fund. I wanted to have enough money to deal with unexpected situations, such as repairing my laptop or paying for an urgent expense. Instead of saving a large amount immediately, I started putting aside a small amount every month.\n\nI also learned that avoiding unnecessary debt was important. Borrowing money isn't always a bad decision, but taking on debt without a clear repayment plan can create financial pressure. Before making an expensive purchase, I now ask myself whether I truly need the item and whether it is affordable within my budget.\n\nOver time, these small changes helped me become more confident about managing money. I didn't suddenly become wealthy, and I still made occasional mistakes. However, I gradually developed healthier spending habits and became more aware of my financial decisions.\n\nToday, I believe that having a clear financial goal is one of the best ways to stay motivated. Whether someone wants to buy a new computer, save for education, or prepare for future expenses, setting realistic goals can make financial planning easier.\n\nUltimately, good money management isn't simply about earning more or spending less. It's about understanding your financial situation, making thoughtful decisions, and developing habits that support your future needs.",
+    "questions": [
+      {
+        "question_id": "FIN_5_5_6_0_Q01",
+        "type": "multiple_choice",
+        "question": "Why did the speaker start working part-time?",
+        "options": [
+          "To become a professional investor.",
+          "To pay for some personal needs.",
+          "To avoid attending university.",
+          "To buy expensive clothes."
+        ],
+        "correct_answer": "To pay for some personal needs.",
+        "explanation": "The speaker wanted to pay for personal needs without asking their parents."
+      },
+      {
+        "question_id": "FIN_5_5_6_0_Q02",
+        "type": "multiple_choice",
+        "question": "What made the speaker surprised about their spending?",
+        "options": [
+          "The salary was paid late.",
+          "Small purchases added up to a large amount.",
+          "Groceries became free.",
+          "The bank account was closed."
+        ],
+        "correct_answer": "Small purchases added up to a large amount.",
+        "explanation": "Coffee, deliveries, and clothes seemed affordable individually but cost a lot together."
+      },
+      {
+        "question_id": "FIN_5_5_6_0_Q03",
+        "type": "multiple_choice",
+        "question": "How much of the speaker’s income was saved each month in the example?",
+        "options": [
+          "15 percent",
+          "25 percent",
+          "60 percent",
+          "85 percent"
+        ],
+        "correct_answer": "15 percent",
+        "explanation": "The speaker allocated 60% to necessities, 25% to personal activities, and 15% to savings."
+      },
+      {
+        "question_id": "FIN_5_5_6_0_Q04",
+        "type": "multiple_choice",
+        "question": "What is the speaker’s main message about money management?",
+        "options": [
+          "A high income always guarantees stability.",
+          "Borrowing money is always wrong.",
+          "Planning and consistent habits support future needs.",
+          "Entertainment should never be part of a budget."
+        ],
+        "correct_answer": "Planning and consistent habits support future needs.",
+        "explanation": "The conclusion emphasizes understanding finances, thoughtful decisions, and consistent habits."
+      },
+      {
+        "question_id": "FIN_5_5_6_0_Q05",
+        "type": "fill_blank",
+        "sentence": "My biggest problem was that I didn't keep track of every _____.",
+        "correct_answer": "expense",
+        "accepted_answers": [
+          "expense"
+        ],
+        "explanation": "The speaker says they did not track every expense."
+      },
+      {
+        "question_id": "FIN_5_5_6_0_Q06",
+        "type": "fill_blank",
+        "sentence": "One of my first financial goals was to build an _____.",
+        "correct_answer": "emergency fund",
+        "accepted_answers": [
+          "emergency fund"
+        ],
+        "explanation": "The speaker wanted savings for unexpected situations."
+      },
+      {
+        "question_id": "FIN_5_5_6_0_Q07",
+        "type": "fill_blank",
+        "sentence": "I decided to create a monthly _____.",
+        "correct_answer": "budget",
+        "accepted_answers": [
+          "budget"
+        ],
+        "explanation": "The speaker created a monthly budget."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "FIN_5_5_6_0_W01",
+      "target_item_id": "FIN_5_5_6_0_V04",
+      "accepted_forms": [
+        "budget",
+        "budgets"
+      ],
+      "context": "You have started a part-time job and want to plan your spending.",
+      "role": "Student talking to a friend",
+      "communicative_goal": "Explain how you plan to manage your money.",
+      "instruction": "Write one sentence using “budget”."
+    },
+    {
+      "prompt_id": "FIN_5_5_6_0_W02",
+      "target_item_id": "FIN_5_5_6_0_V05",
+      "accepted_forms": [
+        "emergency fund",
+        "emergency funds"
+      ],
+      "context": "Your laptop may need repairs, so you want to prepare for unexpected costs.",
+      "role": "Student explaining a savings plan",
+      "communicative_goal": "Explain why you are saving for unexpected expenses.",
+      "instruction": "Write one sentence using “emergency fund”."
+    },
+    {
+      "prompt_id": "FIN_5_5_6_0_W03",
+      "target_item_id": "FIN_5_5_6_0_V08",
+      "accepted_forms": [
+        "financial goal",
+        "financial goals"
+      ],
+      "context": "You want to save for a computer before the next semester.",
+      "role": "Student describing a personal plan",
+      "communicative_goal": "State a realistic money-related objective.",
+      "instruction": "Write one sentence using “financial goal”."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "FIN_5_5_6_0_A_LISTEN",
+      "source": "tts",
+      "source_text": "Have you ever reached the end of the month and wondered where all your money went? Many people experience this situation, especially when they first start earning their own income. Although having a regular salary can provide financial security, managing money effectively requires planning and discipline.\n\nWhen I started working part-time at university, my monthly income was quite limited. At first, I was excited because I could finally pay for some of my personal needs without asking my parents for money. However, I soon realized that earning money was only one part of becoming financially independent.\n\nMy biggest problem was that I didn't keep track of every expense. I regularly bought coffee, ordered food online, and occasionally purchased clothes that I didn't really need. Each purchase seemed affordable, but when I added everything together, I was surprised by how much I had spent.\n\nTo improve my situation, I decided to create a monthly budget. I divided my income into three main categories: essential expenses, personal spending, and savings. For example, I used around 60 percent of my income for necessary costs, 25 percent for entertainment and other personal activities, and saved the remaining 15 percent.\n\nOne of my first financial goals was to build an emergency fund. I wanted to have enough money to deal with unexpected situations, such as repairing my laptop or paying for an urgent expense. Instead of saving a large amount immediately, I started putting aside a small amount every month.\n\nI also learned that avoiding unnecessary debt was important. Borrowing money isn't always a bad decision, but taking on debt without a clear repayment plan can create financial pressure. Before making an expensive purchase, I now ask myself whether I truly need the item and whether it is affordable within my budget.\n\nOver time, these small changes helped me become more confident about managing money. I didn't suddenly become wealthy, and I still made occasional mistakes. However, I gradually developed healthier spending habits and became more aware of my financial decisions.\n\nToday, I believe that having a clear financial goal is one of the best ways to stay motivated. Whether someone wants to buy a new computer, save for education, or prepare for future expenses, setting realistic goals can make financial planning easier.\n\nUltimately, good money management isn't simply about earning more or spending less. It's about understanding your financial situation, making thoughtful decisions, and developing habits that support your future needs.",
+      "voice": "af_heart",
+      "speed": 0.95,
+      "file_name": "financial_5.5-6.0.wav",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": 24000,
+      "status": "ready_for_upload"
+    }
+  ]
+}
