@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_5_5_6_0_FINANCE",
+  "version": 1,
+  "title": "Finance Vocabulary — Band 5.5-6.0",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 foundation",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Finance",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 foundation terms about finance.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "financial planning",
+      "description_vi": "lập kế hoạch tài chính",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/fa‍ɪnˈanʃə‍l plˈanɪŋ/",
+      "accepted_forms": [
+        "financial planning"
+      ],
+      "example": "The class discussed financial planning in a practical finance example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does financial planning relate to this finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect financial planning to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to finance.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "interest rate",
+      "description_vi": "lãi suất",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/ˈɪntɹɛst ɹˈe‍ɪt/",
+      "accepted_forms": [
+        "interest rate"
+      ],
+      "example": "The class discussed interest rate in a practical finance example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does interest rate relate to this finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect interest rate to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to finance.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "consumer spending",
+      "description_vi": "chi tiêu tiêu dùng",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/kənsˈuːmə spˈɛndɪŋ/",
+      "accepted_forms": [
+        "consumer spending"
+      ],
+      "example": "The class discussed consumer spending in a practical finance example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does consumer spending relate to this finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect consumer spending to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to finance.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "household debt",
+      "description_vi": "nợ hộ gia đình",
+      "explanation_en": "Money that has been borrowed and must be repaid.",
+      "ipa": "/hˈa‍ʊshə‍ʊld dˈɛt/",
+      "accepted_forms": [
+        "household debt"
+      ],
+      "example": "The class discussed household debt in a practical finance example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does household debt relate to this finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect household debt to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to finance.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "investment",
+      "description_vi": "đầu tư",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/ɪnvˈɛstmənt/",
+      "accepted_forms": [
+        "investment"
+      ],
+      "example": "The class discussed investment in a practical finance example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does investment relate to this finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect investment to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to finance.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "cost of living",
+      "description_vi": "chi phí sinh hoạt",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/kˈɒst ɒv lˈɪvɪŋ/",
+      "accepted_forms": [
+        "cost of living"
+      ],
+      "example": "The class discussed cost of living in a practical finance example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does cost of living relate to this finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect cost of living to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to finance.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_5_5_6_0_FINANCE",
+    "transcript": "In a workshop on finance, the speaker begins with financial planning and asks participants to connect the term with a realistic example. The group then considers interest rate, noting that its effects may differ across people and situations. Next, they compare consumer spending with household debt so that the distinction is clear rather than purely theoretical. A participant argues that investment deserves attention because it can influence decisions over time. The speaker closes by linking these points to cost of living. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nThe discussion is set at a financial education workshop, where advisers and young adults are reviewing personal financial decisions. They begin with financial planning, which is presented through an everyday example rather than a definition alone. When interest rate is introduced, the speaker explains why it matters and how it can influence people's choices. The group then considers consumer spending; although it may bring benefits, it can also create a practical difficulty. This leads to household debt, because the participants want to compare two possible responses. They also discuss investment, showing that one decision may have both a short-term advantage and a longer-term effect. By the time cost of living is mentioned, the group has enough information to suggest a reasonable action. Overall, the listening links the vocabulary to one realistic situation, using cause, contrast, and consequence so that the terms are heard as part of a connected conversation.",
+    "questions": [
+      {
+        "question_id": "VOC_5_5_6_0_FINANCE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key finance terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key finance terms in context and analyse how they relate to one another.",
+          "To understand the finance terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_FINANCE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "financial planning",
+        "accepted_answers": [
+          "financial planning"
+        ],
+        "explanation": "The transcript introduces financial planning first."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_FINANCE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "cost of living",
+        "accepted_answers": [
+          "cost of living"
+        ],
+        "explanation": "The transcript presents cost of living as the final concept."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_FINANCE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with consumer spending?",
+        "options": [
+          "interest rate",
+          "household debt",
+          "investment",
+          "cost of living"
+        ],
+        "correct_answer": "household debt",
+        "accepted_answers": [
+          "household debt"
+        ],
+        "explanation": "The transcript explicitly places consumer spending in comparison with household debt."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_FINANCE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_FINANCE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before cost of living?",
+        "options": [
+          "financial planning",
+          "consumer spending",
+          "investment",
+          "interest rate"
+        ],
+        "correct_answer": "investment",
+        "accepted_answers": [
+          "investment"
+        ],
+        "explanation": "The transcript discusses investment before moving to cost of living."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_FINANCE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_5_5_6_0_FINANCE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "financial planning"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “financial planning”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_FINANCE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "consumer spending"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “consumer spending”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_FINANCE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "investment"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “investment”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_5_5_6_0_FINANCE",
+      "source": "tts",
+      "file_name": "AUD_VOC_5_5_6_0_FINANCE.wav",
+      "file_url": null,
+      "duration_seconds": 95.775,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
+    }
+  ],
+  "topic_id": "finance"
+}

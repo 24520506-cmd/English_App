@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_5_8_0_CULTURE",
+  "version": 1,
+  "title": "Culture Vocabulary — Band 7.5-8.0",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1+",
+  "difficulty_tier": "C1 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Culture",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 upper terms about culture.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "cultural essentialism",
+      "description_vi": "bản chất luận văn hóa",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l ɛsˈɛnʃɪəlˌɪzəm/",
+      "accepted_forms": [
+        "cultural essentialism"
+      ],
+      "example": "The seminar examined how cultural essentialism can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating cultural essentialism as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use cultural essentialism more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "postcolonial discourse",
+      "description_vi": "diễn ngôn hậu thuộc địa",
+      "explanation_en": "A structured way of discussing and interpreting a subject that shapes how it is understood.",
+      "ipa": "/pˌə‍ʊstkəlˈə‍ʊnɪəl dˈɪskɔːs/",
+      "accepted_forms": [
+        "postcolonial discourse"
+      ],
+      "example": "The seminar examined how postcolonial discourse can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating postcolonial discourse as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use postcolonial discourse more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "semiotic landscape",
+      "description_vi": "cảnh quan ký hiệu học",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/sˌɛmɪˈɒtɪk lˈandske‍ɪp/",
+      "accepted_forms": [
+        "semiotic landscape"
+      ],
+      "example": "The seminar examined how semiotic landscape can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating semiotic landscape as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use semiotic landscape more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "mnemonic practice",
+      "description_vi": "thực hành ký ức",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/nɛmˈɒnɪk pɹˈaktɪs/",
+      "accepted_forms": [
+        "mnemonic practice"
+      ],
+      "example": "The seminar examined how mnemonic practice can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating mnemonic practice as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use mnemonic practice more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "cultural intertextuality",
+      "description_vi": "tính liên văn bản văn hóa",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l ˌɪntətˌɛkst‍ʃuːˈalɪti/",
+      "accepted_forms": [
+        "cultural intertextuality"
+      ],
+      "example": "The seminar examined how cultural intertextuality can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating cultural intertextuality as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use cultural intertextuality more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "vernacular modernity",
+      "description_vi": "tính hiện đại bản địa",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/vɜːnˈakjʊlə mɒdˈənɪti/",
+      "accepted_forms": [
+        "vernacular modernity"
+      ],
+      "example": "The seminar examined how vernacular modernity can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating vernacular modernity as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use vernacular modernity more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_5_8_0_CULTURE",
+    "transcript": "During an advanced seminar on culture, the lecturer frames cultural essentialism as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to postcolonial discourse, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes semiotic landscape with mnemonic practice, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with cultural intertextuality: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, vernacular modernity, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nIn an advanced discussion at a local cultural centre, artists and community members revisit a cultural programme because the available evidence supports more than one plausible interpretation. Rather than treating cultural essentialism as a self-contained explanation, the speaker presents it as one analytical lens whose usefulness depends on the assumptions built into the analysis. The relationship between postcolonial discourse and semiotic landscape is then explored in greater depth: although the two may appear to point in the same direction, they can diverge once differences in context, incentives, or implementation are considered. The discussion of mnemonic practice introduces a further layer of complexity, since its effects may be indirect, delayed, or distributed unevenly across groups. Participants subsequently assess cultural intertextuality, weighing its apparent advantages against consequences that are less visible but potentially significant. By the time vernacular modernity is introduced, the group is able to connect specific observations with broader structures while still preserving uncertainty. The listening therefore relies on embedded clauses, concession, comparison, and carefully qualified claims so that the language mirrors the analytical demands of this band.",
+    "questions": [
+      {
+        "question_id": "VOC_7_5_8_0_CULTURE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key culture terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key culture terms in context and analyse how they relate to one another.",
+          "To understand the culture terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_CULTURE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "cultural essentialism",
+        "accepted_answers": [
+          "cultural essentialism"
+        ],
+        "explanation": "The transcript introduces cultural essentialism first."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_CULTURE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "vernacular modernity",
+        "accepted_answers": [
+          "vernacular modernity"
+        ],
+        "explanation": "The transcript presents vernacular modernity as the final concept."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_CULTURE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with semiotic landscape?",
+        "options": [
+          "postcolonial discourse",
+          "mnemonic practice",
+          "cultural intertextuality",
+          "vernacular modernity"
+        ],
+        "correct_answer": "mnemonic practice",
+        "accepted_answers": [
+          "mnemonic practice"
+        ],
+        "explanation": "The transcript explicitly places semiotic landscape in comparison with mnemonic practice."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_CULTURE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_CULTURE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before vernacular modernity?",
+        "options": [
+          "cultural essentialism",
+          "semiotic landscape",
+          "cultural intertextuality",
+          "postcolonial discourse"
+        ],
+        "correct_answer": "cultural intertextuality",
+        "accepted_answers": [
+          "cultural intertextuality"
+        ],
+        "explanation": "The transcript discusses cultural intertextuality before moving to vernacular modernity."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_CULTURE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_7_5_8_0_CULTURE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "cultural essentialism"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “cultural essentialism”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_CULTURE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "semiotic landscape"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “semiotic landscape”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_CULTURE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "cultural intertextuality"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “cultural intertextuality”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_5_8_0_CULTURE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "culture"
+}

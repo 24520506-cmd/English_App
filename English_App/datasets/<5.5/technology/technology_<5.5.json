@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC__5_5_TECHNOLOGY",
+  "version": 1,
+  "title": "Technology Vocabulary — Band <5.5",
+  "band_id": "<5_5",
+  "band": "<5.5",
+  "cefr_reference": "B1",
+  "difficulty_tier": "B1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Technology",
+  "status": "draft",
+  "objective": "Learn and use 6 B1 core terms about technology.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "device",
+      "description_vi": "thiết bị",
+      "explanation_en": "a piece of equipment designed for a particular purpose",
+      "ipa": "/dɪvˈa‍ɪs/",
+      "accepted_forms": [
+        "device"
+      ],
+      "example": "The class discussed device in a practical technology example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does device relate to this technology issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect device to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to technology.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "website",
+      "description_vi": "trang web",
+      "explanation_en": "a set of related pages available on the internet",
+      "ipa": "/wˈɛbsa‍ɪt/",
+      "accepted_forms": [
+        "website"
+      ],
+      "example": "The class discussed website in a practical technology example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does website relate to this technology issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect website to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to technology.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "download",
+      "description_vi": "tải xuống",
+      "explanation_en": "to copy data from the internet onto a device",
+      "ipa": "/dˈa‍ʊnlə‍ʊd/",
+      "accepted_forms": [
+        "download"
+      ],
+      "example": "The class discussed download in a practical technology example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does download relate to this technology issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect download to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to technology.",
+      "part_of_speech": "verb"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "password",
+      "description_vi": "mật khẩu",
+      "explanation_en": "a secret word used to access an account or system",
+      "ipa": "/pˈaswɜːd/",
+      "accepted_forms": [
+        "password"
+      ],
+      "example": "The class discussed password in a practical technology example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does password relate to this technology issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect password to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to technology.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "online",
+      "description_vi": "trực tuyến",
+      "explanation_en": "connected to or available through the internet",
+      "ipa": "/ˈɒnla‍ɪn/",
+      "accepted_forms": [
+        "online"
+      ],
+      "example": "The class discussed online in a practical technology example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does online relate to this technology issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect online to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to technology.",
+      "part_of_speech": "adjective"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "software",
+      "description_vi": "phần mềm",
+      "explanation_en": "programs used by a computer or digital device",
+      "ipa": "/sˈɒftwe‍ə/",
+      "accepted_forms": [
+        "software"
+      ],
+      "example": "The class discussed software in a practical technology example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does software relate to this technology issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect software to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to technology.",
+      "part_of_speech": "noun"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC__5_5_TECHNOLOGY",
+    "transcript": "A teacher leads a short discussion about technology. The first idea is device, which the class connects to everyday situations. They then talk about website and compare it with download. One student gives an example of password, and another explains why online can affect people's choices. At the end, the teacher introduces software. The main message is to understand the terms in context and use evidence from the specific situation before making a broad claim.\n\nThe situation takes place at a community technology centre. Staff and local users are talking about digital services. They first discuss device. One person gives a simple example from daily life. Next, they mention website because it affects what people do. They also talk about download, and they explain one clear problem connected with it. After that, the group looks at password. Some people think it is useful, but others say it can cause difficulties. The speaker then introduces online. A participant explains how it changes a normal decision. Finally, they discuss software. The group agrees that people should understand these ideas before they make a choice. The discussion stays practical and uses familiar examples, so listeners can connect each term with the topic instead of learning the words separately.",
+    "questions": [
+      {
+        "question_id": "VOC__5_5_TECHNOLOGY_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key technology terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key technology terms in context and analyse how they relate to one another.",
+          "To understand the technology terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC__5_5_TECHNOLOGY_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "device",
+        "accepted_answers": [
+          "device"
+        ],
+        "explanation": "The transcript introduces device first."
+      },
+      {
+        "question_id": "VOC__5_5_TECHNOLOGY_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "software",
+        "accepted_answers": [
+          "software"
+        ],
+        "explanation": "The transcript presents software as the final concept."
+      },
+      {
+        "question_id": "VOC__5_5_TECHNOLOGY_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with download?",
+        "options": [
+          "website",
+          "password",
+          "online",
+          "software"
+        ],
+        "correct_answer": "password",
+        "accepted_answers": [
+          "password"
+        ],
+        "explanation": "The transcript explicitly places download in comparison with password."
+      },
+      {
+        "question_id": "VOC__5_5_TECHNOLOGY_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC__5_5_TECHNOLOGY_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before software?",
+        "options": [
+          "device",
+          "download",
+          "online",
+          "website"
+        ],
+        "correct_answer": "online",
+        "accepted_answers": [
+          "online"
+        ],
+        "explanation": "The transcript discusses online before moving to software."
+      },
+      {
+        "question_id": "VOC__5_5_TECHNOLOGY_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC__5_5_TECHNOLOGY_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "device"
+      ],
+      "context": "You are discussing technology and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “device”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_TECHNOLOGY_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "download"
+      ],
+      "context": "You are discussing technology and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “download”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_TECHNOLOGY_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "online"
+      ],
+      "context": "You are discussing technology and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “online”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC__5_5_TECHNOLOGY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "technology"
+}

@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_0_7_5_CULTURE",
+  "version": 1,
+  "title": "Culture Vocabulary — Band 7.0-7.5",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "C1",
+  "difficulty_tier": "C1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Culture",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 core terms about culture.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "cultural hybridity",
+      "description_vi": "tính lai ghép văn hóa",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l ha‍ɪbɹˈɪdɪti/",
+      "accepted_forms": [
+        "cultural hybridity"
+      ],
+      "example": "The seminar examined how cultural hybridity can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating cultural hybridity as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use cultural hybridity more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "collective identity",
+      "description_vi": "bản sắc tập thể",
+      "explanation_en": "The qualities, affiliations and meanings through which people or groups understand who they are.",
+      "ipa": "/kəlˈɛktɪv a‍ɪdˈɛntɪti/",
+      "accepted_forms": [
+        "collective identity"
+      ],
+      "example": "The seminar examined how collective identity can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating collective identity as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use collective identity more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "cultural hegemony",
+      "description_vi": "bá quyền văn hóa",
+      "explanation_en": "Dominance maintained through institutions, norms and accepted ways of thinking.",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l hˈɛd‍ʒɪməni/",
+      "accepted_forms": [
+        "cultural hegemony"
+      ],
+      "example": "The seminar examined how cultural hegemony can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating cultural hegemony as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use cultural hegemony more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "heritage discourse",
+      "description_vi": "diễn ngôn di sản",
+      "explanation_en": "A structured way of discussing and interpreting a subject that shapes how it is understood.",
+      "ipa": "/hˈɛɹɪtɪd‍ʒ dˈɪskɔːs/",
+      "accepted_forms": [
+        "heritage discourse"
+      ],
+      "example": "The seminar examined how heritage discourse can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating heritage discourse as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use heritage discourse more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "transnational culture",
+      "description_vi": "văn hóa xuyên quốc gia",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/tɹansnˈaʃənə‍l kˈʌlt‍ʃə/",
+      "accepted_forms": [
+        "transnational culture"
+      ],
+      "example": "The seminar examined how transnational culture can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating transnational culture as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use transnational culture more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "symbolic representation",
+      "description_vi": "đại diện biểu tượng",
+      "explanation_en": "The way people, groups or ideas are portrayed, expressed or made visible.",
+      "ipa": "/sɪmbˈɒlɪk ɹˌɛpɹɪzˈɛntˈe‍ɪʃən/",
+      "accepted_forms": [
+        "symbolic representation"
+      ],
+      "example": "The seminar examined how symbolic representation can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating symbolic representation as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use symbolic representation more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_0_7_5_CULTURE",
+    "transcript": "During an advanced seminar on culture, the lecturer frames cultural hybridity as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to collective identity, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes cultural hegemony with heritage discourse, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with transnational culture: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, symbolic representation, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nAt a local cultural centre, artists and community members are reassessing a cultural programme after evidence from recent experience challenged several assumptions that had previously gone unquestioned. The speaker frames cultural hybridity as a useful starting point, but stresses that its significance changes when institutional and social conditions are taken into account. This argument is refined through a comparison between collective identity and cultural hegemony, where apparently similar outcomes are shown to emerge from different underlying processes. When the discussion shifts to heritage discourse, participants distinguish correlation from explanation and consider whether the observed pattern could have been produced by another factor. They then evaluate transnational culture, acknowledging its potential benefits while also examining the trade-offs that a narrower analysis might overlook. The final concept, symbolic representation, allows the group to connect the case with wider patterns without claiming that one example proves a general rule. Throughout the listening, speakers paraphrase earlier points, qualify conclusions, and use cause, contrast, and conditional reasoning to build a more analytical account.",
+    "questions": [
+      {
+        "question_id": "VOC_7_0_7_5_CULTURE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key culture terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key culture terms in context and analyse how they relate to one another.",
+          "To understand the culture terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_CULTURE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "cultural hybridity",
+        "accepted_answers": [
+          "cultural hybridity"
+        ],
+        "explanation": "The transcript introduces cultural hybridity first."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_CULTURE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "symbolic representation",
+        "accepted_answers": [
+          "symbolic representation"
+        ],
+        "explanation": "The transcript presents symbolic representation as the final concept."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_CULTURE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with cultural hegemony?",
+        "options": [
+          "collective identity",
+          "heritage discourse",
+          "transnational culture",
+          "symbolic representation"
+        ],
+        "correct_answer": "heritage discourse",
+        "accepted_answers": [
+          "heritage discourse"
+        ],
+        "explanation": "The transcript explicitly places cultural hegemony in comparison with heritage discourse."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_CULTURE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_CULTURE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before symbolic representation?",
+        "options": [
+          "cultural hybridity",
+          "cultural hegemony",
+          "transnational culture",
+          "collective identity"
+        ],
+        "correct_answer": "transnational culture",
+        "accepted_answers": [
+          "transnational culture"
+        ],
+        "explanation": "The transcript discusses transnational culture before moving to symbolic representation."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_CULTURE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_7_0_7_5_CULTURE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "cultural hybridity"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “cultural hybridity”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_CULTURE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "cultural hegemony"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “cultural hegemony”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_CULTURE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "transnational culture"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “transnational culture”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_0_7_5_CULTURE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "culture"
+}

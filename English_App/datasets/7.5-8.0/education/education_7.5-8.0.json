@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_5_8_0_EDUCATION",
+  "version": 1,
+  "title": "Education Vocabulary — Band 7.5-8.0",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1+",
+  "difficulty_tier": "C1 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Education",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 upper terms about education.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "epistemic cognition",
+      "description_vi": "nhận thức luận về tri thức",
+      "explanation_en": "thinking about the nature, limits, and justification of knowledge",
+      "ipa": "/ɪpɪstˈɛmɪk kɒɡnˈɪʃən/",
+      "accepted_forms": [
+        "epistemic cognition"
+      ],
+      "example": "The seminar examined how epistemic cognition can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating epistemic cognition as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use epistemic cognition more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "constructivist pedagogy",
+      "description_vi": "sư phạm kiến tạo",
+      "explanation_en": "teaching based on learners actively constructing understanding",
+      "ipa": "/kənstɹˈʌktɪvˌɪst pˈɛdɐɡˌɒɡi/",
+      "accepted_forms": [
+        "constructivist pedagogy"
+      ],
+      "example": "The seminar examined how constructivist pedagogy can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating constructivist pedagogy as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use constructivist pedagogy more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "psychometric validity",
+      "description_vi": "độ giá trị tâm trắc",
+      "explanation_en": "the extent to which an assessment measures its intended construct",
+      "ipa": "/sˌa‍ɪkə‍ʊmˈɛtɹɪk valˈɪdɪti/",
+      "accepted_forms": [
+        "psychometric validity"
+      ],
+      "example": "The seminar examined how psychometric validity can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating psychometric validity as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use psychometric validity more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "educational stratification",
+      "description_vi": "sự phân tầng giáo dục",
+      "explanation_en": "the unequal distribution of educational pathways by social position",
+      "ipa": "/ˌɛd‍ʒuːkˈe‍ɪʃənə‍l stɹˌatɪfɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "educational stratification"
+      ],
+      "example": "The seminar examined how educational stratification can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating educational stratification as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use educational stratification more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "disciplinary literacy",
+      "description_vi": "năng lực đọc viết chuyên ngành",
+      "explanation_en": "the specialized ways of reading and reasoning within a discipline",
+      "ipa": "/dˈɪsɪplˌɪnəɹi lˈɪtəɹəsi/",
+      "accepted_forms": [
+        "disciplinary literacy"
+      ],
+      "example": "The seminar examined how disciplinary literacy can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating disciplinary literacy as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use disciplinary literacy more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "assessment literacy",
+      "description_vi": "năng lực đánh giá",
+      "explanation_en": "the ability to design, interpret, and use assessment appropriately",
+      "ipa": "/ɐsˈɛsmənt lˈɪtəɹəsi/",
+      "accepted_forms": [
+        "assessment literacy"
+      ],
+      "example": "The seminar examined how assessment literacy can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating assessment literacy as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use assessment literacy more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_5_8_0_EDUCATION",
+    "transcript": "During an advanced seminar on education, the lecturer frames epistemic cognition as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to constructivist pedagogy, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes psychometric validity with educational stratification, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with disciplinary literacy: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, assessment literacy, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nIn an advanced discussion at a public college, teachers and students revisit learning policy because the available evidence supports more than one plausible interpretation. Rather than treating epistemic cognition as a self-contained explanation, the speaker presents it as one analytical lens whose usefulness depends on the assumptions built into the analysis. The relationship between constructivist pedagogy and psychometric validity is then explored in greater depth: although the two may appear to point in the same direction, they can diverge once differences in context, incentives, or implementation are considered. The discussion of educational stratification introduces a further layer of complexity, since its effects may be indirect, delayed, or distributed unevenly across groups. Participants subsequently assess disciplinary literacy, weighing its apparent advantages against consequences that are less visible but potentially significant. By the time assessment literacy is introduced, the group is able to connect specific observations with broader structures while still preserving uncertainty. The listening therefore relies on embedded clauses, concession, comparison, and carefully qualified claims so that the language mirrors the analytical demands of this band.",
+    "questions": [
+      {
+        "question_id": "VOC_7_5_8_0_EDUCATION_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key education terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key education terms in context and analyse how they relate to one another.",
+          "To understand the education terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_EDUCATION_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "epistemic cognition",
+        "accepted_answers": [
+          "epistemic cognition"
+        ],
+        "explanation": "The transcript introduces epistemic cognition first."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_EDUCATION_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "assessment literacy",
+        "accepted_answers": [
+          "assessment literacy"
+        ],
+        "explanation": "The transcript presents assessment literacy as the final concept."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_EDUCATION_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with psychometric validity?",
+        "options": [
+          "constructivist pedagogy",
+          "educational stratification",
+          "disciplinary literacy",
+          "assessment literacy"
+        ],
+        "correct_answer": "educational stratification",
+        "accepted_answers": [
+          "educational stratification"
+        ],
+        "explanation": "The transcript explicitly places psychometric validity in comparison with educational stratification."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_EDUCATION_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_EDUCATION_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before assessment literacy?",
+        "options": [
+          "epistemic cognition",
+          "psychometric validity",
+          "disciplinary literacy",
+          "constructivist pedagogy"
+        ],
+        "correct_answer": "disciplinary literacy",
+        "accepted_answers": [
+          "disciplinary literacy"
+        ],
+        "explanation": "The transcript discusses disciplinary literacy before moving to assessment literacy."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_EDUCATION_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_7_5_8_0_EDUCATION_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "epistemic cognition"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “epistemic cognition”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_EDUCATION_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "psychometric validity"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “psychometric validity”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_EDUCATION_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "disciplinary literacy"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “disciplinary literacy”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_5_8_0_EDUCATION",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "education"
+}

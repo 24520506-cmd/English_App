@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_0_6_5_ENVIRONMENT",
+  "version": 1,
+  "title": "Environment Vocabulary — Band 6.0-6.5",
+  "band_id": "6_0_6_5",
+  "band": "6.0-6.5",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Environment",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 upper terms about environment.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "carbon footprint",
+      "description_vi": "dấu chân carbon",
+      "explanation_en": "the total greenhouse gases produced by an activity or person",
+      "ipa": "/kˈɑːbən fˈʊtpɹɪnt/",
+      "accepted_forms": [
+        "carbon footprint"
+      ],
+      "example": "The discussion used carbon footprint to explain an important issue in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say carbon footprint is central to this environment problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at carbon footprint helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a environment context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "biodiversity",
+      "description_vi": "đa dạng sinh học",
+      "explanation_en": "the variety of plant and animal life in an area",
+      "ipa": "/bˌa‍ɪə‍ʊda‍ɪvˈɜːsɪti/",
+      "accepted_forms": [
+        "biodiversity"
+      ],
+      "example": "The discussion used biodiversity to explain an important issue in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say biodiversity is central to this environment problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at biodiversity helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a environment context.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "ecosystem",
+      "description_vi": "hệ sinh thái",
+      "explanation_en": "a community of organisms interacting with their environment",
+      "ipa": "/ˈiːkə‍ʊsˌɪstəm/",
+      "accepted_forms": [
+        "ecosystem"
+      ],
+      "example": "The discussion used ecosystem to explain an important issue in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say ecosystem is central to this environment problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at ecosystem helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a environment context.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "fossil fuel",
+      "description_vi": "nhiên liệu hóa thạch",
+      "explanation_en": "coal, oil, or gas formed from ancient organic material",
+      "ipa": "/fˈɒsə‍l fjˈuːəl/",
+      "accepted_forms": [
+        "fossil fuel"
+      ],
+      "example": "The discussion used fossil fuel to explain an important issue in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say fossil fuel is central to this environment problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at fossil fuel helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a environment context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "habitat loss",
+      "description_vi": "mất môi trường sống",
+      "explanation_en": "the destruction or reduction of a species’ natural home",
+      "ipa": "/hˈabɪtˌat lˈɒs/",
+      "accepted_forms": [
+        "habitat loss"
+      ],
+      "example": "The discussion used habitat loss to explain an important issue in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say habitat loss is central to this environment problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at habitat loss helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a environment context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "resource depletion",
+      "description_vi": "sự cạn kiệt tài nguyên",
+      "explanation_en": "the consumption of resources faster than they can recover",
+      "ipa": "/ɹɪzˈɔːs dɪplˈiːʃən/",
+      "accepted_forms": [
+        "resource depletion"
+      ],
+      "example": "The discussion used resource depletion to explain an important issue in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say resource depletion is central to this environment problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at resource depletion helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a environment context.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_0_6_5_ENVIRONMENT",
+    "transcript": "In a workshop on environment, the speaker begins with carbon footprint and asks participants to connect the term with a realistic example. The group then considers biodiversity, noting that its effects may differ across people and situations. Next, they compare ecosystem with fossil fuel so that the distinction is clear rather than purely theoretical. A participant argues that habitat loss deserves attention because it can influence decisions over time. The speaker closes by linking these points to resource depletion. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nAt a coastal town council, residents and environmental officers are examining environmental planning after a recent change created several practical concerns. The speaker opens with carbon footprint, explaining not only what it means in this context but also why it has become relevant. They then turn to biodiversity, which is compared with ecosystem so that listeners can see how the two ideas overlap while still producing different consequences. Although some participants initially support the current approach, the discussion of fossil fuel reveals a weakness that had not been obvious at first. The speaker therefore introduces habitat loss as a possible way to respond, while noting that it may solve one problem without removing every risk. Finally, resource depletion is used to connect the individual examples to the wider situation. The conversation develops through explanation, comparison, and cause-and-effect reasoning, which allows each target term to appear naturally inside a coherent account of the topic.",
+    "questions": [
+      {
+        "question_id": "VOC_6_0_6_5_ENVIRONMENT_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key environment terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key environment terms in context and analyse how they relate to one another.",
+          "To understand the environment terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_ENVIRONMENT_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "carbon footprint",
+        "accepted_answers": [
+          "carbon footprint"
+        ],
+        "explanation": "The transcript introduces carbon footprint first."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_ENVIRONMENT_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "resource depletion",
+        "accepted_answers": [
+          "resource depletion"
+        ],
+        "explanation": "The transcript presents resource depletion as the final concept."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_ENVIRONMENT_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with ecosystem?",
+        "options": [
+          "biodiversity",
+          "fossil fuel",
+          "habitat loss",
+          "resource depletion"
+        ],
+        "correct_answer": "fossil fuel",
+        "accepted_answers": [
+          "fossil fuel"
+        ],
+        "explanation": "The transcript explicitly places ecosystem in comparison with fossil fuel."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_ENVIRONMENT_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_ENVIRONMENT_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before resource depletion?",
+        "options": [
+          "carbon footprint",
+          "ecosystem",
+          "habitat loss",
+          "biodiversity"
+        ],
+        "correct_answer": "habitat loss",
+        "accepted_answers": [
+          "habitat loss"
+        ],
+        "explanation": "The transcript discusses habitat loss before moving to resource depletion."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_ENVIRONMENT_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_6_0_6_5_ENVIRONMENT_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "carbon footprint"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “carbon footprint”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_ENVIRONMENT_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "ecosystem"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “ecosystem”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_ENVIRONMENT_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "habitat loss"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “habitat loss”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_0_6_5_ENVIRONMENT",
+      "source": "tts",
+      "file_name": "AUD_VOC_6_0_6_5_ENVIRONMENT.wav",
+      "file_url": null,
+      "duration_seconds": 102.925,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
+    }
+  ],
+  "topic_id": "environment"
+}

@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_5_7_0_TECHNOLOGY",
+  "version": 1,
+  "title": "Technology Vocabulary — Band 6.5-7.0",
+  "band_id": "6_5_7_0",
+  "band": "6.5-7.0",
+  "cefr_reference": "B2+/C1",
+  "difficulty_tier": "C1 threshold",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Technology",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 threshold terms about technology.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "algorithmic bias",
+      "description_vi": "thiên lệch thuật toán",
+      "explanation_en": "systematic unfairness produced by an algorithm or its data",
+      "ipa": "/ˌalɡəɹˈɪθmɪk bˈa‍ɪ‍əs/",
+      "accepted_forms": [
+        "algorithmic bias"
+      ],
+      "example": "The discussion used algorithmic bias to explain an important issue in technology.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say algorithmic bias is central to this technology problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at algorithmic bias helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a technology context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "digital divide",
+      "description_vi": "khoảng cách số",
+      "explanation_en": "inequality in access to digital technology and skills",
+      "ipa": "/dˈɪd‍ʒɪtə‍l dɪvˈa‍ɪd/",
+      "accepted_forms": [
+        "digital divide"
+      ],
+      "example": "The discussion used digital divide to explain an important issue in technology.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say digital divide is central to this technology problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at digital divide helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a technology context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "data governance",
+      "description_vi": "quản trị dữ liệu",
+      "explanation_en": "policies and responsibilities for managing data securely and effectively",
+      "ipa": "/dˈe‍ɪtə ɡˈʌvənəns/",
+      "accepted_forms": [
+        "data governance"
+      ],
+      "example": "The discussion used data governance to explain an important issue in technology.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say data governance is central to this technology problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at data governance helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a technology context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "disruptive technology",
+      "description_vi": "công nghệ đột phá",
+      "explanation_en": "an innovation that significantly changes an established market or practice",
+      "ipa": "/dɪsɹˈʌptɪv tɛknˈɒləd‍ʒi/",
+      "accepted_forms": [
+        "disruptive technology"
+      ],
+      "example": "The discussion used disruptive technology to explain an important issue in technology.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say disruptive technology is central to this technology problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at disruptive technology helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a technology context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "machine learning",
+      "description_vi": "học máy",
+      "explanation_en": "a method enabling computers to learn patterns from data",
+      "ipa": "/məʃˈiːn lˈɜːnɪŋ/",
+      "accepted_forms": [
+        "machine learning"
+      ],
+      "example": "The discussion used machine learning to explain an important issue in technology.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say machine learning is central to this technology problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at machine learning helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a technology context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "technological obsolescence",
+      "description_vi": "sự lỗi thời công nghệ",
+      "explanation_en": "the process by which technology becomes outdated or unusable",
+      "ipa": "/tˌɛknəlˈɒd‍ʒɪkə‍l ˌɒbsəlˈɛsəns/",
+      "accepted_forms": [
+        "technological obsolescence"
+      ],
+      "example": "The discussion used technological obsolescence to explain an important issue in technology.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say technological obsolescence is central to this technology problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at technological obsolescence helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a technology context.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_5_7_0_TECHNOLOGY",
+    "transcript": "A seminar on technology opens by examining algorithmic bias as a useful starting point rather than a complete explanation. The speaker then links digital divide to differences in context, warning that the same pattern may have unequal effects. When the group turns to data governance, they contrast it with disruptive technology to show how apparently similar ideas can lead to different interpretations. Attention then shifts to machine learning, which one participant describes as important for understanding longer-term consequences. Finally, the discussion considers technological obsolescence and how it interacts with the earlier concepts. The seminar concludes that strong analysis should distinguish evidence, interpretation and assumption, and should use evidence from the specific context before making broad claims.\n\nDuring a review at a community technology centre, staff and local users consider digital services from several perspectives because a simple solution has proved insufficient. The discussion begins with algorithmic bias; while the term appears straightforward, its practical effect depends on who is affected and under what conditions. This becomes clearer when digital divide is contrasted with data governance, since the two concepts may interact even though they describe different parts of the situation. The speaker then examines disruptive technology, arguing that its value cannot be judged without considering both immediate outcomes and longer-term consequences. A further complication arises with machine learning: although it may improve one aspect of the problem, it can create trade-offs elsewhere. By introducing technological obsolescence, the group moves from isolated examples to a broader interpretation of the issue. Rather than accepting the first explanation, participants compare evidence, qualify their claims, and identify the circumstances in which a different conclusion might be justified.",
+    "questions": [
+      {
+        "question_id": "VOC_6_5_7_0_TECHNOLOGY_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key technology terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key technology terms in context and analyse how they relate to one another.",
+          "To understand the technology terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_TECHNOLOGY_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "algorithmic bias",
+        "accepted_answers": [
+          "algorithmic bias"
+        ],
+        "explanation": "The transcript introduces algorithmic bias first."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_TECHNOLOGY_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "technological obsolescence",
+        "accepted_answers": [
+          "technological obsolescence"
+        ],
+        "explanation": "The transcript presents technological obsolescence as the final concept."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_TECHNOLOGY_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with data governance?",
+        "options": [
+          "digital divide",
+          "disruptive technology",
+          "machine learning",
+          "technological obsolescence"
+        ],
+        "correct_answer": "disruptive technology",
+        "accepted_answers": [
+          "disruptive technology"
+        ],
+        "explanation": "The transcript explicitly places data governance in comparison with disruptive technology."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_TECHNOLOGY_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_TECHNOLOGY_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before technological obsolescence?",
+        "options": [
+          "algorithmic bias",
+          "data governance",
+          "machine learning",
+          "digital divide"
+        ],
+        "correct_answer": "machine learning",
+        "accepted_answers": [
+          "machine learning"
+        ],
+        "explanation": "The transcript discusses machine learning before moving to technological obsolescence."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_TECHNOLOGY_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_6_5_7_0_TECHNOLOGY_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "algorithmic bias"
+      ],
+      "context": "You are discussing technology and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “algorithmic bias”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_TECHNOLOGY_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "data governance"
+      ],
+      "context": "You are discussing technology and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “data governance”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_TECHNOLOGY_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "machine learning"
+      ],
+      "context": "You are discussing technology and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “machine learning”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_5_7_0_TECHNOLOGY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "technology"
+}

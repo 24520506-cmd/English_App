@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_5_7_0_EDUCATION",
+  "version": 1,
+  "title": "Education Vocabulary — Band 6.5-7.0",
+  "band_id": "6_5_7_0",
+  "band": "6.5-7.0",
+  "cefr_reference": "B2+/C1",
+  "difficulty_tier": "C1 threshold",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Education",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 threshold terms about education.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "pedagogical approach",
+      "description_vi": "phương pháp sư phạm",
+      "explanation_en": "a planned method or philosophy used in teaching",
+      "ipa": "/pˌɛdɐɡˈɒɡɪkə‍l ɐpɹˈə‍ʊt‍ʃ/",
+      "accepted_forms": [
+        "pedagogical approach"
+      ],
+      "example": "The discussion used pedagogical approach to explain an important issue in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say pedagogical approach is central to this education problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at pedagogical approach helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a education context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "educational inequality",
+      "description_vi": "bất bình đẳng giáo dục",
+      "explanation_en": "unequal access to educational opportunities and outcomes",
+      "ipa": "/ˌɛd‍ʒuːkˈe‍ɪʃənə‍l ɪniːkwˈɒlɪti/",
+      "accepted_forms": [
+        "educational inequality"
+      ],
+      "example": "The discussion used educational inequality to explain an important issue in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say educational inequality is central to this education problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at educational inequality helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a education context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "formative assessment",
+      "description_vi": "đánh giá quá trình",
+      "explanation_en": "evaluation used during learning to guide improvement",
+      "ipa": "/fˈɔːmətˌɪv ɐsˈɛsmənt/",
+      "accepted_forms": [
+        "formative assessment"
+      ],
+      "example": "The discussion used formative assessment to explain an important issue in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say formative assessment is central to this education problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at formative assessment helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a education context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "learner autonomy",
+      "description_vi": "tính tự chủ của người học",
+      "explanation_en": "a learner’s ability to manage and direct their own learning",
+      "ipa": "/lˈɜːnəɹ ɔːtˈɒnəmi/",
+      "accepted_forms": [
+        "learner autonomy"
+      ],
+      "example": "The discussion used learner autonomy to explain an important issue in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say learner autonomy is central to this education problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at learner autonomy helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a education context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "interdisciplinary learning",
+      "description_vi": "học tập liên ngành",
+      "explanation_en": "learning that combines knowledge from different subjects",
+      "ipa": "/ˌɪntədˈɪsɪplˌɪnəɹi lˈɜːnɪŋ/",
+      "accepted_forms": [
+        "interdisciplinary learning"
+      ],
+      "example": "The discussion used interdisciplinary learning to explain an important issue in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say interdisciplinary learning is central to this education problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at interdisciplinary learning helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a education context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "evidence-based practice",
+      "description_vi": "thực hành dựa trên bằng chứng",
+      "explanation_en": "a method guided by reliable research and observed results",
+      "ipa": "/ˈɛvɪdənsbˈe‍ɪst pɹˈaktɪs/",
+      "accepted_forms": [
+        "evidence-based practice"
+      ],
+      "example": "The discussion used evidence-based practice to explain an important issue in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say evidence-based practice is central to this education problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at evidence-based practice helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a education context.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_5_7_0_EDUCATION",
+    "transcript": "A seminar on education opens by examining pedagogical approach as a useful starting point rather than a complete explanation. The speaker then links educational inequality to differences in context, warning that the same pattern may have unequal effects. When the group turns to formative assessment, they contrast it with learner autonomy to show how apparently similar ideas can lead to different interpretations. Attention then shifts to interdisciplinary learning, which one participant describes as important for understanding longer-term consequences. Finally, the discussion considers evidence-based practice and how it interacts with the earlier concepts. The seminar concludes that strong analysis should distinguish evidence, interpretation and assumption, and should use evidence from the specific context before making broad claims.\n\nDuring a review at a public college, teachers and students consider learning policy from several perspectives because a simple solution has proved insufficient. The discussion begins with pedagogical approach; while the term appears straightforward, its practical effect depends on who is affected and under what conditions. This becomes clearer when educational inequality is contrasted with formative assessment, since the two concepts may interact even though they describe different parts of the situation. The speaker then examines learner autonomy, arguing that its value cannot be judged without considering both immediate outcomes and longer-term consequences. A further complication arises with interdisciplinary learning: although it may improve one aspect of the problem, it can create trade-offs elsewhere. By introducing evidence-based practice, the group moves from isolated examples to a broader interpretation of the issue. Rather than accepting the first explanation, participants compare evidence, qualify their claims, and identify the circumstances in which a different conclusion might be justified.",
+    "questions": [
+      {
+        "question_id": "VOC_6_5_7_0_EDUCATION_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key education terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key education terms in context and analyse how they relate to one another.",
+          "To understand the education terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_EDUCATION_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "pedagogical approach",
+        "accepted_answers": [
+          "pedagogical approach"
+        ],
+        "explanation": "The transcript introduces pedagogical approach first."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_EDUCATION_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "evidence-based practice",
+        "accepted_answers": [
+          "evidence-based practice"
+        ],
+        "explanation": "The transcript presents evidence-based practice as the final concept."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_EDUCATION_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with formative assessment?",
+        "options": [
+          "educational inequality",
+          "learner autonomy",
+          "interdisciplinary learning",
+          "evidence-based practice"
+        ],
+        "correct_answer": "learner autonomy",
+        "accepted_answers": [
+          "learner autonomy"
+        ],
+        "explanation": "The transcript explicitly places formative assessment in comparison with learner autonomy."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_EDUCATION_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_EDUCATION_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before evidence-based practice?",
+        "options": [
+          "pedagogical approach",
+          "formative assessment",
+          "interdisciplinary learning",
+          "educational inequality"
+        ],
+        "correct_answer": "interdisciplinary learning",
+        "accepted_answers": [
+          "interdisciplinary learning"
+        ],
+        "explanation": "The transcript discusses interdisciplinary learning before moving to evidence-based practice."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_EDUCATION_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_6_5_7_0_EDUCATION_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "pedagogical approach"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “pedagogical approach”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_EDUCATION_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "formative assessment"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “formative assessment”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_EDUCATION_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "interdisciplinary learning"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “interdisciplinary learning”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_5_7_0_EDUCATION",
+      "source": "tts",
+      "file_name": "AUD_VOC_6_5_7_0_EDUCATION.wav",
+      "file_url": null,
+      "duration_seconds": 120.725,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
+    }
+  ],
+  "topic_id": "education"
+}

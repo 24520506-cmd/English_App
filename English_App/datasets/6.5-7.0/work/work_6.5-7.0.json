@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_5_7_0_WORK",
+  "version": 1,
+  "title": "Work Vocabulary — Band 6.5-7.0",
+  "band_id": "6_5_7_0",
+  "band": "6.5-7.0",
+  "cefr_reference": "B2+/C1",
+  "difficulty_tier": "C1 threshold",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Work",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 threshold terms about work.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "workforce diversification",
+      "description_vi": "đa dạng hóa lực lượng lao động",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/wˈɜːkfɔːs da‍ɪvˌɜːsɪfɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "workforce diversification"
+      ],
+      "example": "The discussion used workforce diversification to explain an important issue in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say workforce diversification is central to this work problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at workforce diversification helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a work context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "occupational mobility",
+      "description_vi": "dịch chuyển nghề nghiệp",
+      "explanation_en": "Movement between places, positions or social and economic circumstances.",
+      "ipa": "/ˌɒkjʊpˈe‍ɪʃənə‍l mə‍ʊbˈɪlɪti/",
+      "accepted_forms": [
+        "occupational mobility"
+      ],
+      "example": "The discussion used occupational mobility to explain an important issue in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say occupational mobility is central to this work problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at occupational mobility helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a work context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "organisational culture",
+      "description_vi": "văn hóa tổ chức",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/ˌɔːɡɐna‍ɪzˈe‍ɪʃənə‍l kˈʌlt‍ʃə/",
+      "accepted_forms": [
+        "organisational culture"
+      ],
+      "example": "The discussion used organisational culture to explain an important issue in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say organisational culture is central to this work problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at organisational culture helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a work context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "skills mismatch",
+      "description_vi": "lệch pha kỹ năng",
+      "explanation_en": "An ability developed through learning or practice.",
+      "ipa": "/skˈɪlz mɪsmˈat‍ʃ/",
+      "accepted_forms": [
+        "skills mismatch"
+      ],
+      "example": "The discussion used skills mismatch to explain an important issue in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say skills mismatch is central to this work problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at skills mismatch helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a work context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "labour productivity",
+      "description_vi": "năng suất lao động",
+      "explanation_en": "The amount or value of output produced from a given level of input.",
+      "ipa": "/lˈe‍ɪbə pɹˌɒdəktˈɪvɪti/",
+      "accepted_forms": [
+        "labour productivity"
+      ],
+      "example": "The discussion used labour productivity to explain an important issue in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say labour productivity is central to this work problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at labour productivity helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a work context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "remote-work arrangement",
+      "description_vi": "mô hình làm việc từ xa",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/ɹɪmˈə‍ʊtwˈɜːk ɐɹˈe‍ɪnd‍ʒmənt/",
+      "accepted_forms": [
+        "remote-work arrangement"
+      ],
+      "example": "The discussion used remote-work arrangement to explain an important issue in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say remote-work arrangement is central to this work problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at remote-work arrangement helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a work context.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_5_7_0_WORK",
+    "transcript": "A seminar on work opens by examining workforce diversification as a useful starting point rather than a complete explanation. The speaker then links occupational mobility to differences in context, warning that the same pattern may have unequal effects. When the group turns to organisational culture, they contrast it with skills mismatch to show how apparently similar ideas can lead to different interpretations. Attention then shifts to labour productivity, which one participant describes as important for understanding longer-term consequences. Finally, the discussion considers remote-work arrangement and how it interacts with the earlier concepts. The seminar concludes that strong analysis should distinguish evidence, interpretation and assumption, and should use evidence from the specific context before making broad claims.\n\nDuring a review at a medium-sized company, managers and employees consider workplace policy from several perspectives because a simple solution has proved insufficient. The discussion begins with workforce diversification; while the term appears straightforward, its practical effect depends on who is affected and under what conditions. This becomes clearer when occupational mobility is contrasted with organisational culture, since the two concepts may interact even though they describe different parts of the situation. The speaker then examines skills mismatch, arguing that its value cannot be judged without considering both immediate outcomes and longer-term consequences. A further complication arises with labour productivity: although it may improve one aspect of the problem, it can create trade-offs elsewhere. By introducing remote-work arrangement, the group moves from isolated examples to a broader interpretation of the issue. Rather than accepting the first explanation, participants compare evidence, qualify their claims, and identify the circumstances in which a different conclusion might be justified.",
+    "questions": [
+      {
+        "question_id": "VOC_6_5_7_0_WORK_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key work terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key work terms in context and analyse how they relate to one another.",
+          "To understand the work terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_WORK_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "workforce diversification",
+        "accepted_answers": [
+          "workforce diversification"
+        ],
+        "explanation": "The transcript introduces workforce diversification first."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_WORK_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "remote-work arrangement",
+        "accepted_answers": [
+          "remote-work arrangement"
+        ],
+        "explanation": "The transcript presents remote-work arrangement as the final concept."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_WORK_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with organisational culture?",
+        "options": [
+          "occupational mobility",
+          "skills mismatch",
+          "labour productivity",
+          "remote-work arrangement"
+        ],
+        "correct_answer": "skills mismatch",
+        "accepted_answers": [
+          "skills mismatch"
+        ],
+        "explanation": "The transcript explicitly places organisational culture in comparison with skills mismatch."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_WORK_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_WORK_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before remote-work arrangement?",
+        "options": [
+          "workforce diversification",
+          "organisational culture",
+          "labour productivity",
+          "occupational mobility"
+        ],
+        "correct_answer": "labour productivity",
+        "accepted_answers": [
+          "labour productivity"
+        ],
+        "explanation": "The transcript discusses labour productivity before moving to remote-work arrangement."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_WORK_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_6_5_7_0_WORK_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "workforce diversification"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “workforce diversification”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_WORK_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "organisational culture"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “organisational culture”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_WORK_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "labour productivity"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “labour productivity”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_5_7_0_WORK",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "work"
+}

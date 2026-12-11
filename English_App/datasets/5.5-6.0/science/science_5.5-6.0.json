@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_5_5_6_0_SCIENCE",
+  "version": 1,
+  "title": "Science Vocabulary — Band 5.5-6.0",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 foundation",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Science",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 foundation terms about science.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "scientific method",
+      "description_vi": "phương pháp khoa học",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/sa‍ɪ‍əntˈɪfɪk mˈɛθəd/",
+      "accepted_forms": [
+        "scientific method"
+      ],
+      "example": "The class discussed scientific method in a practical science example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does scientific method relate to this science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect scientific method to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to science.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "hypothesis",
+      "description_vi": "giả thuyết",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/ha‍ɪpˈɒθəsˌɪs/",
+      "accepted_forms": [
+        "hypothesis"
+      ],
+      "example": "The class discussed hypothesis in a practical science example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does hypothesis relate to this science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect hypothesis to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to science.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "observation",
+      "description_vi": "sự quan sát",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/ɒbzəvˈe‍ɪʃən/",
+      "accepted_forms": [
+        "observation"
+      ],
+      "example": "The class discussed observation in a practical science example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does observation relate to this science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect observation to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to science.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "reliable data",
+      "description_vi": "dữ liệu đáng tin cậy",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/ɹɪlˈa‍ɪəbə‍l dˈe‍ɪtə/",
+      "accepted_forms": [
+        "reliable data"
+      ],
+      "example": "The class discussed reliable data in a practical science example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does reliable data relate to this science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect reliable data to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to science.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "laboratory research",
+      "description_vi": "nghiên cứu phòng thí nghiệm",
+      "explanation_en": "Systematic study intended to produce or test knowledge.",
+      "ipa": "/lɐbˈɒɹətɹi ɹɪsˈɜːt‍ʃ/",
+      "accepted_forms": [
+        "laboratory research"
+      ],
+      "example": "The class discussed laboratory research in a practical science example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does laboratory research relate to this science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect laboratory research to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to science.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "technological application",
+      "description_vi": "ứng dụng công nghệ",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/tˌɛknəlˈɒd‍ʒɪkə‍l ˌaplɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "technological application"
+      ],
+      "example": "The class discussed technological application in a practical science example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does technological application relate to this science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect technological application to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to science.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_5_5_6_0_SCIENCE",
+    "transcript": "In a workshop on science, the speaker begins with scientific method and asks participants to connect the term with a realistic example. The group then considers hypothesis, noting that its effects may differ across people and situations. Next, they compare observation with reliable data so that the distinction is clear rather than purely theoretical. A participant argues that laboratory research deserves attention because it can influence decisions over time. The speaker closes by linking these points to technological application. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nThe discussion is set at a university research group, where researchers and students are reviewing a research project. They begin with scientific method, which is presented through an everyday example rather than a definition alone. When hypothesis is introduced, the speaker explains why it matters and how it can influence people's choices. The group then considers observation; although it may bring benefits, it can also create a practical difficulty. This leads to reliable data, because the participants want to compare two possible responses. They also discuss laboratory research, showing that one decision may have both a short-term advantage and a longer-term effect. By the time technological application is mentioned, the group has enough information to suggest a reasonable action. Overall, the listening links the vocabulary to one realistic situation, using cause, contrast, and consequence so that the terms are heard as part of a connected conversation.",
+    "questions": [
+      {
+        "question_id": "VOC_5_5_6_0_SCIENCE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key science terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key science terms in context and analyse how they relate to one another.",
+          "To understand the science terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_SCIENCE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "scientific method",
+        "accepted_answers": [
+          "scientific method"
+        ],
+        "explanation": "The transcript introduces scientific method first."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_SCIENCE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "technological application",
+        "accepted_answers": [
+          "technological application"
+        ],
+        "explanation": "The transcript presents technological application as the final concept."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_SCIENCE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with observation?",
+        "options": [
+          "hypothesis",
+          "reliable data",
+          "laboratory research",
+          "technological application"
+        ],
+        "correct_answer": "reliable data",
+        "accepted_answers": [
+          "reliable data"
+        ],
+        "explanation": "The transcript explicitly places observation in comparison with reliable data."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_SCIENCE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_SCIENCE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before technological application?",
+        "options": [
+          "scientific method",
+          "observation",
+          "laboratory research",
+          "hypothesis"
+        ],
+        "correct_answer": "laboratory research",
+        "accepted_answers": [
+          "laboratory research"
+        ],
+        "explanation": "The transcript discusses laboratory research before moving to technological application."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_SCIENCE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_5_5_6_0_SCIENCE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "scientific method"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “scientific method”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_SCIENCE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "observation"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “observation”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_SCIENCE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "laboratory research"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “laboratory research”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_5_5_6_0_SCIENCE",
+      "source": "tts",
+      "file_name": "AUD_VOC_5_5_6_0_SCIENCE.wav",
+      "file_url": null,
+      "duration_seconds": 100.95,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
+    }
+  ],
+  "topic_id": "science"
+}

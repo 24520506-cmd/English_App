@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_0_6_5_FINANCE",
+  "version": 1,
+  "title": "Finance Vocabulary — Band 6.0-6.5",
+  "band_id": "6_0_6_5",
+  "band": "6.0-6.5",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Finance",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 upper terms about finance.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "disposable income",
+      "description_vi": "thu nhập khả dụng",
+      "explanation_en": "Money received by a person or household from work, investments or other sources.",
+      "ipa": "/dɪspˈə‍ʊzəbə‍l ˈɪŋkʌm/",
+      "accepted_forms": [
+        "disposable income"
+      ],
+      "example": "The discussion used disposable income to explain an important issue in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say disposable income is central to this finance problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at disposable income helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a finance context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "financial literacy",
+      "description_vi": "hiểu biết tài chính",
+      "explanation_en": "The knowledge and practical ability needed to understand and use a particular area effectively.",
+      "ipa": "/fa‍ɪnˈanʃə‍l lˈɪtəɹəsi/",
+      "accepted_forms": [
+        "financial literacy"
+      ],
+      "example": "The discussion used financial literacy to explain an important issue in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say financial literacy is central to this finance problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at financial literacy helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a finance context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "market volatility",
+      "description_vi": "biến động thị trường",
+      "explanation_en": "The tendency to change rapidly and unpredictably, especially in value or conditions.",
+      "ipa": "/mˈɑːkɪt vˌɒlɐtˈɪlɪti/",
+      "accepted_forms": [
+        "market volatility"
+      ],
+      "example": "The discussion used market volatility to explain an important issue in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say market volatility is central to this finance problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at market volatility helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a finance context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "economic downturn",
+      "description_vi": "suy thoái kinh tế",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/ˌiːkənˈɒmɪk dˈa‍ʊntɜːn/",
+      "accepted_forms": [
+        "economic downturn"
+      ],
+      "example": "The discussion used economic downturn to explain an important issue in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say economic downturn is central to this finance problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at economic downturn helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a finance context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "wealth distribution",
+      "description_vi": "phân phối tài sản",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/wˈɛlθ dˌɪstɹɪbjˈuːʃən/",
+      "accepted_forms": [
+        "wealth distribution"
+      ],
+      "example": "The discussion used wealth distribution to explain an important issue in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say wealth distribution is central to this finance problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at wealth distribution helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a finance context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "purchasing power",
+      "description_vi": "sức mua",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/pˈɜːt‍ʃɪsɪŋ pˈa‍ʊə/",
+      "accepted_forms": [
+        "purchasing power"
+      ],
+      "example": "The discussion used purchasing power to explain an important issue in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say purchasing power is central to this finance problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at purchasing power helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a finance context.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_0_6_5_FINANCE",
+    "transcript": "In a workshop on finance, the speaker begins with disposable income and asks participants to connect the term with a realistic example. The group then considers financial literacy, noting that its effects may differ across people and situations. Next, they compare market volatility with economic downturn so that the distinction is clear rather than purely theoretical. A participant argues that wealth distribution deserves attention because it can influence decisions over time. The speaker closes by linking these points to purchasing power. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nAt a financial education workshop, advisers and young adults are examining personal financial decisions after a recent change created several practical concerns. The speaker opens with disposable income, explaining not only what it means in this context but also why it has become relevant. They then turn to financial literacy, which is compared with market volatility so that listeners can see how the two ideas overlap while still producing different consequences. Although some participants initially support the current approach, the discussion of economic downturn reveals a weakness that had not been obvious at first. The speaker therefore introduces wealth distribution as a possible way to respond, while noting that it may solve one problem without removing every risk. Finally, purchasing power is used to connect the individual examples to the wider situation. The conversation develops through explanation, comparison, and cause-and-effect reasoning, which allows each target term to appear naturally inside a coherent account of the topic.",
+    "questions": [
+      {
+        "question_id": "VOC_6_0_6_5_FINANCE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key finance terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key finance terms in context and analyse how they relate to one another.",
+          "To understand the finance terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_FINANCE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "disposable income",
+        "accepted_answers": [
+          "disposable income"
+        ],
+        "explanation": "The transcript introduces disposable income first."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_FINANCE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "purchasing power",
+        "accepted_answers": [
+          "purchasing power"
+        ],
+        "explanation": "The transcript presents purchasing power as the final concept."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_FINANCE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with market volatility?",
+        "options": [
+          "financial literacy",
+          "economic downturn",
+          "wealth distribution",
+          "purchasing power"
+        ],
+        "correct_answer": "economic downturn",
+        "accepted_answers": [
+          "economic downturn"
+        ],
+        "explanation": "The transcript explicitly places market volatility in comparison with economic downturn."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_FINANCE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_FINANCE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before purchasing power?",
+        "options": [
+          "disposable income",
+          "market volatility",
+          "wealth distribution",
+          "financial literacy"
+        ],
+        "correct_answer": "wealth distribution",
+        "accepted_answers": [
+          "wealth distribution"
+        ],
+        "explanation": "The transcript discusses wealth distribution before moving to purchasing power."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_FINANCE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_6_0_6_5_FINANCE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "disposable income"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “disposable income”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_FINANCE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "market volatility"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “market volatility”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_FINANCE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "wealth distribution"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “wealth distribution”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_0_6_5_FINANCE",
+      "source": "tts",
+      "file_name": "AUD_VOC_6_0_6_5_FINANCE.wav",
+      "file_url": null,
+      "duration_seconds": 105.125,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
+    }
+  ],
+  "topic_id": "finance"
+}

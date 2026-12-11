@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC__5_5_TRAVEL",
+  "version": 1,
+  "title": "Travel Vocabulary — Band <5.5",
+  "band_id": "<5_5",
+  "band": "<5.5",
+  "cefr_reference": "B1",
+  "difficulty_tier": "B1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Travel",
+  "status": "draft",
+  "objective": "Learn and use 6 B1 core terms about travel.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "destination",
+      "description_vi": "điểm đến",
+      "explanation_en": "The place a traveller intends to reach.",
+      "ipa": "/dˌɛstɪnˈe‍ɪʃən/",
+      "accepted_forms": [
+        "destination"
+      ],
+      "example": "The class discussed destination in a practical travel example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does destination relate to this travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect destination to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to travel.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "accommodation",
+      "description_vi": "chỗ ở",
+      "explanation_en": "A place where a traveller stays temporarily.",
+      "ipa": "/ɐkˌɒmədˈe‍ɪʃən/",
+      "accepted_forms": [
+        "accommodation"
+      ],
+      "example": "The class discussed accommodation in a practical travel example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does accommodation relate to this travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect accommodation to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to travel.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "departure",
+      "description_vi": "sự khởi hành",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/dɪpˈɑːt‍ʃə/",
+      "accepted_forms": [
+        "departure"
+      ],
+      "example": "The class discussed departure in a practical travel example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does departure relate to this travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect departure to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to travel.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "local transport",
+      "description_vi": "giao thông địa phương",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/lˈə‍ʊkə‍l tɹˈanspɔːt/",
+      "accepted_forms": [
+        "local transport"
+      ],
+      "example": "The class discussed local transport in a practical travel example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does local transport relate to this travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect local transport to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to travel.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "sightseeing",
+      "description_vi": "tham quan",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/sˈa‍ɪtsiːɪŋ/",
+      "accepted_forms": [
+        "sightseeing"
+      ],
+      "example": "The class discussed sightseeing in a practical travel example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does sightseeing relate to this travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect sightseeing to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to travel.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "book in advance",
+      "description_vi": "đặt trước",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/bˈʊk ɪn ɐdvˈans/",
+      "accepted_forms": [
+        "book in advance"
+      ],
+      "example": "The class discussed book in advance in a practical travel example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does book in advance relate to this travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect book in advance to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to travel.",
+      "part_of_speech": "verb phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC__5_5_TRAVEL",
+    "transcript": "A teacher leads a short discussion about travel. The first idea is destination, which the class connects to everyday situations. They then talk about accommodation and compare it with departure. One student gives an example of local transport, and another explains why sightseeing can affect people's choices. At the end, the teacher introduces book in advance. The main message is to understand the terms in context and use evidence from the specific situation before making a broad claim.\n\nThe situation takes place at a regional tourism office. Local guides and visitors are talking about tourism planning. They first discuss destination. One person gives a simple example from daily life. Next, they mention accommodation because it affects what people do. They also talk about departure, and they explain one clear problem connected with it. After that, the group looks at local transport. Some people think it is useful, but others say it can cause difficulties. The speaker then introduces sightseeing. A participant explains how it changes a normal decision. Finally, they discuss book in advance. The group agrees that people should understand these ideas before they make a choice. The discussion stays practical and uses familiar examples, so listeners can connect each term with the topic instead of learning the words separately.",
+    "questions": [
+      {
+        "question_id": "VOC__5_5_TRAVEL_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key travel terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key travel terms in context and analyse how they relate to one another.",
+          "To understand the travel terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC__5_5_TRAVEL_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "destination",
+        "accepted_answers": [
+          "destination"
+        ],
+        "explanation": "The transcript introduces destination first."
+      },
+      {
+        "question_id": "VOC__5_5_TRAVEL_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "book in advance",
+        "accepted_answers": [
+          "book in advance"
+        ],
+        "explanation": "The transcript presents book in advance as the final concept."
+      },
+      {
+        "question_id": "VOC__5_5_TRAVEL_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with departure?",
+        "options": [
+          "accommodation",
+          "local transport",
+          "sightseeing",
+          "book in advance"
+        ],
+        "correct_answer": "local transport",
+        "accepted_answers": [
+          "local transport"
+        ],
+        "explanation": "The transcript explicitly places departure in comparison with local transport."
+      },
+      {
+        "question_id": "VOC__5_5_TRAVEL_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC__5_5_TRAVEL_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before book in advance?",
+        "options": [
+          "destination",
+          "departure",
+          "sightseeing",
+          "accommodation"
+        ],
+        "correct_answer": "sightseeing",
+        "accepted_answers": [
+          "sightseeing"
+        ],
+        "explanation": "The transcript discusses sightseeing before moving to book in advance."
+      },
+      {
+        "question_id": "VOC__5_5_TRAVEL_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC__5_5_TRAVEL_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "destination"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “destination”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_TRAVEL_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "departure"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “departure”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_TRAVEL_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "sightseeing"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “sightseeing”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC__5_5_TRAVEL",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "travel"
+}

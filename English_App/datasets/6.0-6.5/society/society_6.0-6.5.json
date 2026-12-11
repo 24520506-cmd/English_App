@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_0_6_5_SOCIETY",
+  "version": 1,
+  "title": "Society Vocabulary — Band 6.0-6.5",
+  "band_id": "6_0_6_5",
+  "band": "6.0-6.5",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Society",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 upper terms about society.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "social cohesion",
+      "description_vi": "gắn kết xã hội",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/sˈə‍ʊʃə‍l kə‍ʊhˈiːʒən/",
+      "accepted_forms": [
+        "social cohesion"
+      ],
+      "example": "The discussion used social cohesion to explain an important issue in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say social cohesion is central to this society problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at social cohesion helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a society context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "demographic change",
+      "description_vi": "thay đổi nhân khẩu học",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/dˌɛməɡɹˈafɪk t‍ʃˈe‍ɪnd‍ʒ/",
+      "accepted_forms": [
+        "demographic change"
+      ],
+      "example": "The discussion used demographic change to explain an important issue in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say demographic change is central to this society problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at demographic change helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a society context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "marginalised group",
+      "description_vi": "nhóm bị gạt ra bên lề",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/mˈɑːd‍ʒɪnəlˌa‍ɪzd ɡɹˈuːp/",
+      "accepted_forms": [
+        "marginalised group"
+      ],
+      "example": "The discussion used marginalised group to explain an important issue in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say marginalised group is central to this society problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at marginalised group helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a society context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "social mobility",
+      "description_vi": "dịch chuyển xã hội",
+      "explanation_en": "Movement between places, positions or social and economic circumstances.",
+      "ipa": "/sˈə‍ʊʃə‍l mə‍ʊbˈɪlɪti/",
+      "accepted_forms": [
+        "social mobility"
+      ],
+      "example": "The discussion used social mobility to explain an important issue in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say social mobility is central to this society problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at social mobility helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a society context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "civic engagement",
+      "description_vi": "tham gia công dân",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/sˈɪvɪk ɛŋɡˈe‍ɪd‍ʒmənt/",
+      "accepted_forms": [
+        "civic engagement"
+      ],
+      "example": "The discussion used civic engagement to explain an important issue in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say civic engagement is central to this society problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at civic engagement helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a society context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "public policy",
+      "description_vi": "chính sách công",
+      "explanation_en": "A planned set of principles or actions used by an organisation or government.",
+      "ipa": "/pˈʌblɪk pˈɒlɪsi/",
+      "accepted_forms": [
+        "public policy"
+      ],
+      "example": "The discussion used public policy to explain an important issue in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say public policy is central to this society problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at public policy helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a society context.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_0_6_5_SOCIETY",
+    "transcript": "In a workshop on society, the speaker begins with social cohesion and asks participants to connect the term with a realistic example. The group then considers demographic change, noting that its effects may differ across people and situations. Next, they compare marginalised group with social mobility so that the distinction is clear rather than purely theoretical. A participant argues that civic engagement deserves attention because it can influence decisions over time. The speaker closes by linking these points to public policy. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nAt a city community forum, residents and local officials are examining social policy after a recent change created several practical concerns. The speaker opens with social cohesion, explaining not only what it means in this context but also why it has become relevant. They then turn to demographic change, which is compared with marginalised group so that listeners can see how the two ideas overlap while still producing different consequences. Although some participants initially support the current approach, the discussion of social mobility reveals a weakness that had not been obvious at first. The speaker therefore introduces civic engagement as a possible way to respond, while noting that it may solve one problem without removing every risk. Finally, public policy is used to connect the individual examples to the wider situation. The conversation develops through explanation, comparison, and cause-and-effect reasoning, which allows each target term to appear naturally inside a coherent account of the topic.",
+    "questions": [
+      {
+        "question_id": "VOC_6_0_6_5_SOCIETY_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key society terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key society terms in context and analyse how they relate to one another.",
+          "To understand the society terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_SOCIETY_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "social cohesion",
+        "accepted_answers": [
+          "social cohesion"
+        ],
+        "explanation": "The transcript introduces social cohesion first."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_SOCIETY_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "public policy",
+        "accepted_answers": [
+          "public policy"
+        ],
+        "explanation": "The transcript presents public policy as the final concept."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_SOCIETY_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with marginalised group?",
+        "options": [
+          "demographic change",
+          "social mobility",
+          "civic engagement",
+          "public policy"
+        ],
+        "correct_answer": "social mobility",
+        "accepted_answers": [
+          "social mobility"
+        ],
+        "explanation": "The transcript explicitly places marginalised group in comparison with social mobility."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_SOCIETY_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_SOCIETY_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before public policy?",
+        "options": [
+          "social cohesion",
+          "marginalised group",
+          "civic engagement",
+          "demographic change"
+        ],
+        "correct_answer": "civic engagement",
+        "accepted_answers": [
+          "civic engagement"
+        ],
+        "explanation": "The transcript discusses civic engagement before moving to public policy."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_SOCIETY_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_6_0_6_5_SOCIETY_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "social cohesion"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “social cohesion”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_SOCIETY_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "marginalised group"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “marginalised group”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_SOCIETY_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "civic engagement"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “civic engagement”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_0_6_5_SOCIETY",
+      "source": "tts",
+      "file_name": "AUD_VOC_6_0_6_5_SOCIETY.wav",
+      "file_url": null,
+      "duration_seconds": 103.05,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
+    }
+  ],
+  "topic_id": "society"
+}

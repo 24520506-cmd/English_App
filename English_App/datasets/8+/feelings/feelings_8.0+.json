@@ -1,5 +1,5 @@
 {
-  "lesson_id": "L005",
+  "lesson_id": "FEELINGS_8_0_PLUS",
   "version": 1,
   "title": "The Paradox of Emotional Awareness",
   "band_id": "8_0_PLUS",
@@ -21,7 +21,6 @@
       "accepted_forms": [
         "emotional ambivalence"
       ],
-      "audio_asset_id": null,
       "example": "She felt emotional ambivalence about moving abroad.",
       "dialogue": [
         {
@@ -44,7 +43,6 @@
       "accepted_forms": [
         "affective forecasting"
       ],
-      "audio_asset_id": null,
       "example": "Affective forecasting is not always accurate.",
       "dialogue": [
         {
@@ -67,7 +65,6 @@
       "accepted_forms": [
         "emotional dysregulation"
       ],
-      "audio_asset_id": null,
       "example": "Prolonged stress can make emotional dysregulation harder to manage.",
       "dialogue": [
         {
@@ -90,7 +87,6 @@
       "accepted_forms": [
         "cognitive reappraisal"
       ],
-      "audio_asset_id": null,
       "example": "Cognitive reappraisal helped him see criticism as useful feedback.",
       "dialogue": [
         {
@@ -113,7 +109,6 @@
       "accepted_forms": [
         "vicarious distress"
       ],
-      "audio_asset_id": null,
       "example": "Watching the upsetting news caused vicarious distress.",
       "dialogue": [
         {
@@ -136,7 +131,6 @@
       "accepted_forms": [
         "emotional granularity"
       ],
-      "audio_asset_id": null,
       "example": "Emotional granularity helps us tell frustration from disappointment.",
       "dialogue": [
         {
@@ -159,7 +153,6 @@
       "accepted_forms": [
         "hedonic adaptation"
       ],
-      "audio_asset_id": null,
       "example": "Hedonic adaptation can make a promotion feel ordinary over time.",
       "dialogue": [
         {
@@ -182,7 +175,6 @@
       "accepted_forms": [
         "equanimity"
       ],
-      "audio_asset_id": null,
       "example": "She responded to the unexpected criticism with equanimity.",
       "dialogue": [
         {
@@ -199,7 +191,7 @@
   ],
   "listening": {
     "audio_asset_id": "L005_AUDIO_01",
-    "transcript": "Were emotional intelligence merely a matter of recognizing happiness, anger, or sadness, navigating human relationships would be considerably less demanding. In reality, our emotional lives are shaped by competing motivations, imperfect predictions, and subtle psychological processes that frequently escape conscious attention. Far from being irrational interruptions to otherwise logical thinking, emotions can provide valuable information about our priorities, expectations, and social environments.\n\nConsider emotional ambivalence, the experience of holding conflicting feelings toward the same situation. A researcher who receives an offer to work at a prestigious institution overseas may feel exhilarated by the opportunity while simultaneously grieving the prospect of leaving family behind. These reactions are not necessarily inconsistent. Rather, they reflect the fact that a single decision can satisfy one important value while threatening another.\n\nComplicating matters further is affective forecasting, our attempt to predict how future events will make us feel. People often assume that a major achievement will bring lasting satisfaction or that an embarrassing failure will remain painful indefinitely. Yet such predictions can be inaccurate because we tend to underestimate our capacity to adjust to changing circumstances.\n\nThis adjustment is partly explained by hedonic adaptation. Following a significant promotion, for instance, an employee may initially experience considerable excitement. Several months later, however, the new position may feel ordinary, even though the responsibilities and financial benefits remain unchanged. What once seemed extraordinary gradually becomes part of everyday life.\n\nNevertheless, adaptation should not be confused with emotional indifference. Some individuals experience emotional dysregulation, finding it difficult to manage the intensity or duration of their emotional responses. Under sustained pressure, relatively minor setbacks may provoke reactions that feel disproportionate to the immediate situation. Such experiences cannot always be resolved through determination alone, and appropriate support may be beneficial.\n\nOne strategy for responding more constructively to challenging situations is cognitive reappraisal. Rather than interpreting critical feedback as evidence of personal inadequacy, an individual might reconsider it as information that could support improvement. This shift does not require denying disappointment; instead, it changes the meaning assigned to the event.\n\nOur emotional experiences are also influenced by the people around us. Vicarious distress may arise when we witness someone else's suffering and become emotionally unsettled ourselves. Although this response can reflect sensitivity to others, intense distress may sometimes interfere with our ability to offer practical assistance.\n\nAn additional dimension of emotional intelligence is emotional granularity, the ability to distinguish between closely related feelings. Someone who describes every unpleasant experience as stress may overlook whether they are actually disappointed, embarrassed, frustrated, or uncertain. More precise emotional language can make it easier to identify what kind of response would be appropriate.\n\nPerhaps the most demanding quality to cultivate is equanimity. Unlike emotional suppression, equanimity does not involve pretending that difficult feelings are absent. It refers to maintaining a degree of steadiness while acknowledging that circumstances and emotional states are constantly changing.\n\nTaken together, these concepts challenge the assumption that emotional maturity means remaining positive regardless of circumstances. A more realistic understanding recognizes that emotions are dynamic, context-dependent, and sometimes contradictory. Rather than striving for uninterrupted happiness, we may benefit more from developing the capacity to interpret our experiences accurately, reconsider our assumptions, and respond with flexibility.\n\nUltimately, the purpose of emotional awareness is not to eliminate uncertainty or discomfort. It is to engage with those experiences without allowing them to dictate every judgment we make. Only by accepting the complexity of our emotional lives can we begin to respond to ourselves and others with greater clarity and understanding.",
+    "transcript": "Were emotional intelligence merely a matter of recognizing happiness, anger, or sadness, navigating human relationships would be considerably less demanding. In reality, our emotional lives are shaped by competing motivations, imperfect predictions, and subtle psychological processes that frequently escape conscious attention. Far from being irrational interruptions to otherwise logical thinking, emotions can provide valuable information about our priorities, expectations, and social environments.\n\nThe seminar at a university wellbeing workshop approaches emotional wellbeing as a contested field in which definitions, evidence, and interpretation are mutually dependent rather than neatly separable. The speaker initially uses emotional ambivalence to establish an analytical frame, yet immediately qualifies its explanatory reach by asking what assumptions make the category meaningful in the first place. This problem becomes more pronounced when affective forecasting is set against emotional dysregulation: what appears to be a straightforward contrast may dissolve once causal mechanisms, institutional incentives, and asymmetries of power are examined simultaneously. The treatment of cognitive reappraisal complicates the analysis further, because its consequences can be recursive—altering the very conditions through which later evidence is interpreted. Participants then scrutinise vicarious distress, not simply in terms of whether it works, but according to whose interests it serves, which costs remain hidden, and what alternative account could explain the same observations. The final concept, emotional granularity, is used to synthesise the discussion without closing it down. Consequently, the listening employs subordination, nominalisation, concession, and multi-layered qualification, requiring listeners to track relationships between claims rather than merely identify isolated facts. The seminar further invokes hedonic adaptation, not as an ornamental label but as a concept that reconfigures the analytical relationship between the preceding claims. The seminar further invokes equanimity, not as an ornamental label but as a concept that reconfigures the analytical relationship between the preceding claims.",
     "questions": [
       {
         "question_id": "L005_Q01",
@@ -212,7 +204,10 @@
           "The new role offers no advantages."
         ],
         "correct_answer": "The opportunity supports a career goal but involves leaving family behind.",
-        "explanation": "One decision can satisfy an important value while threatening another."
+        "explanation": "One decision can satisfy an important value while threatening another.",
+        "accepted_answers": [
+          "The opportunity supports a career goal but involves leaving family behind."
+        ]
       },
       {
         "question_id": "L005_Q02",
@@ -225,7 +220,10 @@
           "Predictions are irrelevant to decision-making."
         ],
         "correct_answer": "People may misjudge how long future feelings will last.",
-        "explanation": "The speaker says people underestimate their ability to adapt to changed circumstances."
+        "explanation": "The speaker says people underestimate their ability to adapt to changed circumstances.",
+        "accepted_answers": [
+          "People may misjudge how long future feelings will last."
+        ]
       },
       {
         "question_id": "L005_Q03",
@@ -238,7 +236,10 @@
           "An employee feels excited every day without change."
         ],
         "correct_answer": "An employee feels that an initially exciting promotion has become ordinary.",
-        "explanation": "The promotion feels ordinary after several months despite unchanged benefits."
+        "explanation": "The promotion feels ordinary after several months despite unchanged benefits.",
+        "accepted_answers": [
+          "An employee feels that an initially exciting promotion has become ordinary."
+        ]
       },
       {
         "question_id": "L005_Q04",
@@ -251,7 +252,10 @@
           "Equanimity is only possible in positive situations."
         ],
         "correct_answer": "Equanimity means remaining steady while acknowledging feelings.",
-        "explanation": "The passage explicitly contrasts steadiness with pretending feelings are absent."
+        "explanation": "The passage explicitly contrasts steadiness with pretending feelings are absent.",
+        "accepted_answers": [
+          "Equanimity means remaining steady while acknowledging feelings."
+        ]
       },
       {
         "question_id": "L005_Q05",
@@ -261,7 +265,8 @@
         "accepted_answers": [
           "affective forecasting"
         ],
-        "explanation": "The passage defines affective forecasting as predicting future feelings."
+        "explanation": "The passage defines affective forecasting as predicting future feelings.",
+        "question": "Complicating matters further is _____, our attempt to predict how future events will make us feel."
       },
       {
         "question_id": "L005_Q06",
@@ -271,7 +276,8 @@
         "accepted_answers": [
           "cognitive reappraisal"
         ],
-        "explanation": "The passage introduces reinterpreting feedback as an example."
+        "explanation": "The passage introduces reinterpreting feedback as an example.",
+        "question": "One strategy for responding more constructively to challenging situations is _____."
       },
       {
         "question_id": "L005_Q07",
@@ -281,7 +287,8 @@
         "accepted_answers": [
           "emotional granularity"
         ],
-        "explanation": "The phrase refers to distinguishing closely related emotions."
+        "explanation": "The phrase refers to distinguishing closely related emotions.",
+        "question": "An additional dimension of emotional intelligence is _____, the ability to distinguish between closely related feelings."
       }
     ],
     "listening_config": {
@@ -301,7 +308,7 @@
       "context": "You have received a scholarship abroad, but accepting it means being far from your family.",
       "role": "Student speaking to a close friend",
       "communicative_goal": "Explain your conflicting feelings about the opportunity.",
-      "instruction": "Write one sentence expressing your feelings using “emotional ambivalence”."
+      "instruction": "Write 2–3 sentences using “emotional ambivalence”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "L005_W02",
@@ -312,7 +319,7 @@
       "context": "Your supervisor has given constructive criticism about a project you worked hard on.",
       "role": "Employee explaining their response to a colleague",
       "communicative_goal": "Describe how you changed your interpretation of the feedback.",
-      "instruction": "Write one sentence using “cognitive reappraisal”."
+      "instruction": "Write 2–3 sentences using “cognitive reappraisal”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "L005_W03",
@@ -323,21 +330,22 @@
       "context": "A group discussion becomes tense after a disagreement, but you remain calm and listen.",
       "role": "Team member reflecting on the discussion",
       "communicative_goal": "Explain how you handled the situation without denying your feelings.",
-      "instruction": "Write one sentence using “equanimity”."
+      "instruction": "Write 2–3 sentences using “equanimity”. Make the meaning clear from the context."
     }
   ],
   "audio_assets": [
     {
       "asset_id": "L005_AUDIO_01",
-      "source": "tts",
-      "source_text": "Were emotional intelligence merely a matter of recognizing happiness, anger, or sadness, navigating human relationships would be considerably less demanding. In reality, our emotional lives are shaped by competing motivations, imperfect predictions, and subtle psychological processes that frequently escape conscious attention. Far from being irrational interruptions to otherwise logical thinking, emotions can provide valuable information about our priorities, expectations, and social environments.\n\nConsider emotional ambivalence, the experience of holding conflicting feelings toward the same situation. A researcher who receives an offer to work at a prestigious institution overseas may feel exhilarated by the opportunity while simultaneously grieving the prospect of leaving family behind. These reactions are not necessarily inconsistent. Rather, they reflect the fact that a single decision can satisfy one important value while threatening another.\n\nComplicating matters further is affective forecasting, our attempt to predict how future events will make us feel. People often assume that a major achievement will bring lasting satisfaction or that an embarrassing failure will remain painful indefinitely. Yet such predictions can be inaccurate because we tend to underestimate our capacity to adjust to changing circumstances.\n\nThis adjustment is partly explained by hedonic adaptation. Following a significant promotion, for instance, an employee may initially experience considerable excitement. Several months later, however, the new position may feel ordinary, even though the responsibilities and financial benefits remain unchanged. What once seemed extraordinary gradually becomes part of everyday life.\n\nNevertheless, adaptation should not be confused with emotional indifference. Some individuals experience emotional dysregulation, finding it difficult to manage the intensity or duration of their emotional responses. Under sustained pressure, relatively minor setbacks may provoke reactions that feel disproportionate to the immediate situation. Such experiences cannot always be resolved through determination alone, and appropriate support may be beneficial.\n\nOne strategy for responding more constructively to challenging situations is cognitive reappraisal. Rather than interpreting critical feedback as evidence of personal inadequacy, an individual might reconsider it as information that could support improvement. This shift does not require denying disappointment; instead, it changes the meaning assigned to the event.\n\nOur emotional experiences are also influenced by the people around us. Vicarious distress may arise when we witness someone else's suffering and become emotionally unsettled ourselves. Although this response can reflect sensitivity to others, intense distress may sometimes interfere with our ability to offer practical assistance.\n\nAn additional dimension of emotional intelligence is emotional granularity, the ability to distinguish between closely related feelings. Someone who describes every unpleasant experience as stress may overlook whether they are actually disappointed, embarrassed, frustrated, or uncertain. More precise emotional language can make it easier to identify what kind of response would be appropriate.\n\nPerhaps the most demanding quality to cultivate is equanimity. Unlike emotional suppression, equanimity does not involve pretending that difficult feelings are absent. It refers to maintaining a degree of steadiness while acknowledging that circumstances and emotional states are constantly changing.\n\nTaken together, these concepts challenge the assumption that emotional maturity means remaining positive regardless of circumstances. A more realistic understanding recognizes that emotions are dynamic, context-dependent, and sometimes contradictory. Rather than striving for uninterrupted happiness, we may benefit more from developing the capacity to interpret our experiences accurately, reconsider our assumptions, and respond with flexibility.\n\nUltimately, the purpose of emotional awareness is not to eliminate uncertainty or discomfort. It is to engage with those experiences without allowing them to dictate every judgment we make. Only by accepting the complexity of our emotional lives can we begin to respond to ourselves and others with greater clarity and understanding.",
-      "voice": "af_heart",
-      "speed": 1.05,
-      "file_name": "feelings_8.5+.wav",
+      "source": "upload",
+      "file_name": "feelings_8.0+.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "review_status": "pending"
+      "duration_seconds": 276.0,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
     }
   ],
-  "band": "8+"
+  "band": "8+",
+  "topic_id": "feelings"
 }

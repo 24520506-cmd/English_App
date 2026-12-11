@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_5_8_0_TRAVEL",
+  "version": 1,
+  "title": "Travel Vocabulary — Band 7.5-8.0",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1+",
+  "difficulty_tier": "C1 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Travel",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 upper terms about travel.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "tourism leakage",
+      "description_vi": "thất thoát doanh thu du lịch",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/tˈʊ‍əɹɪzəm lˈiːkɪd‍ʒ/",
+      "accepted_forms": [
+        "tourism leakage"
+      ],
+      "example": "The seminar examined how tourism leakage can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating tourism leakage as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use tourism leakage more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "destination gentrification",
+      "description_vi": "sang hóa điểm đến",
+      "explanation_en": "The place a traveller intends to reach.",
+      "ipa": "/dˌɛstɪnˈe‍ɪʃən d‍ʒˌɛntɹɪfɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "destination gentrification"
+      ],
+      "example": "The seminar examined how destination gentrification can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating destination gentrification as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use destination gentrification more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "overtourism mitigation",
+      "description_vi": "giảm thiểu quá tải du lịch",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/ˌə‍ʊvətˈʊ‍əɹɪzəm mˌɪtɪɡˈe‍ɪʃən/",
+      "accepted_forms": [
+        "overtourism mitigation"
+      ],
+      "example": "The seminar examined how overtourism mitigation can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating overtourism mitigation as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use overtourism mitigation more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "experiential authenticity",
+      "description_vi": "tính chân thực trải nghiệm",
+      "explanation_en": "The perceived genuineness or faithfulness of an experience, practice or representation.",
+      "ipa": "/ɛkspˌi‍əɹɪˈɛnʃə‍l ɔːθəntˈɪsɪti/",
+      "accepted_forms": [
+        "experiential authenticity"
+      ],
+      "example": "The seminar examined how experiential authenticity can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating experiential authenticity as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use experiential authenticity more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "tourism-dependency syndrome",
+      "description_vi": "hội chứng phụ thuộc du lịch",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/tˈʊ‍əɹɪzəmdɪpˈɛndənsi sˈɪndɹə‍ʊm/",
+      "accepted_forms": [
+        "tourism-dependency syndrome"
+      ],
+      "example": "The seminar examined how tourism-dependency syndrome can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating tourism-dependency syndrome as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use tourism-dependency syndrome more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "heritage dissonance",
+      "description_vi": "xung đột diễn giải di sản",
+      "explanation_en": "Cultural or natural traditions, places and practices passed from one generation to another.",
+      "ipa": "/hˈɛɹɪtɪd‍ʒ dˈɪsənəns/",
+      "accepted_forms": [
+        "heritage dissonance"
+      ],
+      "example": "The seminar examined how heritage dissonance can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating heritage dissonance as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use heritage dissonance more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_5_8_0_TRAVEL",
+    "transcript": "During an advanced seminar on travel, the lecturer frames tourism leakage as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to destination gentrification, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes overtourism mitigation with experiential authenticity, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with tourism-dependency syndrome: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, heritage dissonance, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nIn an advanced discussion at a regional tourism office, local guides and visitors revisit tourism planning because the available evidence supports more than one plausible interpretation. Rather than treating tourism leakage as a self-contained explanation, the speaker presents it as one analytical lens whose usefulness depends on the assumptions built into the analysis. The relationship between destination gentrification and overtourism mitigation is then explored in greater depth: although the two may appear to point in the same direction, they can diverge once differences in context, incentives, or implementation are considered. The discussion of experiential authenticity introduces a further layer of complexity, since its effects may be indirect, delayed, or distributed unevenly across groups. Participants subsequently assess tourism-dependency syndrome, weighing its apparent advantages against consequences that are less visible but potentially significant. By the time heritage dissonance is introduced, the group is able to connect specific observations with broader structures while still preserving uncertainty. The listening therefore relies on embedded clauses, concession, comparison, and carefully qualified claims so that the language mirrors the analytical demands of this band.",
+    "questions": [
+      {
+        "question_id": "VOC_7_5_8_0_TRAVEL_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key travel terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key travel terms in context and analyse how they relate to one another.",
+          "To understand the travel terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_TRAVEL_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "tourism leakage",
+        "accepted_answers": [
+          "tourism leakage"
+        ],
+        "explanation": "The transcript introduces tourism leakage first."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_TRAVEL_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "heritage dissonance",
+        "accepted_answers": [
+          "heritage dissonance"
+        ],
+        "explanation": "The transcript presents heritage dissonance as the final concept."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_TRAVEL_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with overtourism mitigation?",
+        "options": [
+          "destination gentrification",
+          "experiential authenticity",
+          "tourism-dependency syndrome",
+          "heritage dissonance"
+        ],
+        "correct_answer": "experiential authenticity",
+        "accepted_answers": [
+          "experiential authenticity"
+        ],
+        "explanation": "The transcript explicitly places overtourism mitigation in comparison with experiential authenticity."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_TRAVEL_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_TRAVEL_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before heritage dissonance?",
+        "options": [
+          "tourism leakage",
+          "overtourism mitigation",
+          "tourism-dependency syndrome",
+          "destination gentrification"
+        ],
+        "correct_answer": "tourism-dependency syndrome",
+        "accepted_answers": [
+          "tourism-dependency syndrome"
+        ],
+        "explanation": "The transcript discusses tourism-dependency syndrome before moving to heritage dissonance."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_TRAVEL_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_7_5_8_0_TRAVEL_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "tourism leakage"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “tourism leakage”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_TRAVEL_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "overtourism mitigation"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “overtourism mitigation”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_TRAVEL_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "tourism-dependency syndrome"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “tourism-dependency syndrome”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_5_8_0_TRAVEL",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "travel"
+}

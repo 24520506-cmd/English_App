@@ -19,7 +19,6 @@
       "accepted_forms": [
         "inflation"
       ],
-      "audio_asset_id": null,
       "example": "Inflation can reduce the value of savings.",
       "dialogue": [
         {
@@ -42,7 +41,6 @@
       "accepted_forms": [
         "purchasing power"
       ],
-      "audio_asset_id": null,
       "example": "Higher prices can reduce our purchasing power.",
       "dialogue": [
         {
@@ -65,7 +63,6 @@
       "accepted_forms": [
         "disposable income"
       ],
-      "audio_asset_id": null,
       "example": "Daniel had less flexibility with his disposable income.",
       "dialogue": [
         {
@@ -88,7 +85,6 @@
       "accepted_forms": [
         "financial burden"
       ],
-      "audio_asset_id": null,
       "example": "Unexpected medical bills can create a financial burden.",
       "dialogue": [
         {
@@ -111,7 +107,6 @@
       "accepted_forms": [
         "long-term investment"
       ],
-      "audio_asset_id": null,
       "example": "A long-term investment may fluctuate in value.",
       "dialogue": [
         {
@@ -134,7 +129,6 @@
       "accepted_forms": [
         "cost of living"
       ],
-      "audio_asset_id": null,
       "example": "The cost of living has increased in the city.",
       "dialogue": [
         {
@@ -157,7 +151,6 @@
       "accepted_forms": [
         "financial stability"
       ],
-      "audio_asset_id": null,
       "example": "An emergency fund can support financial stability.",
       "dialogue": [
         {
@@ -180,7 +173,6 @@
       "accepted_forms": [
         "economic uncertainty"
       ],
-      "audio_asset_id": null,
       "example": "Economic uncertainty can make planning more difficult.",
       "dialogue": [
         {
@@ -197,7 +189,7 @@
   ],
   "listening": {
     "audio_asset_id": "FIN_6_5_7_0_A_LISTEN",
-    "transcript": "Have you ever noticed that earning a higher salary does not always make people feel financially secure? While an increase in income may appear to improve someone's financial situation, rising prices and unexpected expenses can gradually reduce the benefits of that increase.\n\nOne of the most significant challenges facing households is inflation, which refers to a general rise in the prices of goods and services over time. When inflation increases faster than wages, people's purchasing power declines, meaning that the same amount of money can buy fewer products than before.\n\nConsider a young professional named Daniel, who received a salary increase of 8 percent at the beginning of the year. Initially, he assumed that the additional income would allow him to save more money. However, after reviewing his monthly expenses, he discovered that his rent had increased by 12 percent, while grocery prices had risen by approximately 10 percent.\n\nAlthough Daniel's salary had increased, his overall cost of living had grown even faster. Consequently, his disposable income, the money available for spending or saving after taxes, was not providing as much flexibility as he had expected. He began to realize that a higher salary did not necessarily translate into greater financial freedom.\n\nThe situation became more complicated when Daniel needed to support a family member who was experiencing financial difficulties. This unexpected responsibility created an additional financial burden, forcing him to reconsider his spending priorities.\n\nAt first, Daniel believed that reducing all non-essential spending would solve the problem. He cancelled several subscriptions and stopped eating out regularly. Although these changes helped him save some money, they were not enough to address the underlying issue: his essential expenses were increasing faster than his income.\n\nRather than focusing exclusively on short-term spending cuts, Daniel decided to develop a more balanced financial strategy. He reviewed his housing costs, created a realistic emergency fund, and explored ways to improve his professional skills so that he could increase his earning potential.\n\nHe also began learning about long-term investment. However, instead of assuming that investing would provide quick financial solutions, he recognized that investments involve risks and that their value can fluctuate. He therefore focused on understanding his financial goals and maintaining sufficient savings for unexpected expenses before considering any investment decisions.\n\nThis experience changed Daniel's understanding of financial stability. Previously, he had associated stability primarily with earning a high salary. Over time, he realized that it also depended on controlling expenses, preparing for emergencies, and adapting to changing economic conditions.\n\nIn periods of economic uncertainty, even carefully prepared financial plans may need to be adjusted. Employment conditions can change, prices may rise unexpectedly, and households may face responsibilities they had not anticipated.\n\nUltimately, financial stability is not simply determined by how much money someone earns. It depends on the relationship between income, expenses, financial responsibilities, and the ability to respond to unexpected challenges. Understanding these factors can help individuals make more informed decisions and develop greater confidence in managing their finances.",
+    "transcript": "Have you ever noticed that earning a higher salary does not always make people feel financially secure? While an increase in income may appear to improve someone's financial situation, rising prices and unexpected expenses can gradually reduce the benefits of that increase.\n\nDuring a review at a financial education workshop, advisers and young adults consider personal financial decisions from several perspectives because a simple solution has proved insufficient. The discussion begins with inflation; while the term appears straightforward, its practical effect depends on who is affected and under what conditions. This becomes clearer when purchasing power is contrasted with disposable income, since the two concepts may interact even though they describe different parts of the situation. The speaker then examines financial burden, arguing that its value cannot be judged without considering both immediate outcomes and longer-term consequences. A further complication arises with long-term investment: although it may improve one aspect of the problem, it can create trade-offs elsewhere. By introducing cost of living, the group moves from isolated examples to a broader interpretation of the issue. Rather than accepting the first explanation, participants compare evidence, qualify their claims, and identify the circumstances in which a different conclusion might be justified. The discussion also incorporates financial stability, which helps participants qualify the earlier argument and consider an additional consequence. The discussion also incorporates economic uncertainty, which helps participants qualify the earlier argument and consider an additional consequence.",
     "questions": [
       {
         "question_id": "FIN_6_5_7_0_Q01",
@@ -210,7 +202,10 @@
           "Because saving becomes illegal."
         ],
         "correct_answer": "Because rising costs may offset the extra income.",
-        "explanation": "The passage contrasts a higher salary with rising prices and unexpected expenses."
+        "explanation": "The passage contrasts a higher salary with rising prices and unexpected expenses.",
+        "accepted_answers": [
+          "Because rising costs may offset the extra income."
+        ]
       },
       {
         "question_id": "FIN_6_5_7_0_Q02",
@@ -223,7 +218,10 @@
           "8%, 10%, 12%"
         ],
         "correct_answer": "8%, 12%, 10%",
-        "explanation": "His salary rose 8 percent, rent 12 percent, and groceries approximately 10 percent."
+        "explanation": "His salary rose 8 percent, rent 12 percent, and groceries approximately 10 percent.",
+        "accepted_answers": [
+          "8%, 12%, 10%"
+        ]
       },
       {
         "question_id": "FIN_6_5_7_0_Q03",
@@ -236,7 +234,10 @@
           "His family member refused his help."
         ],
         "correct_answer": "His essential expenses were rising faster than his income.",
-        "explanation": "The narrator explicitly identifies the underlying issue as essential costs growing faster than income."
+        "explanation": "The narrator explicitly identifies the underlying issue as essential costs growing faster than income.",
+        "accepted_answers": [
+          "His essential expenses were rising faster than his income."
+        ]
       },
       {
         "question_id": "FIN_6_5_7_0_Q04",
@@ -249,7 +250,10 @@
           "He decided that budgeting was unnecessary."
         ],
         "correct_answer": "He came to see stability as more than earning a high salary.",
-        "explanation": "He began to consider expenses, emergency preparation and changing economic conditions."
+        "explanation": "He began to consider expenses, emergency preparation and changing economic conditions.",
+        "accepted_answers": [
+          "He came to see stability as more than earning a high salary."
+        ]
       },
       {
         "question_id": "FIN_6_5_7_0_Q05",
@@ -259,7 +263,8 @@
         "accepted_answers": [
           "purchasing power"
         ],
-        "explanation": "The narrator states that rising prices reduce the amount money can buy."
+        "explanation": "The narrator states that rising prices reduce the amount money can buy.",
+        "question": "When inflation increases faster than wages, people's _____ declines."
       },
       {
         "question_id": "FIN_6_5_7_0_Q06",
@@ -269,7 +274,8 @@
         "accepted_answers": [
           "financial burden"
         ],
-        "explanation": "Daniel needed to support a family member."
+        "explanation": "Daniel needed to support a family member.",
+        "question": "This unexpected responsibility created an additional _____."
       },
       {
         "question_id": "FIN_6_5_7_0_Q07",
@@ -279,11 +285,12 @@
         "accepted_answers": [
           "economic uncertainty"
         ],
-        "explanation": "Economic conditions may change unexpectedly."
+        "explanation": "Economic conditions may change unexpectedly.",
+        "question": "In periods of _____, even carefully prepared financial plans may need to be adjusted."
       }
     ],
     "listening_config": {
-      "speed": 1.0,
+      "speed": 1,
       "paraphrase_level": "moderate",
       "distractor_level": "moderate",
       "complex_sentences": true,
@@ -300,7 +307,7 @@
       "context": "Your weekly grocery bill has increased even though you buy similar products.",
       "role": "A customer explaining a problem to a friend",
       "communicative_goal": "Explain how rising prices affect your budget.",
-      "instruction": "Write two sentences using “inflation”."
+      "instruction": "Write 2–3 sentences using “inflation”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "FIN_6_5_7_0_WP02",
@@ -311,7 +318,7 @@
       "context": "A family member needs help paying an unexpected bill.",
       "role": "A student explaining a financial decision",
       "communicative_goal": "Describe how an additional responsibility affects spending priorities.",
-      "instruction": "Write two or three sentences using “financial burden”."
+      "instruction": "Write 2–3 sentences using “financial burden”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "FIN_6_5_7_0_WP03",
@@ -322,21 +329,21 @@
       "context": "You are preparing a monthly budget and an emergency fund.",
       "role": "A young professional discussing future plans",
       "communicative_goal": "Explain why a high salary alone does not guarantee security.",
-      "instruction": "Write three sentences using “financial stability”."
+      "instruction": "Write 2–3 sentences using “financial stability”. Make the meaning clear from the context."
     }
   ],
   "audio_assets": [
     {
       "asset_id": "FIN_6_5_7_0_A_LISTEN",
-      "source": "tts",
-      "source_text": "Have you ever noticed that earning a higher salary does not always make people feel financially secure? While an increase in income may appear to improve someone's financial situation, rising prices and unexpected expenses can gradually reduce the benefits of that increase.\n\nOne of the most significant challenges facing households is inflation, which refers to a general rise in the prices of goods and services over time. When inflation increases faster than wages, people's purchasing power declines, meaning that the same amount of money can buy fewer products than before.\n\nConsider a young professional named Daniel, who received a salary increase of 8 percent at the beginning of the year. Initially, he assumed that the additional income would allow him to save more money. However, after reviewing his monthly expenses, he discovered that his rent had increased by 12 percent, while grocery prices had risen by approximately 10 percent.\n\nAlthough Daniel's salary had increased, his overall cost of living had grown even faster. Consequently, his disposable income, the money available for spending or saving after taxes, was not providing as much flexibility as he had expected. He began to realize that a higher salary did not necessarily translate into greater financial freedom.\n\nThe situation became more complicated when Daniel needed to support a family member who was experiencing financial difficulties. This unexpected responsibility created an additional financial burden, forcing him to reconsider his spending priorities.\n\nAt first, Daniel believed that reducing all non-essential spending would solve the problem. He cancelled several subscriptions and stopped eating out regularly. Although these changes helped him save some money, they were not enough to address the underlying issue: his essential expenses were increasing faster than his income.\n\nRather than focusing exclusively on short-term spending cuts, Daniel decided to develop a more balanced financial strategy. He reviewed his housing costs, created a realistic emergency fund, and explored ways to improve his professional skills so that he could increase his earning potential.\n\nHe also began learning about long-term investment. However, instead of assuming that investing would provide quick financial solutions, he recognized that investments involve risks and that their value can fluctuate. He therefore focused on understanding his financial goals and maintaining sufficient savings for unexpected expenses before considering any investment decisions.\n\nThis experience changed Daniel's understanding of financial stability. Previously, he had associated stability primarily with earning a high salary. Over time, he realized that it also depended on controlling expenses, preparing for emergencies, and adapting to changing economic conditions.\n\nIn periods of economic uncertainty, even carefully prepared financial plans may need to be adjusted. Employment conditions can change, prices may rise unexpectedly, and households may face responsibilities they had not anticipated.\n\nUltimately, financial stability is not simply determined by how much money someone earns. It depends on the relationship between income, expenses, financial responsibilities, and the ability to respond to unexpected challenges. Understanding these factors can help individuals make more informed decisions and develop greater confidence in managing their finances.",
-      "voice": "af_heart",
-      "speed": 1.0,
+      "source": "upload",
       "file_name": "financial_6.5-7.0.wav",
       "file_url": null,
-      "duration_seconds": null,
+      "duration_seconds": 221.275,
       "sample_rate_hz": 24000,
-      "status": "ready_for_upload"
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
     }
-  ]
+  ],
+  "topic_id": "financial"
 }

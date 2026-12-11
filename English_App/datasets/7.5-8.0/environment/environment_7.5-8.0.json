@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_5_8_0_ENVIRONMENT",
+  "version": 1,
+  "title": "Environment Vocabulary — Band 7.5-8.0",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1+",
+  "difficulty_tier": "C1 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Environment",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 upper terms about environment.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "ecological tipping point",
+      "description_vi": "điểm tới hạn sinh thái",
+      "explanation_en": "a threshold beyond which an ecosystem changes abruptly and potentially irreversibly",
+      "ipa": "/ˌɛkəlˈɒd‍ʒɪkə‍l tˈɪpɪŋ pˈɔ‍ɪnt/",
+      "accepted_forms": [
+        "ecological tipping point"
+      ],
+      "example": "The seminar examined how ecological tipping point can shape outcomes and competing interpretations in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating ecological tipping point as a simple explanation for a more complex environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use ecological tipping point more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in environment.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "decarbonisation pathway",
+      "description_vi": "lộ trình khử carbon",
+      "explanation_en": "a planned sequence of measures for reducing carbon dependence",
+      "ipa": "/dɪkˌɑːbəna‍ɪzˈe‍ɪʃən pˈaθwe‍ɪ/",
+      "accepted_forms": [
+        "decarbonisation pathway"
+      ],
+      "example": "The seminar examined how decarbonisation pathway can shape outcomes and competing interpretations in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating decarbonisation pathway as a simple explanation for a more complex environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use decarbonisation pathway more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in environment.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "intergenerational equity",
+      "description_vi": "công bằng liên thế hệ",
+      "explanation_en": "fair distribution of resources and burdens across generations",
+      "ipa": "/ˌɪntəd‍ʒˌɛnəɹˈe‍ɪʃənə‍l ˈɛkwɪti/",
+      "accepted_forms": [
+        "intergenerational equity"
+      ],
+      "example": "The seminar examined how intergenerational equity can shape outcomes and competing interpretations in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating intergenerational equity as a simple explanation for a more complex environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use intergenerational equity more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in environment.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "planetary boundaries",
+      "description_vi": "các giới hạn hành tinh",
+      "explanation_en": "environmental limits within which humanity can operate safely",
+      "ipa": "/plˈanɪtəɹi bˈa‍ʊndəɹiz/",
+      "accepted_forms": [
+        "planetary boundaries"
+      ],
+      "example": "The seminar examined how planetary boundaries can shape outcomes and competing interpretations in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating planetary boundaries as a simple explanation for a more complex environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use planetary boundaries more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in environment.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "adaptation deficit",
+      "description_vi": "thâm hụt thích ứng",
+      "explanation_en": "the gap between current preparedness and necessary climate adaptation",
+      "ipa": "/ˌadaptˈe‍ɪʃən dˈɛfɪsˌɪt/",
+      "accepted_forms": [
+        "adaptation deficit"
+      ],
+      "example": "The seminar examined how adaptation deficit can shape outcomes and competing interpretations in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating adaptation deficit as a simple explanation for a more complex environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use adaptation deficit more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in environment.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "ecosystem-service valuation",
+      "description_vi": "định giá dịch vụ hệ sinh thái",
+      "explanation_en": "the assessment of economic and social value provided by ecosystems",
+      "ipa": "/ˈiːkə‍ʊsˌɪstəmsˈɜːvɪs vˌaljuːˈe‍ɪʃən/",
+      "accepted_forms": [
+        "ecosystem-service valuation"
+      ],
+      "example": "The seminar examined how ecosystem-service valuation can shape outcomes and competing interpretations in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating ecosystem-service valuation as a simple explanation for a more complex environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use ecosystem-service valuation more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in environment.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_5_8_0_ENVIRONMENT",
+    "transcript": "During an advanced seminar on environment, the lecturer frames ecological tipping point as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to decarbonisation pathway, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes intergenerational equity with planetary boundaries, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with adaptation deficit: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, ecosystem-service valuation, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nIn an advanced discussion at a coastal town council, residents and environmental officers revisit environmental planning because the available evidence supports more than one plausible interpretation. Rather than treating ecological tipping point as a self-contained explanation, the speaker presents it as one analytical lens whose usefulness depends on the assumptions built into the analysis. The relationship between decarbonisation pathway and intergenerational equity is then explored in greater depth: although the two may appear to point in the same direction, they can diverge once differences in context, incentives, or implementation are considered. The discussion of planetary boundaries introduces a further layer of complexity, since its effects may be indirect, delayed, or distributed unevenly across groups. Participants subsequently assess adaptation deficit, weighing its apparent advantages against consequences that are less visible but potentially significant. By the time ecosystem-service valuation is introduced, the group is able to connect specific observations with broader structures while still preserving uncertainty. The listening therefore relies on embedded clauses, concession, comparison, and carefully qualified claims so that the language mirrors the analytical demands of this band.",
+    "questions": [
+      {
+        "question_id": "VOC_7_5_8_0_ENVIRONMENT_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key environment terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key environment terms in context and analyse how they relate to one another.",
+          "To understand the environment terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_ENVIRONMENT_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "ecological tipping point",
+        "accepted_answers": [
+          "ecological tipping point"
+        ],
+        "explanation": "The transcript introduces ecological tipping point first."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_ENVIRONMENT_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "ecosystem-service valuation",
+        "accepted_answers": [
+          "ecosystem-service valuation"
+        ],
+        "explanation": "The transcript presents ecosystem-service valuation as the final concept."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_ENVIRONMENT_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with intergenerational equity?",
+        "options": [
+          "decarbonisation pathway",
+          "planetary boundaries",
+          "adaptation deficit",
+          "ecosystem-service valuation"
+        ],
+        "correct_answer": "planetary boundaries",
+        "accepted_answers": [
+          "planetary boundaries"
+        ],
+        "explanation": "The transcript explicitly places intergenerational equity in comparison with planetary boundaries."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_ENVIRONMENT_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_ENVIRONMENT_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before ecosystem-service valuation?",
+        "options": [
+          "ecological tipping point",
+          "intergenerational equity",
+          "adaptation deficit",
+          "decarbonisation pathway"
+        ],
+        "correct_answer": "adaptation deficit",
+        "accepted_answers": [
+          "adaptation deficit"
+        ],
+        "explanation": "The transcript discusses adaptation deficit before moving to ecosystem-service valuation."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_ENVIRONMENT_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_7_5_8_0_ENVIRONMENT_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "ecological tipping point"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “ecological tipping point”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_ENVIRONMENT_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "intergenerational equity"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “intergenerational equity”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_ENVIRONMENT_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "adaptation deficit"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “adaptation deficit”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_5_8_0_ENVIRONMENT",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "environment"
+}

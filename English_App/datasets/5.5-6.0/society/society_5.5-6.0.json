@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_5_5_6_0_SOCIETY",
+  "version": 1,
+  "title": "Society Vocabulary — Band 5.5-6.0",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 foundation",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Society",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 foundation terms about society.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "social welfare",
+      "description_vi": "phúc lợi xã hội",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/sˈə‍ʊʃə‍l wˈɛlfe‍ə/",
+      "accepted_forms": [
+        "social welfare"
+      ],
+      "example": "The class discussed social welfare in a practical society example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does social welfare relate to this society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect social welfare to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to society.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "urbanisation",
+      "description_vi": "đô thị hóa",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/ˌɜːbɐna‍ɪzˈe‍ɪʃən/",
+      "accepted_forms": [
+        "urbanisation"
+      ],
+      "example": "The class discussed urbanisation in a practical society example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does urbanisation relate to this society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect urbanisation to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to society.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "social inequality",
+      "description_vi": "bất bình đẳng xã hội",
+      "explanation_en": "Unequal access, opportunities, resources or outcomes within a society or system.",
+      "ipa": "/sˈə‍ʊʃə‍l ɪniːkwˈɒlɪti/",
+      "accepted_forms": [
+        "social inequality"
+      ],
+      "example": "The class discussed social inequality in a practical society example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does social inequality relate to this society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect social inequality to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to society.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "civic responsibility",
+      "description_vi": "trách nhiệm công dân",
+      "explanation_en": "A duty or task that a person is expected to manage.",
+      "ipa": "/sˈɪvɪk ɹɪspˌɒnsəbˈɪlɪti/",
+      "accepted_forms": [
+        "civic responsibility"
+      ],
+      "example": "The class discussed civic responsibility in a practical society example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does civic responsibility relate to this society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect civic responsibility to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to society.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "public awareness",
+      "description_vi": "nhận thức cộng đồng",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/pˈʌblɪk ɐwˈe‍ənəs/",
+      "accepted_forms": [
+        "public awareness"
+      ],
+      "example": "The class discussed public awareness in a practical society example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does public awareness relate to this society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect public awareness to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to society.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "living standards",
+      "description_vi": "mức sống",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/lˈɪvɪŋ stˈandədz/",
+      "accepted_forms": [
+        "living standards"
+      ],
+      "example": "The class discussed living standards in a practical society example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does living standards relate to this society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect living standards to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to society.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_5_5_6_0_SOCIETY",
+    "transcript": "In a workshop on society, the speaker begins with social welfare and asks participants to connect the term with a realistic example. The group then considers urbanisation, noting that its effects may differ across people and situations. Next, they compare social inequality with civic responsibility so that the distinction is clear rather than purely theoretical. A participant argues that public awareness deserves attention because it can influence decisions over time. The speaker closes by linking these points to living standards. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nThe discussion is set at a city community forum, where residents and local officials are reviewing social policy. They begin with social welfare, which is presented through an everyday example rather than a definition alone. When urbanisation is introduced, the speaker explains why it matters and how it can influence people's choices. The group then considers social inequality; although it may bring benefits, it can also create a practical difficulty. This leads to civic responsibility, because the participants want to compare two possible responses. They also discuss public awareness, showing that one decision may have both a short-term advantage and a longer-term effect. By the time living standards is mentioned, the group has enough information to suggest a reasonable action. Overall, the listening links the vocabulary to one realistic situation, using cause, contrast, and consequence so that the terms are heard as part of a connected conversation.",
+    "questions": [
+      {
+        "question_id": "VOC_5_5_6_0_SOCIETY_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key society terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key society terms in context and analyse how they relate to one another.",
+          "To understand the society terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_SOCIETY_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "social welfare",
+        "accepted_answers": [
+          "social welfare"
+        ],
+        "explanation": "The transcript introduces social welfare first."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_SOCIETY_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "living standards",
+        "accepted_answers": [
+          "living standards"
+        ],
+        "explanation": "The transcript presents living standards as the final concept."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_SOCIETY_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with social inequality?",
+        "options": [
+          "urbanisation",
+          "civic responsibility",
+          "public awareness",
+          "living standards"
+        ],
+        "correct_answer": "civic responsibility",
+        "accepted_answers": [
+          "civic responsibility"
+        ],
+        "explanation": "The transcript explicitly places social inequality in comparison with civic responsibility."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_SOCIETY_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_SOCIETY_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before living standards?",
+        "options": [
+          "social welfare",
+          "social inequality",
+          "public awareness",
+          "urbanisation"
+        ],
+        "correct_answer": "public awareness",
+        "accepted_answers": [
+          "public awareness"
+        ],
+        "explanation": "The transcript discusses public awareness before moving to living standards."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_SOCIETY_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_5_5_6_0_SOCIETY_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "social welfare"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “social welfare”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_SOCIETY_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "social inequality"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “social inequality”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_SOCIETY_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "public awareness"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “public awareness”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_5_5_6_0_SOCIETY",
+      "source": "tts",
+      "file_name": "AUD_VOC_5_5_6_0_SOCIETY.wav",
+      "file_url": null,
+      "duration_seconds": 100.3,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
+    }
+  ],
+  "topic_id": "society"
+}

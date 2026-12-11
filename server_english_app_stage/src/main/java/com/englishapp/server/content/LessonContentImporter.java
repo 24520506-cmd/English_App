@@ -89,6 +89,8 @@ public class LessonContentImporter implements ApplicationRunner {
             }
         }
         UUID id = UUID.nameUUIDFromBytes(sourceKey.getBytes(StandardCharsets.UTF_8));
+        syncTopic(topicId, topicLabel);
+        syncBand(bandId, band);
         db.update("INSERT INTO lesson_content(content_id,source_key,lesson_id,version,title,band,band_id,topic,topic_id,status,"
                         + "payload,audio_relative_path,payload_checksum_sha256) VALUES (?,?,?,?,?,?,?,?,?,?,?::jsonb,?,?) "
                         + "ON CONFLICT (source_key) DO UPDATE SET lesson_id=EXCLUDED.lesson_id,version=EXCLUDED.version,"
@@ -103,8 +105,6 @@ public class LessonContentImporter implements ApplicationRunner {
             db.update("UPDATE review_attempt r SET audio_relative_path_snapshot=? FROM learning_attempt a "
                     + "WHERE r.source_attempt_id=a.attempt_id AND a.content_id=?", audioPath, id);
         }
-        syncTopic(topicId, topicLabel);
-        syncBand(bandId, band);
     }
 
     private static String datasetTopic(Path root, Path file) {

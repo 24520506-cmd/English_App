@@ -19,7 +19,6 @@
       "accepted_forms": [
         "behavioral economics"
       ],
-      "audio_asset_id": null,
       "example": "Behavioral economics helps explain why people do not always make rational choices.",
       "dialogue": [
         {
@@ -42,7 +41,6 @@
       "accepted_forms": [
         "loss aversion"
       ],
-      "audio_asset_id": null,
       "example": "Loss aversion can cause investors to hold declining assets.",
       "dialogue": [
         {
@@ -65,7 +63,6 @@
       "accepted_forms": [
         "cognitive bias"
       ],
-      "audio_asset_id": null,
       "example": "A cognitive bias may affect how an investor interprets evidence.",
       "dialogue": [
         {
@@ -88,7 +85,6 @@
       "accepted_forms": [
         "present bias"
       ],
-      "audio_asset_id": null,
       "example": "Present bias can make long-term saving difficult.",
       "dialogue": [
         {
@@ -111,7 +107,6 @@
       "accepted_forms": [
         "risk diversification"
       ],
-      "audio_asset_id": null,
       "example": "Risk diversification cannot eliminate losses across the whole market.",
       "dialogue": [
         {
@@ -134,7 +129,6 @@
       "accepted_forms": [
         "financial leverage"
       ],
-      "audio_asset_id": null,
       "example": "Financial leverage can amplify both gains and losses.",
       "dialogue": [
         {
@@ -157,7 +151,6 @@
       "accepted_forms": [
         "market volatility"
       ],
-      "audio_asset_id": null,
       "example": "Market volatility may trigger emotional investment decisions.",
       "dialogue": [
         {
@@ -180,7 +173,6 @@
       "accepted_forms": [
         "intergenerational wealth"
       ],
-      "audio_asset_id": null,
       "example": "Intergenerational wealth can affect access to housing and education.",
       "dialogue": [
         {
@@ -197,7 +189,7 @@
   ],
   "listening": {
     "audio_asset_id": "FIN_8_0_PLUS_A_LISTEN",
-    "transcript": "Were financial decisions governed exclusively by rational calculation, individuals with similar incomes and access to comparable information would presumably make broadly consistent choices. Yet financial behavior frequently contradicts this assumption. People may postpone essential savings, retain underperforming investments, or take excessive risks despite understanding the potential consequences. Such inconsistencies have become a central concern of behavioral economics, a field examining how psychological and social factors influence economic decision-making.\n\nOne particularly influential concept is loss aversion, the tendency for potential losses to carry greater psychological weight than equivalent gains. Consider an investor who purchases shares for ten thousand dollars. If their value subsequently declines to eight thousand, the investor may refuse to sell, not because the company's prospects remain attractive, but because realizing the loss would require acknowledging an unsuccessful decision. Conversely, the same individual might sell a profitable investment prematurely to secure a relatively modest gain.\n\nThis behavior illustrates how a cognitive bias can distort financial judgment. Although investors often regard themselves as objective, their decisions may be shaped by emotional attachment, selective attention, or an excessive reliance on past experiences. Crucially, possessing financial knowledge does not automatically eliminate such biases; in some circumstances, it merely enables individuals to construct more sophisticated justifications for questionable choices.\n\nA related difficulty arises from present bias, whereby immediate rewards are valued disproportionately compared with future benefits. An individual may recognize the importance of retirement savings yet repeatedly prioritize discretionary purchases. While this behavior is sometimes attributed to poor discipline, the explanation may be more complex, involving financial pressure, uncertainty about future income, or limited access to suitable savings products.\n\nThe distinction matters because financial strategies that appear sensible in theory may prove impractical under real-world constraints. For instance, recommending aggressive saving to households already struggling with essential expenses overlooks the possibility that their apparent lack of financial planning reflects insufficient resources rather than inadequate motivation.\n\nInvestment decisions introduce further complications. Risk diversification is commonly presented as a way to reduce exposure to individual assets or sectors. Nevertheless, diversification cannot eliminate systemic risks, particularly when economic shocks cause multiple markets to decline simultaneously. Nor does a diversified portfolio necessarily protect investors who must liquidate assets during unfavorable conditions.\n\nSimilarly, financial leverage, which involves using borrowed funds to increase investment exposure, can magnify potential returns while simultaneously amplifying losses. During periods of low borrowing costs and rising asset prices, leverage may appear relatively manageable. However, when interest rates increase or asset values fall, obligations that once seemed sustainable can become difficult to meet.\n\nThese vulnerabilities become particularly apparent during episodes of market volatility. Rapid price fluctuations may encourage investors to abandon carefully considered strategies, especially when uncertainty is reinforced by alarming headlines or social pressure. Paradoxically, attempts to avoid short-term losses can sometimes create additional financial disadvantages if decisions are driven primarily by panic rather than a reassessment of underlying circumstances.\n\nFinancial behavior also has consequences extending beyond individual households. The accumulation and transfer of intergenerational wealth can influence access to education, housing, and investment opportunities. Two individuals with identical salaries may face fundamentally different financial choices if one can rely on family assets while the other must support relatives or repay substantial debts.\n\nThis observation challenges the assumption that financial outcomes can be explained solely by personal responsibility. Although informed decision-making remains important, economic opportunities are also shaped by institutional arrangements, inherited resources, and broader social conditions.\n\nUltimately, financial competence requires more than mastering technical concepts or calculating potential returns. It involves recognizing psychological limitations, evaluating uncertainty, and understanding the constraints within which decisions are made. Rather than assuming that rationality guarantees financial success, a more realistic approach acknowledges that even well-informed individuals must continually adapt their strategies to changing circumstances.",
+    "transcript": "Were financial decisions governed exclusively by rational calculation, individuals with similar incomes and access to comparable information would presumably make broadly consistent choices. Yet financial behavior frequently contradicts this assumption. People may postpone essential savings, retain underperforming investments, or take excessive risks despite understanding the potential consequences. Such inconsistencies have become a central concern of behavioral economics, a field examining how psychological and social factors influence economic decision-making.\n\nThe seminar at a financial education workshop approaches personal financial decisions as a contested field in which definitions, evidence, and interpretation are mutually dependent rather than neatly separable. The speaker initially uses behavioral economics to establish an analytical frame, yet immediately qualifies its explanatory reach by asking what assumptions make the category meaningful in the first place. This problem becomes more pronounced when loss aversion is set against cognitive bias: what appears to be a straightforward contrast may dissolve once causal mechanisms, institutional incentives, and asymmetries of power are examined simultaneously. The treatment of present bias complicates the analysis further, because its consequences can be recursive—altering the very conditions through which later evidence is interpreted. Participants then scrutinise risk diversification, not simply in terms of whether it works, but according to whose interests it serves, which costs remain hidden, and what alternative account could explain the same observations. The final concept, financial leverage, is used to synthesise the discussion without closing it down. Consequently, the listening employs subordination, nominalisation, concession, and multi-layered qualification, requiring listeners to track relationships between claims rather than merely identify isolated facts. The seminar further invokes market volatility, not as an ornamental label but as a concept that reconfigures the analytical relationship between the preceding claims. The seminar further invokes intergenerational wealth, not as an ornamental label but as a concept that reconfigures the analytical relationship between the preceding claims.",
     "questions": [
       {
         "question_id": "FIN_8_0_PLUS_Q01",
@@ -210,7 +202,10 @@
           "Financial knowledge eliminates emotional errors."
         ],
         "correct_answer": "Financial decisions are influenced by psychological biases and wider economic constraints.",
-        "explanation": "The speaker connects behavioral biases with practical and structural constraints."
+        "explanation": "The speaker connects behavioral biases with practical and structural constraints.",
+        "accepted_answers": [
+          "Financial decisions are influenced by psychological biases and wider economic constraints."
+        ]
       },
       {
         "question_id": "FIN_8_0_PLUS_Q02",
@@ -223,7 +218,10 @@
           "The shares have already doubled in value."
         ],
         "correct_answer": "Accepting the loss may feel psychologically difficult.",
-        "explanation": "The example illustrates loss aversion rather than evidence of future recovery."
+        "explanation": "The example illustrates loss aversion rather than evidence of future recovery.",
+        "accepted_answers": [
+          "Accepting the loss may feel psychologically difficult."
+        ]
       },
       {
         "question_id": "FIN_8_0_PLUS_Q03",
@@ -236,7 +234,10 @@
           "Financial constraints can contribute to behavior that looks like poor discipline."
         ],
         "correct_answer": "Financial constraints can contribute to behavior that looks like poor discipline.",
-        "explanation": "The speaker notes financial pressure and limited access to suitable products."
+        "explanation": "The speaker notes financial pressure and limited access to suitable products.",
+        "accepted_answers": [
+          "Financial constraints can contribute to behavior that looks like poor discipline."
+        ]
       },
       {
         "question_id": "FIN_8_0_PLUS_Q04",
@@ -249,7 +250,10 @@
           "It works only for inherited wealth."
         ],
         "correct_answer": "It cannot fully protect against simultaneous declines across markets.",
-        "explanation": "Systemic shocks may affect several markets at once."
+        "explanation": "Systemic shocks may affect several markets at once.",
+        "accepted_answers": [
+          "It cannot fully protect against simultaneous declines across markets."
+        ]
       },
       {
         "question_id": "FIN_8_0_PLUS_Q05",
@@ -259,7 +263,8 @@
         "accepted_answers": [
           "behavioral economics"
         ],
-        "explanation": "The passage names the field that studies psychological and social influences."
+        "explanation": "The passage names the field that studies psychological and social influences.",
+        "question": "Such inconsistencies have become a central concern of _____."
       },
       {
         "question_id": "FIN_8_0_PLUS_Q06",
@@ -269,7 +274,8 @@
         "accepted_answers": [
           "financial leverage"
         ],
-        "explanation": "Borrowing to increase investment exposure is financial leverage."
+        "explanation": "Borrowing to increase investment exposure is financial leverage.",
+        "question": "Similarly, _____, which involves using borrowed funds to increase investment exposure, can magnify potential returns while simultaneously amplifying losses."
       },
       {
         "question_id": "FIN_8_0_PLUS_Q07",
@@ -279,7 +285,8 @@
         "accepted_answers": [
           "intergenerational wealth"
         ],
-        "explanation": "The term describes assets passed between generations."
+        "explanation": "The term describes assets passed between generations.",
+        "question": "The accumulation and transfer of _____ can influence access to education, housing, and investment opportunities."
       }
     ],
     "listening_config": {
@@ -300,7 +307,7 @@
       "context": "An investor refuses to sell shares after a significant decline.",
       "role": "A financial literacy tutor",
       "communicative_goal": "Explain how emotion may influence their decision.",
-      "instruction": "Write 2–3 sentences using “loss aversion”."
+      "instruction": "Write 2–3 sentences using “loss aversion”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "FIN_8_0_PLUS_WP02",
@@ -311,7 +318,7 @@
       "context": "A friend considers borrowing money to buy investments.",
       "role": "A student discussing financial concepts",
       "communicative_goal": "Explain both the potential benefit and downside of borrowing to invest.",
-      "instruction": "Write 2–3 sentences using “financial leverage”."
+      "instruction": "Write 2–3 sentences using “financial leverage”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "FIN_8_0_PLUS_WP03",
@@ -322,22 +329,21 @@
       "context": "Two graduates earn the same salary but have very different family resources.",
       "role": "A social science student",
       "communicative_goal": "Explain how family assets can shape financial choices.",
-      "instruction": "Write 2–3 sentences using “intergenerational wealth”."
+      "instruction": "Write 2–3 sentences using “intergenerational wealth”. Make the meaning clear from the context."
     }
   ],
   "audio_assets": [
     {
       "asset_id": "FIN_8_0_PLUS_A_LISTEN",
-      "source": "tts",
-      "source_text": "Were financial decisions governed exclusively by rational calculation, individuals with similar incomes and access to comparable information would presumably make broadly consistent choices. Yet financial behavior frequently contradicts this assumption. People may postpone essential savings, retain underperforming investments, or take excessive risks despite understanding the potential consequences. Such inconsistencies have become a central concern of behavioral economics, a field examining how psychological and social factors influence economic decision-making.\n\nOne particularly influential concept is loss aversion, the tendency for potential losses to carry greater psychological weight than equivalent gains. Consider an investor who purchases shares for ten thousand dollars. If their value subsequently declines to eight thousand, the investor may refuse to sell, not because the company's prospects remain attractive, but because realizing the loss would require acknowledging an unsuccessful decision. Conversely, the same individual might sell a profitable investment prematurely to secure a relatively modest gain.\n\nThis behavior illustrates how a cognitive bias can distort financial judgment. Although investors often regard themselves as objective, their decisions may be shaped by emotional attachment, selective attention, or an excessive reliance on past experiences. Crucially, possessing financial knowledge does not automatically eliminate such biases; in some circumstances, it merely enables individuals to construct more sophisticated justifications for questionable choices.\n\nA related difficulty arises from present bias, whereby immediate rewards are valued disproportionately compared with future benefits. An individual may recognize the importance of retirement savings yet repeatedly prioritize discretionary purchases. While this behavior is sometimes attributed to poor discipline, the explanation may be more complex, involving financial pressure, uncertainty about future income, or limited access to suitable savings products.\n\nThe distinction matters because financial strategies that appear sensible in theory may prove impractical under real-world constraints. For instance, recommending aggressive saving to households already struggling with essential expenses overlooks the possibility that their apparent lack of financial planning reflects insufficient resources rather than inadequate motivation.\n\nInvestment decisions introduce further complications. Risk diversification is commonly presented as a way to reduce exposure to individual assets or sectors. Nevertheless, diversification cannot eliminate systemic risks, particularly when economic shocks cause multiple markets to decline simultaneously. Nor does a diversified portfolio necessarily protect investors who must liquidate assets during unfavorable conditions.\n\nSimilarly, financial leverage, which involves using borrowed funds to increase investment exposure, can magnify potential returns while simultaneously amplifying losses. During periods of low borrowing costs and rising asset prices, leverage may appear relatively manageable. However, when interest rates increase or asset values fall, obligations that once seemed sustainable can become difficult to meet.\n\nThese vulnerabilities become particularly apparent during episodes of market volatility. Rapid price fluctuations may encourage investors to abandon carefully considered strategies, especially when uncertainty is reinforced by alarming headlines or social pressure. Paradoxically, attempts to avoid short-term losses can sometimes create additional financial disadvantages if decisions are driven primarily by panic rather than a reassessment of underlying circumstances.\n\nFinancial behavior also has consequences extending beyond individual households. The accumulation and transfer of intergenerational wealth can influence access to education, housing, and investment opportunities. Two individuals with identical salaries may face fundamentally different financial choices if one can rely on family assets while the other must support relatives or repay substantial debts.\n\nThis observation challenges the assumption that financial outcomes can be explained solely by personal responsibility. Although informed decision-making remains important, economic opportunities are also shaped by institutional arrangements, inherited resources, and broader social conditions.\n\nUltimately, financial competence requires more than mastering technical concepts or calculating potential returns. It involves recognizing psychological limitations, evaluating uncertainty, and understanding the constraints within which decisions are made. Rather than assuming that rationality guarantees financial success, a more realistic approach acknowledges that even well-informed individuals must continually adapt their strategies to changing circumstances.",
-      "voice": "af_heart",
-      "speed": 1.08,
-      "file_name": "financial_8+.wav",
+      "source": "upload",
+      "file_name": "financial_8.0+.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate": 24000,
-      "status": "ready_for_upload",
-      "review_status": "pending"
+      "duration_seconds": 313.325,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
     }
-  ]
+  ],
+  "topic_id": "financial"
 }

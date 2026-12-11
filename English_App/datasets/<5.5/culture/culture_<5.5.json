@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC__5_5_CULTURE",
+  "version": 1,
+  "title": "Culture Vocabulary — Band <5.5",
+  "band_id": "<5_5",
+  "band": "<5.5",
+  "cefr_reference": "B1",
+  "difficulty_tier": "B1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Culture",
+  "status": "draft",
+  "objective": "Learn and use 6 B1 core terms about culture.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "tradition",
+      "description_vi": "truyền thống",
+      "explanation_en": "A belief, practice or custom passed down over time.",
+      "ipa": "/tɹɐdˈɪʃən/",
+      "accepted_forms": [
+        "tradition"
+      ],
+      "example": "The class discussed tradition in a practical culture example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does tradition relate to this culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect tradition to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to culture.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "custom",
+      "description_vi": "phong tục",
+      "explanation_en": "A commonly accepted practice in a particular community or culture.",
+      "ipa": "/kˈʌstəm/",
+      "accepted_forms": [
+        "custom"
+      ],
+      "example": "The class discussed custom in a practical culture example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does custom relate to this culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect custom to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to culture.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "festival",
+      "description_vi": "lễ hội",
+      "explanation_en": "A special public event or celebration, often connected with culture or tradition.",
+      "ipa": "/fˈɛstɪvə‍l/",
+      "accepted_forms": [
+        "festival"
+      ],
+      "example": "The class discussed festival in a practical culture example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does festival relate to this culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect festival to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to culture.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "heritage",
+      "description_vi": "di sản",
+      "explanation_en": "Cultural or natural traditions, places and practices passed from one generation to another.",
+      "ipa": "/hˈɛɹɪtɪd‍ʒ/",
+      "accepted_forms": [
+        "heritage"
+      ],
+      "example": "The class discussed heritage in a practical culture example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does heritage relate to this culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect heritage to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to culture.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "generation",
+      "description_vi": "thế hệ",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/d‍ʒˌɛnəɹˈe‍ɪʃən/",
+      "accepted_forms": [
+        "generation"
+      ],
+      "example": "The class discussed generation in a practical culture example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does generation relate to this culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect generation to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to culture.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "celebrate",
+      "description_vi": "kỷ niệm",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/sˈɛləbɹˌe‍ɪt/",
+      "accepted_forms": [
+        "celebrate"
+      ],
+      "example": "The class discussed celebrate in a practical culture example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does celebrate relate to this culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect celebrate to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to culture.",
+      "part_of_speech": "verb"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC__5_5_CULTURE",
+    "transcript": "A teacher leads a short discussion about culture. The first idea is tradition, which the class connects to everyday situations. They then talk about custom and compare it with festival. One student gives an example of heritage, and another explains why generation can affect people's choices. At the end, the teacher introduces celebrate. The main message is to understand the terms in context and use evidence from the specific situation before making a broad claim.\n\nThe situation takes place at a local cultural centre. Artists and community members are talking about a cultural programme. They first discuss tradition. One person gives a simple example from daily life. Next, they mention custom because it affects what people do. They also talk about festival, and they explain one clear problem connected with it. After that, the group looks at heritage. Some people think it is useful, but others say it can cause difficulties. The speaker then introduces generation. A participant explains how it changes a normal decision. Finally, they discuss celebrate. The group agrees that people should understand these ideas before they make a choice. The discussion stays practical and uses familiar examples, so listeners can connect each term with the topic instead of learning the words separately.",
+    "questions": [
+      {
+        "question_id": "VOC__5_5_CULTURE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key culture terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key culture terms in context and analyse how they relate to one another.",
+          "To understand the culture terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC__5_5_CULTURE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "tradition",
+        "accepted_answers": [
+          "tradition"
+        ],
+        "explanation": "The transcript introduces tradition first."
+      },
+      {
+        "question_id": "VOC__5_5_CULTURE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "celebrate",
+        "accepted_answers": [
+          "celebrate"
+        ],
+        "explanation": "The transcript presents celebrate as the final concept."
+      },
+      {
+        "question_id": "VOC__5_5_CULTURE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with festival?",
+        "options": [
+          "custom",
+          "heritage",
+          "generation",
+          "celebrate"
+        ],
+        "correct_answer": "heritage",
+        "accepted_answers": [
+          "heritage"
+        ],
+        "explanation": "The transcript explicitly places festival in comparison with heritage."
+      },
+      {
+        "question_id": "VOC__5_5_CULTURE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC__5_5_CULTURE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before celebrate?",
+        "options": [
+          "tradition",
+          "festival",
+          "generation",
+          "custom"
+        ],
+        "correct_answer": "generation",
+        "accepted_answers": [
+          "generation"
+        ],
+        "explanation": "The transcript discusses generation before moving to celebrate."
+      },
+      {
+        "question_id": "VOC__5_5_CULTURE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC__5_5_CULTURE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "tradition"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “tradition”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_CULTURE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "festival"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “festival”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_CULTURE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "generation"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “generation”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC__5_5_CULTURE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "culture"
+}

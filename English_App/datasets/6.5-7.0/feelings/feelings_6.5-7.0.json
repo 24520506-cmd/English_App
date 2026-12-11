@@ -21,7 +21,6 @@
         "overwhelms",
         "overwhelming"
       ],
-      "audio_asset_id": null,
       "example": "I felt overwhelmed by the preparations for studying abroad.",
       "dialogue": [
         {
@@ -45,7 +44,6 @@
         "resentment",
         "resentments"
       ],
-      "audio_asset_id": null,
       "example": "I felt resentment when I compared my progress with others.",
       "dialogue": [
         {
@@ -68,7 +66,6 @@
       "accepted_forms": [
         "emotional resilience"
       ],
-      "audio_asset_id": null,
       "example": "Moving abroad helped me build emotional resilience.",
       "dialogue": [
         {
@@ -92,7 +89,6 @@
         "mixed feelings",
         "mixed feeling"
       ],
-      "audio_asset_id": null,
       "example": "I had mixed feelings about leaving home.",
       "dialogue": [
         {
@@ -115,7 +111,6 @@
       "accepted_forms": [
         "self-conscious"
       ],
-      "audio_asset_id": null,
       "example": "I felt self-conscious when I spoke English in public.",
       "dialogue": [
         {
@@ -142,7 +137,6 @@
         "suppressed emotions",
         "suppresses emotions"
       ],
-      "audio_asset_id": null,
       "example": "Trying to suppress emotions did not help me understand them.",
       "dialogue": [
         {
@@ -166,7 +160,6 @@
         "emotional well-being",
         "emotional wellbeing"
       ],
-      "audio_asset_id": null,
       "example": "Supportive friendships can improve emotional well-being.",
       "dialogue": [
         {
@@ -192,7 +185,6 @@
         "came to terms with",
         "coming to terms with"
       ],
-      "audio_asset_id": null,
       "example": "I learned to come to terms with uncertainty.",
       "dialogue": [
         {
@@ -209,7 +201,7 @@
   ],
   "listening": {
     "audio_asset_id": "L004_A_LISTEN",
-    "transcript": "Have you ever noticed that people can experience several emotions at the same time, even when everything appears to be going well? Human emotions are rarely straightforward, and understanding them often requires more than simply identifying whether we feel happy or sad.\n\nLast year, I was offered an opportunity to participate in an international student exchange programme. Initially, I was delighted, but I also had mixed feelings about leaving my familiar environment. Although I was excited about studying abroad, I felt overwhelmed by the preparations and uncertain about how I would adapt to a different culture.\n\nBefore the programme began, the university conducted a small survey involving 120 participants. Around 65 percent said they were excited about the experience, while 40 percent reported feeling nervous about making new friends. Interestingly, some students selected both responses, suggesting that positive and negative emotions can exist simultaneously. These figures were collected for the programme itself and should not be treated as evidence about students in general.\n\nDuring my first few weeks abroad, I became increasingly self-conscious whenever I spoke English in front of unfamiliar people. I worried that others might judge my pronunciation or notice my mistakes. As a result, I sometimes avoided conversations, even though communicating with international students was one of the main reasons I had joined the programme.\n\nI also noticed a sense of resentment developing when some classmates seemed to adapt more quickly than I did. At first, I assumed that they were naturally more confident. However, after getting to know them, I discovered that many were experiencing similar difficulties but simply expressed their emotions differently.\n\nThis experience taught me that trying to suppress emotions is not necessarily an effective way to deal with challenges. While maintaining composure can be useful in certain situations, constantly ignoring uncomfortable feelings may prevent us from understanding what is causing them.\n\nOver time, I began developing greater emotional resilience by reflecting on my experiences, asking for feedback, and accepting that progress would not always be immediate. Rather than expecting myself to feel confident in every situation, I learned to come to terms with uncertainty and view mistakes as opportunities to improve.\n\nBy the end of the programme, my perspective had changed considerably. I no longer believed that emotional strength meant avoiding negative feelings altogether. Instead, I understood that emotional well-being involves recognizing different emotions, responding to them appropriately, and maintaining supportive relationships.\n\nUltimately, emotional maturity is not about being cheerful all the time. It is about developing the ability to understand ourselves, adapt to unfamiliar situations, and respond thoughtfully when circumstances do not meet our expectations.",
+    "transcript": "Have you ever noticed that people can experience several emotions at the same time, even when everything appears to be going well? Human emotions are rarely straightforward, and understanding them often requires more than simply identifying whether we feel happy or sad.\n\nDuring a review at a university wellbeing workshop, students and counsellors consider emotional wellbeing from several perspectives because a simple solution has proved insufficient. The discussion begins with overwhelmed; while the term appears straightforward, its practical effect depends on who is affected and under what conditions. This becomes clearer when resentment is contrasted with emotional resilience, since the two concepts may interact even though they describe different parts of the situation. The speaker then examines mixed feelings, arguing that its value cannot be judged without considering both immediate outcomes and longer-term consequences. A further complication arises with self-conscious: although it may improve one aspect of the problem, it can create trade-offs elsewhere. By introducing suppress emotions, the group moves from isolated examples to a broader interpretation of the issue. Rather than accepting the first explanation, participants compare evidence, qualify their claims, and identify the circumstances in which a different conclusion might be justified. The discussion also incorporates emotional well-being, which helps participants qualify the earlier argument and consider an additional consequence. The discussion also incorporates come to terms with, which helps participants qualify the earlier argument and consider an additional consequence.",
     "questions": [
       {
         "question_id": "L004_Q01",
@@ -222,7 +214,10 @@
           "They were disappointed by their grades."
         ],
         "correct_answer": "They were excited but worried about adapting to a new culture.",
-        "explanation": "The speaker was delighted by the opportunity but overwhelmed by preparations and uncertainty."
+        "explanation": "The speaker was delighted by the opportunity but overwhelmed by preparations and uncertainty.",
+        "accepted_answers": [
+          "They were excited but worried about adapting to a new culture."
+        ]
       },
       {
         "question_id": "L004_Q02",
@@ -235,7 +230,10 @@
           "The survey represents all university students."
         ],
         "correct_answer": "Some participants felt both excitement and nervousness.",
-        "explanation": "Some students selected both responses; the speaker also cautions against generalizing the survey."
+        "explanation": "Some students selected both responses; the speaker also cautions against generalizing the survey.",
+        "accepted_answers": [
+          "Some participants felt both excitement and nervousness."
+        ]
       },
       {
         "question_id": "L004_Q03",
@@ -248,7 +246,10 @@
           "120"
         ],
         "correct_answer": "120",
-        "explanation": "The university surveyed 120 participants. The 65 and 40 figures are percentages, not participant counts."
+        "explanation": "The university surveyed 120 participants. The 65 and 40 figures are percentages, not participant counts.",
+        "accepted_answers": [
+          "120"
+        ]
       },
       {
         "question_id": "L004_Q04",
@@ -261,7 +262,10 @@
           "The classmates avoided speaking English."
         ],
         "correct_answer": "They discovered the classmates had similar difficulties.",
-        "explanation": "The speaker realized others were struggling too, but expressing their emotions differently."
+        "explanation": "The speaker realized others were struggling too, but expressing their emotions differently.",
+        "accepted_answers": [
+          "They discovered the classmates had similar difficulties."
+        ]
       },
       {
         "question_id": "L004_Q05",
@@ -271,7 +275,8 @@
         "accepted_answers": [
           "overwhelmed"
         ],
-        "explanation": "The transcript uses overwhelmed to describe the pressure of preparing."
+        "explanation": "The transcript uses overwhelmed to describe the pressure of preparing.",
+        "question": "Although I was excited about studying abroad, I felt _____ by the preparations."
       },
       {
         "question_id": "L004_Q06",
@@ -281,7 +286,8 @@
         "accepted_answers": [
           "emotional resilience"
         ],
-        "explanation": "Reflection and feedback helped the speaker build emotional resilience."
+        "explanation": "Reflection and feedback helped the speaker build emotional resilience.",
+        "question": "I began developing greater _____ by reflecting on my experiences."
       },
       {
         "question_id": "L004_Q07",
@@ -291,11 +297,12 @@
         "accepted_answers": [
           "come to terms with"
         ],
-        "explanation": "The phrase means gradually accepting uncertainty."
+        "explanation": "The phrase means gradually accepting uncertainty.",
+        "question": "I learned to _____ uncertainty and view mistakes as opportunities to improve."
       }
     ],
     "listening_config": {
-      "speed": 1.0,
+      "speed": 1,
       "paraphrase_level": "moderate",
       "distractor_level": "moderate",
       "complex_sentences": true,
@@ -307,12 +314,13 @@
       "prompt_id": "L004_W01",
       "target_item_id": "L004_V04",
       "accepted_forms": [
-        "mixed feelings"
+        "mixed feelings",
+        "mixed feeling"
       ],
       "context": "You have been accepted into a university abroad, but you will miss your friends and family.",
       "role": "Student speaking to a close friend",
       "communicative_goal": "Explain your conflicting emotions about the opportunity.",
-      "instruction": "Write one sentence to your friend using “mixed feelings”."
+      "instruction": "Write 2–3 sentences using “mixed feelings”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "L004_W02",
@@ -323,7 +331,7 @@
       "context": "You are about to give a presentation in English to classmates you have not met before.",
       "role": "Student speaking to a classmate",
       "communicative_goal": "Explain why you feel uncomfortable speaking in front of the group.",
-      "instruction": "Write one sentence using “self-conscious”."
+      "instruction": "Write 2–3 sentences using “self-conscious”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "L004_W03",
@@ -337,21 +345,22 @@
       "context": "A planned school trip has been cancelled and you have gradually accepted the change.",
       "role": "Student explaining the situation to a friend",
       "communicative_goal": "Describe how you are accepting the disappointing news.",
-      "instruction": "Write one sentence using a correct form of “come to terms with”."
+      "instruction": "Write 2–3 sentences using “come to terms with”. Make the meaning clear from the context."
     }
   ],
   "audio_assets": [
     {
       "asset_id": "L004_A_LISTEN",
-      "source": "tts",
-      "source_text": "Have you ever noticed that people can experience several emotions at the same time, even when everything appears to be going well? Human emotions are rarely straightforward, and understanding them often requires more than simply identifying whether we feel happy or sad.\n\nLast year, I was offered an opportunity to participate in an international student exchange programme. Initially, I was delighted, but I also had mixed feelings about leaving my familiar environment. Although I was excited about studying abroad, I felt overwhelmed by the preparations and uncertain about how I would adapt to a different culture.\n\nBefore the programme began, the university conducted a small survey involving 120 participants. Around 65 percent said they were excited about the experience, while 40 percent reported feeling nervous about making new friends. Interestingly, some students selected both responses, suggesting that positive and negative emotions can exist simultaneously. These figures were collected for the programme itself and should not be treated as evidence about students in general.\n\nDuring my first few weeks abroad, I became increasingly self-conscious whenever I spoke English in front of unfamiliar people. I worried that others might judge my pronunciation or notice my mistakes. As a result, I sometimes avoided conversations, even though communicating with international students was one of the main reasons I had joined the programme.\n\nI also noticed a sense of resentment developing when some classmates seemed to adapt more quickly than I did. At first, I assumed that they were naturally more confident. However, after getting to know them, I discovered that many were experiencing similar difficulties but simply expressed their emotions differently.\n\nThis experience taught me that trying to suppress emotions is not necessarily an effective way to deal with challenges. While maintaining composure can be useful in certain situations, constantly ignoring uncomfortable feelings may prevent us from understanding what is causing them.\n\nOver time, I began developing greater emotional resilience by reflecting on my experiences, asking for feedback, and accepting that progress would not always be immediate. Rather than expecting myself to feel confident in every situation, I learned to come to terms with uncertainty and view mistakes as opportunities to improve.\n\nBy the end of the programme, my perspective had changed considerably. I no longer believed that emotional strength meant avoiding negative feelings altogether. Instead, I understood that emotional well-being involves recognizing different emotions, responding to them appropriately, and maintaining supportive relationships.\n\nUltimately, emotional maturity is not about being cheerful all the time. It is about developing the ability to understand ourselves, adapt to unfamiliar situations, and respond thoughtfully when circumstances do not meet our expectations.",
-      "voice": "af_heart",
-      "speed": 1.0,
-      "file_url": "feelings_6.5-7.0.wav",
+      "source": "upload",
+      "file_name": "feelings_6.5-7.0.wav",
+      "file_url": null,
       "duration_seconds": 185.15,
       "sample_rate_hz": 24000,
-      "review_status": "pending"
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
     }
   ],
-  "band": "6.5-7.0"
+  "band": "6.5-7.0",
+  "topic_id": "feelings"
 }

@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_0_6_5_TECHNOLOGY",
+  "version": 1,
+  "title": "Technology Vocabulary — Band 6.0-6.5",
+  "band_id": "6_0_6_5",
+  "band": "6.0-6.5",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Technology",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 upper terms about technology.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "artificial intelligence",
+      "description_vi": "trí tuệ nhân tạo",
+      "explanation_en": "computer systems able to perform tasks associated with human intelligence",
+      "ipa": "/ˌɑːtɪfˈɪʃə‍l ɪntˈɛlɪd‍ʒəns/",
+      "accepted_forms": [
+        "artificial intelligence"
+      ],
+      "example": "The discussion used artificial intelligence to explain an important issue in technology.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say artificial intelligence is central to this technology problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at artificial intelligence helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a technology context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "data breach",
+      "description_vi": "vụ rò rỉ dữ liệu",
+      "explanation_en": "an incident in which protected information is accessed without permission",
+      "ipa": "/dˈe‍ɪtə bɹˈiːt‍ʃ/",
+      "accepted_forms": [
+        "data breach"
+      ],
+      "example": "The discussion used data breach to explain an important issue in technology.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say data breach is central to this technology problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at data breach helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a technology context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "algorithm",
+      "description_vi": "thuật toán",
+      "explanation_en": "a set of rules a computer follows to solve a problem",
+      "ipa": "/ˈalɡəɹˌɪθəm/",
+      "accepted_forms": [
+        "algorithm"
+      ],
+      "example": "The discussion used algorithm to explain an important issue in technology.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say algorithm is central to this technology problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at algorithm helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a technology context.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "cloud computing",
+      "description_vi": "điện toán đám mây",
+      "explanation_en": "the delivery of computing services through remote internet servers",
+      "ipa": "/klˈa‍ʊd kəmpjˈuːtɪŋ/",
+      "accepted_forms": [
+        "cloud computing"
+      ],
+      "example": "The discussion used cloud computing to explain an important issue in technology.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say cloud computing is central to this technology problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at cloud computing helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a technology context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "technological advancement",
+      "description_vi": "tiến bộ công nghệ",
+      "explanation_en": "a significant improvement in technological capability",
+      "ipa": "/tˌɛknəlˈɒd‍ʒɪkə‍l ɐdvˈansmənt/",
+      "accepted_forms": [
+        "technological advancement"
+      ],
+      "example": "The discussion used technological advancement to explain an important issue in technology.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say technological advancement is central to this technology problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at technological advancement helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a technology context.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "user interface",
+      "description_vi": "giao diện người dùng",
+      "explanation_en": "the controls and displays through which a person uses a system",
+      "ipa": "/jˈuːzəɹ ˈɪntəfˌe‍ɪs/",
+      "accepted_forms": [
+        "user interface"
+      ],
+      "example": "The discussion used user interface to explain an important issue in technology.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say user interface is central to this technology problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at user interface helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a technology context.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_0_6_5_TECHNOLOGY",
+    "transcript": "In a workshop on technology, the speaker begins with artificial intelligence and asks participants to connect the term with a realistic example. The group then considers data breach, noting that its effects may differ across people and situations. Next, they compare algorithm with cloud computing so that the distinction is clear rather than purely theoretical. A participant argues that technological advancement deserves attention because it can influence decisions over time. The speaker closes by linking these points to user interface. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nAt a community technology centre, staff and local users are examining digital services after a recent change created several practical concerns. The speaker opens with artificial intelligence, explaining not only what it means in this context but also why it has become relevant. They then turn to data breach, which is compared with algorithm so that listeners can see how the two ideas overlap while still producing different consequences. Although some participants initially support the current approach, the discussion of cloud computing reveals a weakness that had not been obvious at first. The speaker therefore introduces technological advancement as a possible way to respond, while noting that it may solve one problem without removing every risk. Finally, user interface is used to connect the individual examples to the wider situation. The conversation develops through explanation, comparison, and cause-and-effect reasoning, which allows each target term to appear naturally inside a coherent account of the topic.",
+    "questions": [
+      {
+        "question_id": "VOC_6_0_6_5_TECHNOLOGY_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key technology terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key technology terms in context and analyse how they relate to one another.",
+          "To understand the technology terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_TECHNOLOGY_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "artificial intelligence",
+        "accepted_answers": [
+          "artificial intelligence"
+        ],
+        "explanation": "The transcript introduces artificial intelligence first."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_TECHNOLOGY_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "user interface",
+        "accepted_answers": [
+          "user interface"
+        ],
+        "explanation": "The transcript presents user interface as the final concept."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_TECHNOLOGY_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with algorithm?",
+        "options": [
+          "data breach",
+          "cloud computing",
+          "technological advancement",
+          "user interface"
+        ],
+        "correct_answer": "cloud computing",
+        "accepted_answers": [
+          "cloud computing"
+        ],
+        "explanation": "The transcript explicitly places algorithm in comparison with cloud computing."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_TECHNOLOGY_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_TECHNOLOGY_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before user interface?",
+        "options": [
+          "artificial intelligence",
+          "algorithm",
+          "technological advancement",
+          "data breach"
+        ],
+        "correct_answer": "technological advancement",
+        "accepted_answers": [
+          "technological advancement"
+        ],
+        "explanation": "The transcript discusses technological advancement before moving to user interface."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_TECHNOLOGY_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_6_0_6_5_TECHNOLOGY_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "artificial intelligence"
+      ],
+      "context": "You are discussing technology and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “artificial intelligence”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_TECHNOLOGY_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "algorithm"
+      ],
+      "context": "You are discussing technology and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “algorithm”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_TECHNOLOGY_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "technological advancement"
+      ],
+      "context": "You are discussing technology and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “technological advancement”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_0_6_5_TECHNOLOGY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "technology"
+}

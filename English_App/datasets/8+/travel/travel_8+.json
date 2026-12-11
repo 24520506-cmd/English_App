@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_8__TRAVEL",
+  "version": 1,
+  "title": "Travel Vocabulary — Band 8+",
+  "band_id": "8_0_PLUS",
+  "band": "8+",
+  "cefr_reference": "C2",
+  "difficulty_tier": "C2",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Travel",
+  "status": "draft",
+  "objective": "Learn and use 6 C2 terms about travel.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "tourism imaginaries",
+      "description_vi": "tưởng tượng xã hội về du lịch",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/tˈʊ‍əɹɪzəm ɪmˈad‍ʒɪnəɹiz/",
+      "accepted_forms": [
+        "tourism imaginaries"
+      ],
+      "example": "The seminar examined how tourism imaginaries can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating tourism imaginaries as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use tourism imaginaries more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "liminal mobility",
+      "description_vi": "dịch chuyển ngưỡng",
+      "explanation_en": "Movement between places, positions or social and economic circumstances.",
+      "ipa": "/lˈɪmɪnə‍l mə‍ʊbˈɪlɪti/",
+      "accepted_forms": [
+        "liminal mobility"
+      ],
+      "example": "The seminar examined how liminal mobility can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating liminal mobility as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use liminal mobility more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "performative authenticity",
+      "description_vi": "tính chân thực trình diễn",
+      "explanation_en": "The perceived genuineness or faithfulness of an experience, practice or representation.",
+      "ipa": "/pəfˈɔːmətˌɪv ɔːθəntˈɪsɪti/",
+      "accepted_forms": [
+        "performative authenticity"
+      ],
+      "example": "The seminar examined how performative authenticity can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating performative authenticity as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use performative authenticity more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "neocolonial tourism gaze",
+      "description_vi": "cái nhìn du lịch tân thuộc địa",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/nˌiːə‍ʊkəlˈə‍ʊnɪəl tˈʊ‍əɹɪzəm ɡˈe‍ɪz/",
+      "accepted_forms": [
+        "neocolonial tourism gaze"
+      ],
+      "example": "The seminar examined how neocolonial tourism gaze can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating neocolonial tourism gaze as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use neocolonial tourism gaze more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "territorial dispossession",
+      "description_vi": "tước đoạt lãnh thổ",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/tˌɛɹɪtˈɔːɹɪəl dˌɪspəzˈɛʃən/",
+      "accepted_forms": [
+        "territorial dispossession"
+      ],
+      "example": "The seminar examined how territorial dispossession can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating territorial dispossession as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use territorial dispossession more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "mobilities paradigm",
+      "description_vi": "hệ hình dịch chuyển",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/mə‍ʊbˈɪlɪtiz pˈaɹədˌa‍ɪm/",
+      "accepted_forms": [
+        "mobilities paradigm"
+      ],
+      "example": "The seminar examined how mobilities paradigm can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating mobilities paradigm as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use mobilities paradigm more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_8__TRAVEL",
+    "transcript": "An expert discussion of travel begins by treating tourism imaginaries as a contested analytical category whose explanatory value depends on how it is defined and operationalised. The speaker then introduces liminal mobility, noting that observations which appear equivalent at first glance may reflect different mechanisms once institutional context is taken seriously. To clarify this problem, the seminar places performative authenticity alongside neocolonial tourism gaze; the comparison reveals how theoretical assumptions can shape what counts as relevant evidence. The analysis becomes more demanding when territorial dispossession is considered, because its effects may be recursive, indirect or unevenly distributed across cases. The final concept, mobilities paradigm, is presented not as a conclusion but as a way of reorganising the earlier evidence. The speaker ultimately argues that sophisticated analysis requires provisional judgments, careful use of evidence from the specific context, and willingness to revise claims when alternative explanations account for the same observations more convincingly.\n\nThe seminar at a regional tourism office approaches tourism planning as a contested field in which definitions, evidence, and interpretation are mutually dependent rather than neatly separable. The speaker initially uses tourism imaginaries to establish an analytical frame, yet immediately qualifies its explanatory reach by asking what assumptions make the category meaningful in the first place. This problem becomes more pronounced when liminal mobility is set against performative authenticity: what appears to be a straightforward contrast may dissolve once causal mechanisms, institutional incentives, and asymmetries of power are examined simultaneously. The treatment of neocolonial tourism gaze complicates the analysis further, because its consequences can be recursive—altering the very conditions through which later evidence is interpreted. Participants then scrutinise territorial dispossession, not simply in terms of whether it works, but according to whose interests it serves, which costs remain hidden, and what alternative account could explain the same observations. The final concept, mobilities paradigm, is used to synthesise the discussion without closing it down. Consequently, the listening employs subordination, nominalisation, concession, and multi-layered qualification, requiring listeners to track relationships between claims rather than merely identify isolated facts.",
+    "questions": [
+      {
+        "question_id": "VOC_8__TRAVEL_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key travel terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key travel terms in context and analyse how they relate to one another.",
+          "To understand the travel terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_8__TRAVEL_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "tourism imaginaries",
+        "accepted_answers": [
+          "tourism imaginaries"
+        ],
+        "explanation": "The transcript introduces tourism imaginaries first."
+      },
+      {
+        "question_id": "VOC_8__TRAVEL_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "mobilities paradigm",
+        "accepted_answers": [
+          "mobilities paradigm"
+        ],
+        "explanation": "The transcript presents mobilities paradigm as the final concept."
+      },
+      {
+        "question_id": "VOC_8__TRAVEL_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with performative authenticity?",
+        "options": [
+          "liminal mobility",
+          "neocolonial tourism gaze",
+          "territorial dispossession",
+          "mobilities paradigm"
+        ],
+        "correct_answer": "neocolonial tourism gaze",
+        "accepted_answers": [
+          "neocolonial tourism gaze"
+        ],
+        "explanation": "The transcript explicitly places performative authenticity in comparison with neocolonial tourism gaze."
+      },
+      {
+        "question_id": "VOC_8__TRAVEL_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_8__TRAVEL_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before mobilities paradigm?",
+        "options": [
+          "tourism imaginaries",
+          "performative authenticity",
+          "territorial dispossession",
+          "liminal mobility"
+        ],
+        "correct_answer": "territorial dispossession",
+        "accepted_answers": [
+          "territorial dispossession"
+        ],
+        "explanation": "The transcript discusses territorial dispossession before moving to mobilities paradigm."
+      },
+      {
+        "question_id": "VOC_8__TRAVEL_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_8__TRAVEL_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "tourism imaginaries"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “tourism imaginaries”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_8__TRAVEL_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "performative authenticity"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “performative authenticity”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_8__TRAVEL_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "territorial dispossession"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “territorial dispossession”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_8__TRAVEL",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "travel"
+}

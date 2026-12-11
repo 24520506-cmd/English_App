@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_5_5_6_0_EDUCATION",
+  "version": 1,
+  "title": "Education Vocabulary — Band 5.5-6.0",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 foundation",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Education",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 foundation terms about education.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "curriculum",
+      "description_vi": "chương trình học",
+      "explanation_en": "the subjects and content taught by a school or course",
+      "ipa": "/kʌɹˈɪkjʊləm/",
+      "accepted_forms": [
+        "curriculum"
+      ],
+      "example": "The class discussed curriculum in a practical education example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does curriculum relate to this education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect curriculum to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to education.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "assessment",
+      "description_vi": "sự đánh giá",
+      "explanation_en": "the process of judging a learner’s knowledge or ability",
+      "ipa": "/ɐsˈɛsmənt/",
+      "accepted_forms": [
+        "assessment"
+      ],
+      "example": "The class discussed assessment in a practical education example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does assessment relate to this education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect assessment to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to education.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "compulsory",
+      "description_vi": "bắt buộc",
+      "explanation_en": "required by a rule or law",
+      "ipa": "/kəmpˈʌlsəɹi/",
+      "accepted_forms": [
+        "compulsory"
+      ],
+      "example": "The class discussed compulsory in a practical education example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does compulsory relate to this education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect compulsory to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to education.",
+      "part_of_speech": "adjective"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "vocational",
+      "description_vi": "thuộc đào tạo nghề",
+      "explanation_en": "connected with practical training for a particular job",
+      "ipa": "/və‍ʊkˈe‍ɪʃənə‍l/",
+      "accepted_forms": [
+        "vocational"
+      ],
+      "example": "The class discussed vocational in a practical education example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does vocational relate to this education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect vocational to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to education.",
+      "part_of_speech": "adjective"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "qualification",
+      "description_vi": "bằng cấp",
+      "explanation_en": "an official record of completed study or professional ability",
+      "ipa": "/kwˌɒlɪfɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "qualification"
+      ],
+      "example": "The class discussed qualification in a practical education example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does qualification relate to this education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect qualification to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to education.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "scholarship",
+      "description_vi": "học bổng",
+      "explanation_en": "money awarded to support a student’s education",
+      "ipa": "/skˈɒləʃˌɪp/",
+      "accepted_forms": [
+        "scholarship"
+      ],
+      "example": "The class discussed scholarship in a practical education example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does scholarship relate to this education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect scholarship to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to education.",
+      "part_of_speech": "noun"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_5_5_6_0_EDUCATION",
+    "transcript": "In a workshop on education, the speaker begins with curriculum and asks participants to connect the term with a realistic example. The group then considers assessment, noting that its effects may differ across people and situations. Next, they compare compulsory with vocational so that the distinction is clear rather than purely theoretical. A participant argues that qualification deserves attention because it can influence decisions over time. The speaker closes by linking these points to scholarship. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nThe discussion is set at a public college, where teachers and students are reviewing learning policy. They begin with curriculum, which is presented through an everyday example rather than a definition alone. When assessment is introduced, the speaker explains why it matters and how it can influence people's choices. The group then considers compulsory; although it may bring benefits, it can also create a practical difficulty. This leads to vocational, because the participants want to compare two possible responses. They also discuss qualification, showing that one decision may have both a short-term advantage and a longer-term effect. By the time scholarship is mentioned, the group has enough information to suggest a reasonable action. Overall, the listening links the vocabulary to one realistic situation, using cause, contrast, and consequence so that the terms are heard as part of a connected conversation.",
+    "questions": [
+      {
+        "question_id": "VOC_5_5_6_0_EDUCATION_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key education terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key education terms in context and analyse how they relate to one another.",
+          "To understand the education terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_EDUCATION_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "curriculum",
+        "accepted_answers": [
+          "curriculum"
+        ],
+        "explanation": "The transcript introduces curriculum first."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_EDUCATION_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "scholarship",
+        "accepted_answers": [
+          "scholarship"
+        ],
+        "explanation": "The transcript presents scholarship as the final concept."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_EDUCATION_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with compulsory?",
+        "options": [
+          "assessment",
+          "vocational",
+          "qualification",
+          "scholarship"
+        ],
+        "correct_answer": "vocational",
+        "accepted_answers": [
+          "vocational"
+        ],
+        "explanation": "The transcript explicitly places compulsory in comparison with vocational."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_EDUCATION_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_EDUCATION_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before scholarship?",
+        "options": [
+          "curriculum",
+          "compulsory",
+          "qualification",
+          "assessment"
+        ],
+        "correct_answer": "qualification",
+        "accepted_answers": [
+          "qualification"
+        ],
+        "explanation": "The transcript discusses qualification before moving to scholarship."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_EDUCATION_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_5_5_6_0_EDUCATION_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "curriculum"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “curriculum”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_EDUCATION_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "compulsory"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “compulsory”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_EDUCATION_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "qualification"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “qualification”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_5_5_6_0_EDUCATION",
+      "source": "tts",
+      "file_name": "AUD_VOC_5_5_6_0_EDUCATION.wav",
+      "file_url": null,
+      "duration_seconds": 92.875,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
+    }
+  ],
+  "topic_id": "education"
+}

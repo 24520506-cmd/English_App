@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_8__CULTURE",
+  "version": 1,
+  "title": "Culture Vocabulary — Band 8+",
+  "band_id": "8_0_PLUS",
+  "band": "8+",
+  "cefr_reference": "C2",
+  "difficulty_tier": "C2",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Culture",
+  "status": "draft",
+  "objective": "Learn and use 6 C2 terms about culture.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "cultural palimpsest",
+      "description_vi": "lớp văn hóa chồng lấp",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l pˈalɪmpsɪst/",
+      "accepted_forms": [
+        "cultural palimpsest"
+      ],
+      "example": "The seminar examined how cultural palimpsest can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating cultural palimpsest as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use cultural palimpsest more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "epistemic decolonisation",
+      "description_vi": "phi thực dân hóa tri thức",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/ɪpɪstˈɛmɪk dɪkˌɒləna‍ɪzˈe‍ɪʃən/",
+      "accepted_forms": [
+        "epistemic decolonisation"
+      ],
+      "example": "The seminar examined how epistemic decolonisation can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating epistemic decolonisation as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use epistemic decolonisation more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "rhizomatic identity",
+      "description_vi": "bản sắc dạng thân rễ",
+      "explanation_en": "The qualities, affiliations and meanings through which people or groups understand who they are.",
+      "ipa": "/ɹˌa‍ɪzəmˈatɪk a‍ɪdˈɛntɪti/",
+      "accepted_forms": [
+        "rhizomatic identity"
+      ],
+      "example": "The seminar examined how rhizomatic identity can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating rhizomatic identity as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use rhizomatic identity more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "metacultural discourse",
+      "description_vi": "diễn ngôn siêu văn hóa",
+      "explanation_en": "A structured way of discussing and interpreting a subject that shapes how it is understood.",
+      "ipa": "/mˌɛtəkˈʌlt‍ʃəɹə‍l dˈɪskɔːs/",
+      "accepted_forms": [
+        "metacultural discourse"
+      ],
+      "example": "The seminar examined how metacultural discourse can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating metacultural discourse as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use metacultural discourse more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "historiographic metafiction",
+      "description_vi": "siêu hư cấu sử học",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/hˌɪstɔːɹɪəɡɹˈafɪk mˌɛtəfˈɪkʃən/",
+      "accepted_forms": [
+        "historiographic metafiction"
+      ],
+      "example": "The seminar examined how historiographic metafiction can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating historiographic metafiction as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use historiographic metafiction more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "symbolic annihilation",
+      "description_vi": "xóa sổ biểu tượng",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
+      "ipa": "/sɪmbˈɒlɪk ɐnˌa‍ɪəlˈe‍ɪʃən/",
+      "accepted_forms": [
+        "symbolic annihilation"
+      ],
+      "example": "The seminar examined how symbolic annihilation can shape outcomes and competing interpretations in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating symbolic annihilation as a simple explanation for a more complex culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use symbolic annihilation more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in culture.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_8__CULTURE",
+    "transcript": "An expert discussion of culture begins by treating cultural palimpsest as a contested analytical category whose explanatory value depends on how it is defined and operationalised. The speaker then introduces epistemic decolonisation, noting that observations which appear equivalent at first glance may reflect different mechanisms once institutional context is taken seriously. To clarify this problem, the seminar places rhizomatic identity alongside metacultural discourse; the comparison reveals how theoretical assumptions can shape what counts as relevant evidence. The analysis becomes more demanding when historiographic metafiction is considered, because its effects may be recursive, indirect or unevenly distributed across cases. The final concept, symbolic annihilation, is presented not as a conclusion but as a way of reorganising the earlier evidence. The speaker ultimately argues that sophisticated analysis requires provisional judgments, careful use of evidence from the specific context, and willingness to revise claims when alternative explanations account for the same observations more convincingly.\n\nThe seminar at a local cultural centre approaches a cultural programme as a contested field in which definitions, evidence, and interpretation are mutually dependent rather than neatly separable. The speaker initially uses cultural palimpsest to establish an analytical frame, yet immediately qualifies its explanatory reach by asking what assumptions make the category meaningful in the first place. This problem becomes more pronounced when epistemic decolonisation is set against rhizomatic identity: what appears to be a straightforward contrast may dissolve once causal mechanisms, institutional incentives, and asymmetries of power are examined simultaneously. The treatment of metacultural discourse complicates the analysis further, because its consequences can be recursive—altering the very conditions through which later evidence is interpreted. Participants then scrutinise historiographic metafiction, not simply in terms of whether it works, but according to whose interests it serves, which costs remain hidden, and what alternative account could explain the same observations. The final concept, symbolic annihilation, is used to synthesise the discussion without closing it down. Consequently, the listening employs subordination, nominalisation, concession, and multi-layered qualification, requiring listeners to track relationships between claims rather than merely identify isolated facts.",
+    "questions": [
+      {
+        "question_id": "VOC_8__CULTURE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key culture terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key culture terms in context and analyse how they relate to one another.",
+          "To understand the culture terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_8__CULTURE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "cultural palimpsest",
+        "accepted_answers": [
+          "cultural palimpsest"
+        ],
+        "explanation": "The transcript introduces cultural palimpsest first."
+      },
+      {
+        "question_id": "VOC_8__CULTURE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "symbolic annihilation",
+        "accepted_answers": [
+          "symbolic annihilation"
+        ],
+        "explanation": "The transcript presents symbolic annihilation as the final concept."
+      },
+      {
+        "question_id": "VOC_8__CULTURE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with rhizomatic identity?",
+        "options": [
+          "epistemic decolonisation",
+          "metacultural discourse",
+          "historiographic metafiction",
+          "symbolic annihilation"
+        ],
+        "correct_answer": "metacultural discourse",
+        "accepted_answers": [
+          "metacultural discourse"
+        ],
+        "explanation": "The transcript explicitly places rhizomatic identity in comparison with metacultural discourse."
+      },
+      {
+        "question_id": "VOC_8__CULTURE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_8__CULTURE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before symbolic annihilation?",
+        "options": [
+          "cultural palimpsest",
+          "rhizomatic identity",
+          "historiographic metafiction",
+          "epistemic decolonisation"
+        ],
+        "correct_answer": "historiographic metafiction",
+        "accepted_answers": [
+          "historiographic metafiction"
+        ],
+        "explanation": "The transcript discusses historiographic metafiction before moving to symbolic annihilation."
+      },
+      {
+        "question_id": "VOC_8__CULTURE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt_id": "VOC_8__CULTURE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "cultural palimpsest"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “cultural palimpsest”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_8__CULTURE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "rhizomatic identity"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “rhizomatic identity”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_8__CULTURE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "historiographic metafiction"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “historiographic metafiction”. Make the meaning clear from the context."
+    }
+  ],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_8__CULTURE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "culture"
+}

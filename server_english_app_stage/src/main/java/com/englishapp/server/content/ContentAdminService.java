@@ -121,7 +121,7 @@ public class ContentAdminService {
 
     @Transactional
     public Map<String, Object> createLesson(UUID actor, JsonNode submitted) {
-        ObjectNode lesson = object(submitted);
+        ObjectNode lesson = normalizeAdminLesson(submitted, null);
         Metadata metadata = metadata(lesson);
         UUID entryId = UUID.randomUUID();
         UUID contentId = UUID.randomUUID();
@@ -137,7 +137,7 @@ public class ContentAdminService {
     @Transactional
     public Map<String, Object> updateLesson(UUID actor, UUID contentId, JsonNode submitted) {
         LessonRow current = row(contentId);
-        ObjectNode lesson = object(submitted);
+        ObjectNode lesson = normalizeAdminLesson(submitted, current.lessonId());
         Metadata metadata = metadata(lesson);
         UUID entryId = current.entryId();
         if (entryId == null) {
@@ -350,8 +350,7 @@ public class ContentAdminService {
                     add(errors, field + ".dialogue[" + j + "]", "Mỗi lượt hội thoại cần người nói và nội dung.");
             }
             String assetId = item.path("audio_asset_id").asString("");
-            if (assetId.isBlank()) add(errors, field + ".audio_asset_id", "Cần audio phát âm đã được duyệt.");
-            else validateApprovedAsset(errors, lesson, assetId, null, field + ".audio_asset_id");
+            if (!assetId.isBlank()) validateApprovedAsset(errors, lesson, assetId, null, field + ".audio_asset_id");
         }
         JsonNode listening = lesson.path("listening");
         String listeningAssetId = listening.path("audio_asset_id").asString("");
@@ -454,6 +453,94 @@ public class ContentAdminService {
         String bandLabel = db.query("SELECT label FROM onboarding_band WHERE band_id=? AND active=true",
                 (rs, row) -> rs.getString(1), bandId).stream().findFirst().orElseThrow(() -> validation("Chọn nhóm band đang hoạt động."));
         return new Metadata(lessonId, title, topicId, topicLabel, bandId, bandLabel, objective);
+    }
+
+    private ObjectNode normalizeAdminLesson(JsonNode submitted, String existingLessonId) {
+        ObjectNode lesson = object(submitted);
+        if (lesson.path("lesson_id").asString("").isBlank()) {
+            lesson.put("lesson_id", existingLessonId == null ? generatedId("ADM") : existingLessonId);
+        }
+
+        Map<String, String> itemIdsByHeadword = new LinkedHashMap<>();
+        JsonNode vocabulary = lesson.path("vocabulary");
+        if (vocabulary.isArray()) for (JsonNode value : vocabulary) {
+            if (!(value instanceof ObjectNode item)) continue;
+            String headword = item.path("headword").asString("").trim();
+            String itemId = item.path("item_id").asString("").trim();
+            if (itemId.isBlank()) {
+                itemId = generatedId("VOC");
+                item.put("item_id", itemId);
+            }
+            if (!headword.isBlank()) itemIdsByHeadword.put(normalize(headword), itemId);
+            JsonNode forms = item.path("accepted_forms");
+            if ((!forms.isArray() || forms.isEmpty()) && !headword.isBlank()) {
+                ArrayNode accepted = json.createArrayNode();
+                accepted.add(headword);
+                item.set("accepted_forms", accepted);
+            }
+        }
+
+        JsonNode listeningNode = lesson.path("listening");
+        if (listeningNode instanceof ObjectNode listening) {
+            String listeningAssetId = listening.path("audio_asset_id").asString("").trim();
+            if (listeningAssetId.isBlank()) {
+                listeningAssetId = generatedId("AUD");
+                listening.put("audio_asset_id", listeningAssetId);
+            }
+            ArrayNode questions = listening.path("questions") instanceof ArrayNode array
+                    ? array : json.createArrayNode();
+            for (JsonNode value : questions) if (value instanceof ObjectNode question
+                    && question.path("question_id").asString("").isBlank()) {
+                question.put("question_id", generatedId("Q"));
+            }
+            listening.set("questions", questions);
+            ensureAudioAsset(lesson, listeningAssetId);
+        }
+
+        JsonNode writing = lesson.path("writing");
+        if (writing.isArray()) for (JsonNode value : writing) if (value instanceof ObjectNode prompt) {
+            if (prompt.path("prompt_id").asString("").isBlank()) prompt.put("prompt_id", generatedId("WR"));
+            String targetHeadword = prompt.path("target_item_headword").asString("").trim();
+            if (!targetHeadword.isBlank()) {
+                String targetId = itemIdsByHeadword.get(normalize(targetHeadword));
+                if (targetId != null) prompt.put("target_item_id", targetId);
+                prompt.remove("target_item_headword");
+            }
+            JsonNode forms = prompt.path("accepted_forms");
+            if ((!forms.isArray() || forms.isEmpty()) && !prompt.path("target_item_id").asString("").isBlank()) {
+                for (JsonNode item : vocabulary) if (item.path("item_id").asString("")
+                        .equals(prompt.path("target_item_id").asString(""))) {
+                    if (item.path("accepted_forms").isArray()) prompt.set("accepted_forms", item.path("accepted_forms").deepCopy());
+                    break;
+                }
+            }
+        }
+        return lesson;
+    }
+
+    private void ensureAudioAsset(ObjectNode lesson, String assetId) {
+        ArrayNode assets;
+        if (lesson.path("audio_assets") instanceof ArrayNode existing) assets = existing;
+        else {
+            assets = json.createArrayNode();
+            lesson.set("audio_assets", assets);
+        }
+        if (findAsset(lesson, assetId) != null) return;
+        ObjectNode asset = json.createObjectNode();
+        asset.put("asset_id", assetId);
+        asset.put("source", "upload");
+        asset.put("file_name", "");
+        asset.putNull("file_url");
+        asset.putNull("duration_seconds");
+        asset.putNull("sample_rate_hz");
+        asset.put("channels", 1);
+        asset.put("approval_status", "pending");
+        asset.put("status", "pending_review");
+        assets.add(asset);
+    }
+
+    private static String generatedId(String prefix) {
+        return prefix + "_" + UUID.randomUUID().toString().replace("-", "").substring(0, 16).toUpperCase(Locale.ROOT);
     }
 
     private LessonRow row(UUID contentId) {
