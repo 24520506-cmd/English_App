@@ -3,7 +3,7 @@
   "lesson_id": "VOC_8__EDUCATION",
   "version": 1,
   "title": "Education Vocabulary — Band 8+",
-  "band_id": "8_PLUS",
+  "band_id": "8_0_PLUS",
   "band": "8+",
   "cefr_reference": "C2",
   "difficulty_tier": "C2",
@@ -21,9 +21,18 @@
       "accepted_forms": [
         "epistemological pluralism"
       ],
-      "example": "The lesson uses “epistemological pluralism” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at C2 level.",
+      "example": "The seminar examined how epistemological pluralism can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating epistemological pluralism as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use epistemological pluralism more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -35,9 +44,18 @@
       "accepted_forms": [
         "hermeneutic inquiry"
       ],
-      "example": "The lesson uses “hermeneutic inquiry” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at C2 level.",
+      "example": "The seminar examined how hermeneutic inquiry can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating hermeneutic inquiry as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use hermeneutic inquiry more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -49,9 +67,18 @@
       "accepted_forms": [
         "curricular hegemony"
       ],
-      "example": "The lesson uses “curricular hegemony” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at C2 level.",
+      "example": "The seminar examined how curricular hegemony can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating curricular hegemony as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use curricular hegemony more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -63,9 +90,18 @@
       "accepted_forms": [
         "heutagogy"
       ],
-      "example": "The lesson uses “heutagogy” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at C2 level.",
+      "example": "The seminar examined how heutagogy can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating heutagogy as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use heutagogy more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
       "part_of_speech": "noun"
     },
     {
@@ -77,9 +113,18 @@
       "accepted_forms": [
         "nomothetic assessment"
       ],
-      "example": "The lesson uses “nomothetic assessment” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at C2 level.",
+      "example": "The seminar examined how nomothetic assessment can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating nomothetic assessment as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use nomothetic assessment more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -91,18 +136,152 @@
       "accepted_forms": [
         "axiological framework"
       ],
-      "example": "The lesson uses “axiological framework” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at C2 level.",
+      "example": "The seminar examined how axiological framework can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating axiological framework as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use axiological framework more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_8__EDUCATION",
-    "transcript": "",
-    "questions": []
+    "transcript": "An expert discussion of education begins by treating epistemological pluralism as a contested analytical category whose explanatory value depends on how it is defined and operationalised. The speaker then introduces hermeneutic inquiry, noting that observations which appear equivalent at first glance may reflect different mechanisms once institutional context is taken seriously. To clarify this problem, the seminar places curricular hegemony alongside heutagogy; the comparison reveals how theoretical assumptions can shape what counts as relevant evidence. The analysis becomes more demanding when nomothetic assessment is considered, because its effects may be recursive, indirect or unevenly distributed across cases. The final concept, axiological framework, is presented not as a conclusion but as a way of reorganising the earlier evidence. The speaker ultimately argues that sophisticated analysis requires provisional judgments, careful use of evidence from the specific context, and willingness to revise claims when alternative explanations account for the same observations more convincingly.\n\nThe seminar at a public college approaches learning policy as a contested field in which definitions, evidence, and interpretation are mutually dependent rather than neatly separable. The speaker initially uses epistemological pluralism to establish an analytical frame, yet immediately qualifies its explanatory reach by asking what assumptions make the category meaningful in the first place. This problem becomes more pronounced when hermeneutic inquiry is set against curricular hegemony: what appears to be a straightforward contrast may dissolve once causal mechanisms, institutional incentives, and asymmetries of power are examined simultaneously. The treatment of heutagogy complicates the analysis further, because its consequences can be recursive—altering the very conditions through which later evidence is interpreted. Participants then scrutinise nomothetic assessment, not simply in terms of whether it works, but according to whose interests it serves, which costs remain hidden, and what alternative account could explain the same observations. The final concept, axiological framework, is used to synthesise the discussion without closing it down. Consequently, the listening employs subordination, nominalisation, concession, and multi-layered qualification, requiring listeners to track relationships between claims rather than merely identify isolated facts.",
+    "questions": [
+      {
+        "question_id": "VOC_8__EDUCATION_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key education terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key education terms in context and analyse how they relate to one another.",
+          "To understand the education terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_8__EDUCATION_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "epistemological pluralism",
+        "accepted_answers": [
+          "epistemological pluralism"
+        ],
+        "explanation": "The transcript introduces epistemological pluralism first."
+      },
+      {
+        "question_id": "VOC_8__EDUCATION_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "axiological framework",
+        "accepted_answers": [
+          "axiological framework"
+        ],
+        "explanation": "The transcript presents axiological framework as the final concept."
+      },
+      {
+        "question_id": "VOC_8__EDUCATION_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with curricular hegemony?",
+        "options": [
+          "hermeneutic inquiry",
+          "heutagogy",
+          "nomothetic assessment",
+          "axiological framework"
+        ],
+        "correct_answer": "heutagogy",
+        "accepted_answers": [
+          "heutagogy"
+        ],
+        "explanation": "The transcript explicitly places curricular hegemony in comparison with heutagogy."
+      },
+      {
+        "question_id": "VOC_8__EDUCATION_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_8__EDUCATION_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before axiological framework?",
+        "options": [
+          "epistemological pluralism",
+          "curricular hegemony",
+          "nomothetic assessment",
+          "hermeneutic inquiry"
+        ],
+        "correct_answer": "nomothetic assessment",
+        "accepted_answers": [
+          "nomothetic assessment"
+        ],
+        "explanation": "The transcript discusses nomothetic assessment before moving to axiological framework."
+      },
+      {
+        "question_id": "VOC_8__EDUCATION_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_8__EDUCATION_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "epistemological pluralism"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “epistemological pluralism”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_8__EDUCATION_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "curricular hegemony"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “curricular hegemony”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_8__EDUCATION_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "nomothetic assessment"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “nomothetic assessment”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_8__EDUCATION",

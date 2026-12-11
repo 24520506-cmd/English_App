@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "tourism externality",
       "description_vi": "ngoại tác du lịch",
-      "explanation_en": "a band-appropriate travel concept referring to ngoại tác du lịch",
+      "explanation_en": "A cost or benefit created by an activity that affects people not directly involved in it.",
       "ipa": "/tˈʊ‍əɹɪzəm ɛkstˈɜːnˈalɪti/",
       "accepted_forms": [
         "tourism externality"
       ],
-      "example": "The lesson uses “tourism externality” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at C1 core level.",
+      "example": "The seminar examined how tourism externality can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating tourism externality as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use tourism externality more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "destination resilience",
       "description_vi": "khả năng chống chịu điểm đến",
-      "explanation_en": "a band-appropriate travel concept referring to khả năng chống chịu điểm đến",
+      "explanation_en": "The capacity to withstand disruption, adapt and recover effectively.",
       "ipa": "/dˌɛstɪnˈe‍ɪʃən ɹɪsˈɪli‍əns/",
       "accepted_forms": [
         "destination resilience"
       ],
-      "example": "The lesson uses “destination resilience” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at C1 core level.",
+      "example": "The seminar examined how destination resilience can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating destination resilience as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use destination resilience more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "cultural commodification",
       "description_vi": "thương mại hóa văn hóa",
-      "explanation_en": "a band-appropriate travel concept referring to thương mại hóa văn hóa",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kˈʌlt‍ʃəɹə‍l kəmˌɒdɪfɪkˈe‍ɪʃən/",
       "accepted_forms": [
         "cultural commodification"
       ],
-      "example": "The lesson uses “cultural commodification” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at C1 core level.",
+      "example": "The seminar examined how cultural commodification can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating cultural commodification as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use cultural commodification more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "regenerative tourism",
       "description_vi": "du lịch tái tạo",
-      "explanation_en": "a band-appropriate travel concept referring to du lịch tái tạo",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ɹiːd‍ʒˈɛnəɹətˌɪv tˈʊ‍əɹɪzəm/",
       "accepted_forms": [
         "regenerative tourism"
       ],
-      "example": "The lesson uses “regenerative tourism” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at C1 core level.",
+      "example": "The seminar examined how regenerative tourism can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating regenerative tourism as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use regenerative tourism more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "spatial concentration",
       "description_vi": "tập trung không gian",
-      "explanation_en": "a band-appropriate travel concept referring to tập trung không gian",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/spˈe‍ɪʃə‍l kˌɒnsəntɹˈe‍ɪʃən/",
       "accepted_forms": [
         "spatial concentration"
       ],
-      "example": "The lesson uses “spatial concentration” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at C1 core level.",
+      "example": "The seminar examined how spatial concentration can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating spatial concentration as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use spatial concentration more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "host-community perception",
       "description_vi": "nhận thức cộng đồng sở tại",
-      "explanation_en": "a band-appropriate travel concept referring to nhận thức cộng đồng sở tại",
+      "explanation_en": "A group of people connected by place, interests or shared identity.",
       "ipa": "/hˈə‍ʊstkəmjˈuːnɪti pəsˈɛpʃən/",
       "accepted_forms": [
         "host-community perception"
       ],
-      "example": "The lesson uses “host-community perception” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at C1 core level.",
+      "example": "The seminar examined how host-community perception can shape outcomes and competing interpretations in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating host-community perception as a simple explanation for a more complex travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use host-community perception more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in travel.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_7_0_7_5_TRAVEL",
-    "transcript": "",
-    "questions": []
+    "transcript": "During an advanced seminar on travel, the lecturer frames tourism externality as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to destination resilience, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes cultural commodification with regenerative tourism, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with spatial concentration: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, host-community perception, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nAt a regional tourism office, local guides and visitors are reassessing tourism planning after evidence from recent experience challenged several assumptions that had previously gone unquestioned. The speaker frames tourism externality as a useful starting point, but stresses that its significance changes when institutional and social conditions are taken into account. This argument is refined through a comparison between destination resilience and cultural commodification, where apparently similar outcomes are shown to emerge from different underlying processes. When the discussion shifts to regenerative tourism, participants distinguish correlation from explanation and consider whether the observed pattern could have been produced by another factor. They then evaluate spatial concentration, acknowledging its potential benefits while also examining the trade-offs that a narrower analysis might overlook. The final concept, host-community perception, allows the group to connect the case with wider patterns without claiming that one example proves a general rule. Throughout the listening, speakers paraphrase earlier points, qualify conclusions, and use cause, contrast, and conditional reasoning to build a more analytical account.",
+    "questions": [
+      {
+        "question_id": "VOC_7_0_7_5_TRAVEL_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key travel terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key travel terms in context and analyse how they relate to one another.",
+          "To understand the travel terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_TRAVEL_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "tourism externality",
+        "accepted_answers": [
+          "tourism externality"
+        ],
+        "explanation": "The transcript introduces tourism externality first."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_TRAVEL_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "host-community perception",
+        "accepted_answers": [
+          "host-community perception"
+        ],
+        "explanation": "The transcript presents host-community perception as the final concept."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_TRAVEL_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with cultural commodification?",
+        "options": [
+          "destination resilience",
+          "regenerative tourism",
+          "spatial concentration",
+          "host-community perception"
+        ],
+        "correct_answer": "regenerative tourism",
+        "accepted_answers": [
+          "regenerative tourism"
+        ],
+        "explanation": "The transcript explicitly places cultural commodification in comparison with regenerative tourism."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_TRAVEL_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_TRAVEL_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before host-community perception?",
+        "options": [
+          "tourism externality",
+          "cultural commodification",
+          "spatial concentration",
+          "destination resilience"
+        ],
+        "correct_answer": "spatial concentration",
+        "accepted_answers": [
+          "spatial concentration"
+        ],
+        "explanation": "The transcript discusses spatial concentration before moving to host-community perception."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_TRAVEL_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_7_0_7_5_TRAVEL_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "tourism externality"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “tourism externality”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_TRAVEL_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "cultural commodification"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “cultural commodification”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_TRAVEL_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "spatial concentration"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “spatial concentration”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_7_0_7_5_TRAVEL",

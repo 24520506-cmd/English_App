@@ -21,9 +21,18 @@
       "accepted_forms": [
         "subject"
       ],
-      "example": "The lesson uses “subject” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at B1 core level.",
+      "example": "The class discussed subject in a practical education example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does subject relate to this education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect subject to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to education.",
       "part_of_speech": "noun"
     },
     {
@@ -35,9 +44,18 @@
       "accepted_forms": [
         "assignment"
       ],
-      "example": "The lesson uses “assignment” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at B1 core level.",
+      "example": "The class discussed assignment in a practical education example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does assignment relate to this education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect assignment to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to education.",
       "part_of_speech": "noun"
     },
     {
@@ -49,9 +67,18 @@
       "accepted_forms": [
         "revise"
       ],
-      "example": "The lesson uses “revise” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at B1 core level.",
+      "example": "The class discussed revise in a practical education example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does revise relate to this education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect revise to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to education.",
       "part_of_speech": "verb"
     },
     {
@@ -63,9 +90,18 @@
       "accepted_forms": [
         "grade"
       ],
-      "example": "The lesson uses “grade” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at B1 core level.",
+      "example": "The class discussed grade in a practical education example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does grade relate to this education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect grade to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to education.",
       "part_of_speech": "noun"
     },
     {
@@ -77,9 +113,18 @@
       "accepted_forms": [
         "skill"
       ],
-      "example": "The lesson uses “skill” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at B1 core level.",
+      "example": "The class discussed skill in a practical education example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does skill relate to this education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect skill to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to education.",
       "part_of_speech": "noun"
     },
     {
@@ -91,18 +136,152 @@
       "accepted_forms": [
         "improve"
       ],
-      "example": "The lesson uses “improve” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at B1 core level.",
+      "example": "The class discussed improve in a practical education example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does improve relate to this education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect improve to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to education.",
       "part_of_speech": "verb"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC__5_5_EDUCATION",
-    "transcript": "",
-    "questions": []
+    "transcript": "A teacher leads a short discussion about education. The first idea is subject, which the class connects to everyday situations. They then talk about assignment and compare it with revise. One student gives an example of grade, and another explains why skill can affect people's choices. At the end, the teacher introduces improve. The main message is to understand the terms in context and use evidence from the specific situation before making a broad claim.\n\nThe situation takes place at a public college. Teachers and students are talking about learning policy. They first discuss subject. One person gives a simple example from daily life. Next, they mention assignment because it affects what people do. They also talk about revise, and they explain one clear problem connected with it. After that, the group looks at grade. Some people think it is useful, but others say it can cause difficulties. The speaker then introduces skill. A participant explains how it changes a normal decision. Finally, they discuss improve. The group agrees that people should understand these ideas before they make a choice. The discussion stays practical and uses familiar examples, so listeners can connect each term with the topic instead of learning the words separately.",
+    "questions": [
+      {
+        "question_id": "VOC__5_5_EDUCATION_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key education terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key education terms in context and analyse how they relate to one another.",
+          "To understand the education terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC__5_5_EDUCATION_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "subject",
+        "accepted_answers": [
+          "subject"
+        ],
+        "explanation": "The transcript introduces subject first."
+      },
+      {
+        "question_id": "VOC__5_5_EDUCATION_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "improve",
+        "accepted_answers": [
+          "improve"
+        ],
+        "explanation": "The transcript presents improve as the final concept."
+      },
+      {
+        "question_id": "VOC__5_5_EDUCATION_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with revise?",
+        "options": [
+          "assignment",
+          "grade",
+          "skill",
+          "improve"
+        ],
+        "correct_answer": "grade",
+        "accepted_answers": [
+          "grade"
+        ],
+        "explanation": "The transcript explicitly places revise in comparison with grade."
+      },
+      {
+        "question_id": "VOC__5_5_EDUCATION_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC__5_5_EDUCATION_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before improve?",
+        "options": [
+          "subject",
+          "revise",
+          "skill",
+          "assignment"
+        ],
+        "correct_answer": "skill",
+        "accepted_answers": [
+          "skill"
+        ],
+        "explanation": "The transcript discusses skill before moving to improve."
+      },
+      {
+        "question_id": "VOC__5_5_EDUCATION_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC__5_5_EDUCATION_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "subject"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “subject”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_EDUCATION_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "revise"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “revise”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_EDUCATION_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "skill"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “skill”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC__5_5_EDUCATION",

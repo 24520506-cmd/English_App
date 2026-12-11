@@ -3,7 +3,7 @@
   "lesson_id": "VOC_8__SCIENCE",
   "version": 1,
   "title": "Science Vocabulary — Band 8+",
-  "band_id": "8_PLUS",
+  "band_id": "8_0_PLUS",
   "band": "8+",
   "cefr_reference": "C2",
   "difficulty_tier": "C2",
@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "incommensurability",
       "description_vi": "tính bất khả quy đổi",
-      "explanation_en": "a band-appropriate science concept referring to tính bất khả quy đổi",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ɪŋkəmˌɛnʒəɹəbˈɪlɪti/",
       "accepted_forms": [
         "incommensurability"
       ],
-      "example": "The lesson uses “incommensurability” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C2 level.",
+      "example": "The seminar examined how incommensurability can shape outcomes and competing interpretations in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating incommensurability as a simple explanation for a more complex science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use incommensurability more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in science.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_002",
       "headword": "falsificationism",
       "description_vi": "chủ nghĩa khả bác",
-      "explanation_en": "a band-appropriate science concept referring to chủ nghĩa khả bác",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/fˌɒlsɪfɪkˈe‍ɪʃənˌɪzəm/",
       "accepted_forms": [
         "falsificationism"
       ],
-      "example": "The lesson uses “falsificationism” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C2 level.",
+      "example": "The seminar examined how falsificationism can shape outcomes and competing interpretations in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating falsificationism as a simple explanation for a more complex science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use falsificationism more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in science.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_003",
       "headword": "epistemological rupture",
       "description_vi": "đứt gãy nhận thức luận",
-      "explanation_en": "a band-appropriate science concept referring to đứt gãy nhận thức luận",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ɪpˌɪstɪməlˈɒd‍ʒɪkə‍l ɹˈʌpt‍ʃə/",
       "accepted_forms": [
         "epistemological rupture"
       ],
-      "example": "The lesson uses “epistemological rupture” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C2 level.",
+      "example": "The seminar examined how epistemological rupture can shape outcomes and competing interpretations in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating epistemological rupture as a simple explanation for a more complex science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use epistemological rupture more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in science.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "ontological commitment",
       "description_vi": "cam kết bản thể luận",
-      "explanation_en": "a band-appropriate science concept referring to cam kết bản thể luận",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌɒntəlˈɒd‍ʒɪkə‍l kəmˈɪtmənt/",
       "accepted_forms": [
         "ontological commitment"
       ],
-      "example": "The lesson uses “ontological commitment” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C2 level.",
+      "example": "The seminar examined how ontological commitment can shape outcomes and competing interpretations in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating ontological commitment as a simple explanation for a more complex science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use ontological commitment more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in science.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "causal identifiability",
       "description_vi": "khả năng định danh nhân quả",
-      "explanation_en": "a band-appropriate science concept referring to khả năng định danh nhân quả",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kˈɔːzə‍l a‍ɪdˌɛntɪfˌa‍ɪəbˈɪlɪti/",
       "accepted_forms": [
         "causal identifiability"
       ],
-      "example": "The lesson uses “causal identifiability” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C2 level.",
+      "example": "The seminar examined how causal identifiability can shape outcomes and competing interpretations in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating causal identifiability as a simple explanation for a more complex science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use causal identifiability more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in science.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "theory-ladenness",
       "description_vi": "tính phụ thuộc lý thuyết",
-      "explanation_en": "a band-appropriate science concept referring to tính phụ thuộc lý thuyết",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/θˈi‍əɹilˈe‍ɪdənnəs/",
       "accepted_forms": [
         "theory-ladenness"
       ],
-      "example": "The lesson uses “theory-ladenness” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C2 level.",
+      "example": "The seminar examined how theory-ladenness can shape outcomes and competing interpretations in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating theory-ladenness as a simple explanation for a more complex science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use theory-ladenness more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in science.",
       "part_of_speech": "noun"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_8__SCIENCE",
-    "transcript": "",
-    "questions": []
+    "transcript": "An expert discussion of science begins by treating incommensurability as a contested analytical category whose explanatory value depends on how it is defined and operationalised. The speaker then introduces falsificationism, noting that observations which appear equivalent at first glance may reflect different mechanisms once institutional context is taken seriously. To clarify this problem, the seminar places epistemological rupture alongside ontological commitment; the comparison reveals how theoretical assumptions can shape what counts as relevant evidence. The analysis becomes more demanding when causal identifiability is considered, because its effects may be recursive, indirect or unevenly distributed across cases. The final concept, theory-ladenness, is presented not as a conclusion but as a way of reorganising the earlier evidence. The speaker ultimately argues that sophisticated analysis requires provisional judgments, careful use of evidence from the specific context, and willingness to revise claims when alternative explanations account for the same observations more convincingly.\n\nThe seminar at a university research group approaches a research project as a contested field in which definitions, evidence, and interpretation are mutually dependent rather than neatly separable. The speaker initially uses incommensurability to establish an analytical frame, yet immediately qualifies its explanatory reach by asking what assumptions make the category meaningful in the first place. This problem becomes more pronounced when falsificationism is set against epistemological rupture: what appears to be a straightforward contrast may dissolve once causal mechanisms, institutional incentives, and asymmetries of power are examined simultaneously. The treatment of ontological commitment complicates the analysis further, because its consequences can be recursive—altering the very conditions through which later evidence is interpreted. Participants then scrutinise causal identifiability, not simply in terms of whether it works, but according to whose interests it serves, which costs remain hidden, and what alternative account could explain the same observations. The final concept, theory-ladenness, is used to synthesise the discussion without closing it down. Consequently, the listening employs subordination, nominalisation, concession, and multi-layered qualification, requiring listeners to track relationships between claims rather than merely identify isolated facts.",
+    "questions": [
+      {
+        "question_id": "VOC_8__SCIENCE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key science terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key science terms in context and analyse how they relate to one another.",
+          "To understand the science terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_8__SCIENCE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "incommensurability",
+        "accepted_answers": [
+          "incommensurability"
+        ],
+        "explanation": "The transcript introduces incommensurability first."
+      },
+      {
+        "question_id": "VOC_8__SCIENCE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "theory-ladenness",
+        "accepted_answers": [
+          "theory-ladenness"
+        ],
+        "explanation": "The transcript presents theory-ladenness as the final concept."
+      },
+      {
+        "question_id": "VOC_8__SCIENCE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with epistemological rupture?",
+        "options": [
+          "falsificationism",
+          "ontological commitment",
+          "causal identifiability",
+          "theory-ladenness"
+        ],
+        "correct_answer": "ontological commitment",
+        "accepted_answers": [
+          "ontological commitment"
+        ],
+        "explanation": "The transcript explicitly places epistemological rupture in comparison with ontological commitment."
+      },
+      {
+        "question_id": "VOC_8__SCIENCE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_8__SCIENCE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before theory-ladenness?",
+        "options": [
+          "incommensurability",
+          "epistemological rupture",
+          "causal identifiability",
+          "falsificationism"
+        ],
+        "correct_answer": "causal identifiability",
+        "accepted_answers": [
+          "causal identifiability"
+        ],
+        "explanation": "The transcript discusses causal identifiability before moving to theory-ladenness."
+      },
+      {
+        "question_id": "VOC_8__SCIENCE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_8__SCIENCE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "incommensurability"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “incommensurability”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_8__SCIENCE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "epistemological rupture"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “epistemological rupture”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_8__SCIENCE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "causal identifiability"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “causal identifiability”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_8__SCIENCE",

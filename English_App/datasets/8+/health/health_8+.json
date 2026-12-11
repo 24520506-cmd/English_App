@@ -3,7 +3,7 @@
   "lesson_id": "VOC_8__HEALTH",
   "version": 1,
   "title": "Health Vocabulary — Band 8+",
-  "band_id": "8_PLUS",
+  "band_id": "8_0_PLUS",
   "band": "8+",
   "cefr_reference": "C2",
   "difficulty_tier": "C2",
@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "nosological classification",
       "description_vi": "phân loại bệnh học",
-      "explanation_en": "a band-appropriate health concept referring to phân loại bệnh học",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/nˌɒsəlˈɒd‍ʒɪkə‍l klˌasɪfɪkˈe‍ɪʃən/",
       "accepted_forms": [
         "nosological classification"
       ],
-      "example": "The lesson uses “nosological classification” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C2 level.",
+      "example": "The seminar examined how nosological classification can shape outcomes and competing interpretations in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating nosological classification as a simple explanation for a more complex health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use nosological classification more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "iatrogenesis",
       "description_vi": "bệnh sinh do can thiệp y tế",
-      "explanation_en": "a band-appropriate health concept referring to bệnh sinh do can thiệp y tế",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌa‍ɪɐtɹə‍ʊd‍ʒˈɛnɪsˌɪs/",
       "accepted_forms": [
         "iatrogenesis"
       ],
-      "example": "The lesson uses “iatrogenesis” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C2 level.",
+      "example": "The seminar examined how iatrogenesis can shape outcomes and competing interpretations in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating iatrogenesis as a simple explanation for a more complex health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use iatrogenesis more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in health.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_003",
       "headword": "salutogenic framework",
       "description_vi": "khung tạo sinh sức khỏe",
-      "explanation_en": "a band-appropriate health concept referring to khung tạo sinh sức khỏe",
+      "explanation_en": "An organised set of ideas or principles used to analyse or guide decisions.",
       "ipa": "/səlˌuːtə‍ʊd‍ʒˈɛnɪk fɹˈe‍ɪmwɜːk/",
       "accepted_forms": [
         "salutogenic framework"
       ],
-      "example": "The lesson uses “salutogenic framework” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C2 level.",
+      "example": "The seminar examined how salutogenic framework can shape outcomes and competing interpretations in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating salutogenic framework as a simple explanation for a more complex health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use salutogenic framework more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "syndemic interaction",
       "description_vi": "tương tác hiệp dịch",
-      "explanation_en": "a band-appropriate health concept referring to tương tác hiệp dịch",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/sɪndˈɛmɪk ˌɪntəɹˈakʃən/",
       "accepted_forms": [
         "syndemic interaction"
       ],
-      "example": "The lesson uses “syndemic interaction” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C2 level.",
+      "example": "The seminar examined how syndemic interaction can shape outcomes and competing interpretations in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating syndemic interaction as a simple explanation for a more complex health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use syndemic interaction more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "biopolitical governance",
       "description_vi": "quản trị sinh chính trị",
-      "explanation_en": "a band-appropriate health concept referring to quản trị sinh chính trị",
+      "explanation_en": "The rules, institutions and decision-making processes used to manage a system.",
       "ipa": "/bˌa‍ɪə‍ʊpəlˈɪtɪkə‍l ɡˈʌvənəns/",
       "accepted_forms": [
         "biopolitical governance"
       ],
-      "example": "The lesson uses “biopolitical governance” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C2 level.",
+      "example": "The seminar examined how biopolitical governance can shape outcomes and competing interpretations in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating biopolitical governance as a simple explanation for a more complex health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use biopolitical governance more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "etiological heterogeneity",
       "description_vi": "tính không đồng nhất căn nguyên",
-      "explanation_en": "a band-appropriate health concept referring to tính không đồng nhất căn nguyên",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌiːtɪəlˈɒd‍ʒɪkə‍l hˈɛtɹəd‍ʒˌɛne‍ɪti/",
       "accepted_forms": [
         "etiological heterogeneity"
       ],
-      "example": "The lesson uses “etiological heterogeneity” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C2 level.",
+      "example": "The seminar examined how etiological heterogeneity can shape outcomes and competing interpretations in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating etiological heterogeneity as a simple explanation for a more complex health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use etiological heterogeneity more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in health.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_8__HEALTH",
-    "transcript": "",
-    "questions": []
+    "transcript": "An expert discussion of health begins by treating nosological classification as a contested analytical category whose explanatory value depends on how it is defined and operationalised. The speaker then introduces iatrogenesis, noting that observations which appear equivalent at first glance may reflect different mechanisms once institutional context is taken seriously. To clarify this problem, the seminar places salutogenic framework alongside syndemic interaction; the comparison reveals how theoretical assumptions can shape what counts as relevant evidence. The analysis becomes more demanding when biopolitical governance is considered, because its effects may be recursive, indirect or unevenly distributed across cases. The final concept, etiological heterogeneity, is presented not as a conclusion but as a way of reorganising the earlier evidence. The speaker ultimately argues that sophisticated analysis requires provisional judgments, careful use of evidence from the specific context, and willingness to revise claims when alternative explanations account for the same observations more convincingly.\n\nThe seminar at a neighbourhood health clinic approaches community health as a contested field in which definitions, evidence, and interpretation are mutually dependent rather than neatly separable. The speaker initially uses nosological classification to establish an analytical frame, yet immediately qualifies its explanatory reach by asking what assumptions make the category meaningful in the first place. This problem becomes more pronounced when iatrogenesis is set against salutogenic framework: what appears to be a straightforward contrast may dissolve once causal mechanisms, institutional incentives, and asymmetries of power are examined simultaneously. The treatment of syndemic interaction complicates the analysis further, because its consequences can be recursive—altering the very conditions through which later evidence is interpreted. Participants then scrutinise biopolitical governance, not simply in terms of whether it works, but according to whose interests it serves, which costs remain hidden, and what alternative account could explain the same observations. The final concept, etiological heterogeneity, is used to synthesise the discussion without closing it down. Consequently, the listening employs subordination, nominalisation, concession, and multi-layered qualification, requiring listeners to track relationships between claims rather than merely identify isolated facts.",
+    "questions": [
+      {
+        "question_id": "VOC_8__HEALTH_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key health terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key health terms in context and analyse how they relate to one another.",
+          "To understand the health terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_8__HEALTH_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "nosological classification",
+        "accepted_answers": [
+          "nosological classification"
+        ],
+        "explanation": "The transcript introduces nosological classification first."
+      },
+      {
+        "question_id": "VOC_8__HEALTH_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "etiological heterogeneity",
+        "accepted_answers": [
+          "etiological heterogeneity"
+        ],
+        "explanation": "The transcript presents etiological heterogeneity as the final concept."
+      },
+      {
+        "question_id": "VOC_8__HEALTH_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with salutogenic framework?",
+        "options": [
+          "iatrogenesis",
+          "syndemic interaction",
+          "biopolitical governance",
+          "etiological heterogeneity"
+        ],
+        "correct_answer": "syndemic interaction",
+        "accepted_answers": [
+          "syndemic interaction"
+        ],
+        "explanation": "The transcript explicitly places salutogenic framework in comparison with syndemic interaction."
+      },
+      {
+        "question_id": "VOC_8__HEALTH_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_8__HEALTH_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before etiological heterogeneity?",
+        "options": [
+          "nosological classification",
+          "salutogenic framework",
+          "biopolitical governance",
+          "iatrogenesis"
+        ],
+        "correct_answer": "biopolitical governance",
+        "accepted_answers": [
+          "biopolitical governance"
+        ],
+        "explanation": "The transcript discusses biopolitical governance before moving to etiological heterogeneity."
+      },
+      {
+        "question_id": "VOC_8__HEALTH_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_8__HEALTH_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "nosological classification"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “nosological classification”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_8__HEALTH_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "salutogenic framework"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “salutogenic framework”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_8__HEALTH_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "biopolitical governance"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “biopolitical governance”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_8__HEALTH",

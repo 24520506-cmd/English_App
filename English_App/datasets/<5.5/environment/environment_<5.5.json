@@ -21,9 +21,18 @@
       "accepted_forms": [
         "pollution"
       ],
-      "example": "The lesson uses “pollution” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at B1 core level.",
+      "example": "The class discussed pollution in a practical environment example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does pollution relate to this environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect pollution to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to environment.",
       "part_of_speech": "noun"
     },
     {
@@ -35,9 +44,18 @@
       "accepted_forms": [
         "recycle"
       ],
-      "example": "The lesson uses “recycle” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at B1 core level.",
+      "example": "The class discussed recycle in a practical environment example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does recycle relate to this environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect recycle to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to environment.",
       "part_of_speech": "verb"
     },
     {
@@ -49,9 +67,18 @@
       "accepted_forms": [
         "waste"
       ],
-      "example": "The lesson uses “waste” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at B1 core level.",
+      "example": "The class discussed waste in a practical environment example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does waste relate to this environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect waste to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to environment.",
       "part_of_speech": "noun"
     },
     {
@@ -63,9 +90,18 @@
       "accepted_forms": [
         "climate"
       ],
-      "example": "The lesson uses “climate” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at B1 core level.",
+      "example": "The class discussed climate in a practical environment example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does climate relate to this environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect climate to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to environment.",
       "part_of_speech": "noun"
     },
     {
@@ -77,9 +113,18 @@
       "accepted_forms": [
         "protect"
       ],
-      "example": "The lesson uses “protect” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at B1 core level.",
+      "example": "The class discussed protect in a practical environment example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does protect relate to this environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect protect to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to environment.",
       "part_of_speech": "verb"
     },
     {
@@ -91,18 +136,152 @@
       "accepted_forms": [
         "energy"
       ],
-      "example": "The lesson uses “energy” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at B1 core level.",
+      "example": "The class discussed energy in a practical environment example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does energy relate to this environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect energy to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to environment.",
       "part_of_speech": "noun"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC__5_5_ENVIRONMENT",
-    "transcript": "",
-    "questions": []
+    "transcript": "A teacher leads a short discussion about environment. The first idea is pollution, which the class connects to everyday situations. They then talk about recycle and compare it with waste. One student gives an example of climate, and another explains why protect can affect people's choices. At the end, the teacher introduces energy. The main message is to understand the terms in context and use evidence from the specific situation before making a broad claim.\n\nThe situation takes place at a coastal town council. Residents and environmental officers are talking about environmental planning. They first discuss pollution. One person gives a simple example from daily life. Next, they mention recycle because it affects what people do. They also talk about waste, and they explain one clear problem connected with it. After that, the group looks at climate. Some people think it is useful, but others say it can cause difficulties. The speaker then introduces protect. A participant explains how it changes a normal decision. Finally, they discuss energy. The group agrees that people should understand these ideas before they make a choice. The discussion stays practical and uses familiar examples, so listeners can connect each term with the topic instead of learning the words separately.",
+    "questions": [
+      {
+        "question_id": "VOC__5_5_ENVIRONMENT_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key environment terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key environment terms in context and analyse how they relate to one another.",
+          "To understand the environment terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC__5_5_ENVIRONMENT_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "pollution",
+        "accepted_answers": [
+          "pollution"
+        ],
+        "explanation": "The transcript introduces pollution first."
+      },
+      {
+        "question_id": "VOC__5_5_ENVIRONMENT_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "energy",
+        "accepted_answers": [
+          "energy"
+        ],
+        "explanation": "The transcript presents energy as the final concept."
+      },
+      {
+        "question_id": "VOC__5_5_ENVIRONMENT_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with waste?",
+        "options": [
+          "recycle",
+          "climate",
+          "protect",
+          "energy"
+        ],
+        "correct_answer": "climate",
+        "accepted_answers": [
+          "climate"
+        ],
+        "explanation": "The transcript explicitly places waste in comparison with climate."
+      },
+      {
+        "question_id": "VOC__5_5_ENVIRONMENT_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC__5_5_ENVIRONMENT_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before energy?",
+        "options": [
+          "pollution",
+          "waste",
+          "protect",
+          "recycle"
+        ],
+        "correct_answer": "protect",
+        "accepted_answers": [
+          "protect"
+        ],
+        "explanation": "The transcript discusses protect before moving to energy."
+      },
+      {
+        "question_id": "VOC__5_5_ENVIRONMENT_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC__5_5_ENVIRONMENT_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "pollution"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “pollution”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_ENVIRONMENT_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "waste"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “waste”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_ENVIRONMENT_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "protect"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “protect”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC__5_5_ENVIRONMENT",

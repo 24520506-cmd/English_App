@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "destination management",
       "description_vi": "quản lý điểm đến",
-      "explanation_en": "a band-appropriate travel concept referring to quản lý điểm đến",
+      "explanation_en": "The place a traveller intends to reach.",
       "ipa": "/dˌɛstɪnˈe‍ɪʃən mˈanɪd‍ʒmənt/",
       "accepted_forms": [
         "destination management"
       ],
-      "example": "The lesson uses “destination management” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at C1 threshold level.",
+      "example": "The discussion used destination management to explain an important issue in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say destination management is central to this travel problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at destination management helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a travel context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "tourism carrying capacity",
       "description_vi": "sức chứa du lịch",
-      "explanation_en": "a band-appropriate travel concept referring to sức chứa du lịch",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/tˈʊ‍əɹɪzəm kˈaɹiɪŋ kəpˈasɪti/",
       "accepted_forms": [
         "tourism carrying capacity"
       ],
-      "example": "The lesson uses “tourism carrying capacity” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at C1 threshold level.",
+      "example": "The discussion used tourism carrying capacity to explain an important issue in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say tourism carrying capacity is central to this travel problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at tourism carrying capacity helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a travel context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "heritage commodification",
       "description_vi": "thương mại hóa di sản",
-      "explanation_en": "a band-appropriate travel concept referring to thương mại hóa di sản",
+      "explanation_en": "Cultural or natural traditions, places and practices passed from one generation to another.",
       "ipa": "/hˈɛɹɪtɪd‍ʒ kəmˌɒdɪfɪkˈe‍ɪʃən/",
       "accepted_forms": [
         "heritage commodification"
       ],
-      "example": "The lesson uses “heritage commodification” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at C1 threshold level.",
+      "example": "The discussion used heritage commodification to explain an important issue in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say heritage commodification is central to this travel problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at heritage commodification helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a travel context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "seasonal dependency",
       "description_vi": "sự phụ thuộc theo mùa",
-      "explanation_en": "a band-appropriate travel concept referring to sự phụ thuộc theo mùa",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/sˈiːzənə‍l dɪpˈɛndənsi/",
       "accepted_forms": [
         "seasonal dependency"
       ],
-      "example": "The lesson uses “seasonal dependency” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at C1 threshold level.",
+      "example": "The discussion used seasonal dependency to explain an important issue in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say seasonal dependency is central to this travel problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at seasonal dependency helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a travel context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "community-based tourism",
       "description_vi": "du lịch dựa vào cộng đồng",
-      "explanation_en": "a band-appropriate travel concept referring to du lịch dựa vào cộng đồng",
+      "explanation_en": "A group of people connected by place, interests or shared identity.",
       "ipa": "/kəmjˈuːnɪtibˈe‍ɪst tˈʊ‍əɹɪzəm/",
       "accepted_forms": [
         "community-based tourism"
       ],
-      "example": "The lesson uses “community-based tourism” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at C1 threshold level.",
+      "example": "The discussion used community-based tourism to explain an important issue in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say community-based tourism is central to this travel problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at community-based tourism helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a travel context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "visitor dispersal",
       "description_vi": "phân tán du khách",
-      "explanation_en": "a band-appropriate travel concept referring to phân tán du khách",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/vˈɪzɪtə dɪspˈɜːsə‍l/",
       "accepted_forms": [
         "visitor dispersal"
       ],
-      "example": "The lesson uses “visitor dispersal” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at C1 threshold level.",
+      "example": "The discussion used visitor dispersal to explain an important issue in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say visitor dispersal is central to this travel problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at visitor dispersal helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a travel context.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_6_5_7_0_TRAVEL",
-    "transcript": "",
-    "questions": []
+    "transcript": "A seminar on travel opens by examining destination management as a useful starting point rather than a complete explanation. The speaker then links tourism carrying capacity to differences in context, warning that the same pattern may have unequal effects. When the group turns to heritage commodification, they contrast it with seasonal dependency to show how apparently similar ideas can lead to different interpretations. Attention then shifts to community-based tourism, which one participant describes as important for understanding longer-term consequences. Finally, the discussion considers visitor dispersal and how it interacts with the earlier concepts. The seminar concludes that strong analysis should distinguish evidence, interpretation and assumption, and should use evidence from the specific context before making broad claims.\n\nDuring a review at a regional tourism office, local guides and visitors consider tourism planning from several perspectives because a simple solution has proved insufficient. The discussion begins with destination management; while the term appears straightforward, its practical effect depends on who is affected and under what conditions. This becomes clearer when tourism carrying capacity is contrasted with heritage commodification, since the two concepts may interact even though they describe different parts of the situation. The speaker then examines seasonal dependency, arguing that its value cannot be judged without considering both immediate outcomes and longer-term consequences. A further complication arises with community-based tourism: although it may improve one aspect of the problem, it can create trade-offs elsewhere. By introducing visitor dispersal, the group moves from isolated examples to a broader interpretation of the issue. Rather than accepting the first explanation, participants compare evidence, qualify their claims, and identify the circumstances in which a different conclusion might be justified.",
+    "questions": [
+      {
+        "question_id": "VOC_6_5_7_0_TRAVEL_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key travel terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key travel terms in context and analyse how they relate to one another.",
+          "To understand the travel terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_TRAVEL_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "destination management",
+        "accepted_answers": [
+          "destination management"
+        ],
+        "explanation": "The transcript introduces destination management first."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_TRAVEL_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "visitor dispersal",
+        "accepted_answers": [
+          "visitor dispersal"
+        ],
+        "explanation": "The transcript presents visitor dispersal as the final concept."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_TRAVEL_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with heritage commodification?",
+        "options": [
+          "tourism carrying capacity",
+          "seasonal dependency",
+          "community-based tourism",
+          "visitor dispersal"
+        ],
+        "correct_answer": "seasonal dependency",
+        "accepted_answers": [
+          "seasonal dependency"
+        ],
+        "explanation": "The transcript explicitly places heritage commodification in comparison with seasonal dependency."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_TRAVEL_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_TRAVEL_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before visitor dispersal?",
+        "options": [
+          "destination management",
+          "heritage commodification",
+          "community-based tourism",
+          "tourism carrying capacity"
+        ],
+        "correct_answer": "community-based tourism",
+        "accepted_answers": [
+          "community-based tourism"
+        ],
+        "explanation": "The transcript discusses community-based tourism before moving to visitor dispersal."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_TRAVEL_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_6_5_7_0_TRAVEL_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "destination management"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “destination management”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_TRAVEL_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "heritage commodification"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “heritage commodification”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_TRAVEL_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "community-based tourism"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “community-based tourism”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_6_5_7_0_TRAVEL",

@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "macroeconomic stability",
       "description_vi": "ổn định kinh tế vĩ mô",
-      "explanation_en": "a band-appropriate finance concept referring to ổn định kinh tế vĩ mô",
+      "explanation_en": "A condition in which a system remains relatively secure and resistant to damaging disruption.",
       "ipa": "/mˌakɹəɹˌiːkənˈɒmɪk stəbˈɪlɪti/",
       "accepted_forms": [
         "macroeconomic stability"
       ],
-      "example": "The lesson uses “macroeconomic stability” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at C1 core level.",
+      "example": "The seminar examined how macroeconomic stability can shape outcomes and competing interpretations in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating macroeconomic stability as a simple explanation for a more complex finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use macroeconomic stability more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in finance.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "systemic financial risk",
       "description_vi": "rủi ro tài chính hệ thống",
-      "explanation_en": "a band-appropriate finance concept referring to rủi ro tài chính hệ thống",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/sɪstˈɛmɪk fa‍ɪnˈanʃə‍l ɹˈɪsk/",
       "accepted_forms": [
         "systemic financial risk"
       ],
-      "example": "The lesson uses “systemic financial risk” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at C1 core level.",
+      "example": "The seminar examined how systemic financial risk can shape outcomes and competing interpretations in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating systemic financial risk as a simple explanation for a more complex finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use systemic financial risk more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in finance.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "wealth accumulation",
       "description_vi": "tích lũy tài sản",
-      "explanation_en": "a band-appropriate finance concept referring to tích lũy tài sản",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/wˈɛlθ ɐkjˌuːmjʊlˈe‍ɪʃən/",
       "accepted_forms": [
         "wealth accumulation"
       ],
-      "example": "The lesson uses “wealth accumulation” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at C1 core level.",
+      "example": "The seminar examined how wealth accumulation can shape outcomes and competing interpretations in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating wealth accumulation as a simple explanation for a more complex finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use wealth accumulation more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in finance.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "regulatory oversight",
       "description_vi": "giám sát quản lý",
-      "explanation_en": "a band-appropriate finance concept referring to giám sát quản lý",
+      "explanation_en": "Formal supervision intended to ensure accountability and compliance.",
       "ipa": "/ɹˌɛɡjʊlˈe‍ɪtəɹi ˈə‍ʊvəsˌa‍ɪt/",
       "accepted_forms": [
         "regulatory oversight"
       ],
-      "example": "The lesson uses “regulatory oversight” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at C1 core level.",
+      "example": "The seminar examined how regulatory oversight can shape outcomes and competing interpretations in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating regulatory oversight as a simple explanation for a more complex finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use regulatory oversight more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in finance.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "capital-market efficiency",
       "description_vi": "hiệu quả thị trường vốn",
-      "explanation_en": "a band-appropriate finance concept referring to hiệu quả thị trường vốn",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kˈapɪtə‍lmˈɑːkɪt ɪfˈɪʃənsi/",
       "accepted_forms": [
         "capital-market efficiency"
       ],
-      "example": "The lesson uses “capital-market efficiency” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at C1 core level.",
+      "example": "The seminar examined how capital-market efficiency can shape outcomes and competing interpretations in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating capital-market efficiency as a simple explanation for a more complex finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use capital-market efficiency more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in finance.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "fiscal sustainability",
       "description_vi": "bền vững tài khóa",
-      "explanation_en": "a band-appropriate finance concept referring to bền vững tài khóa",
+      "explanation_en": "An approach designed to meet present needs without undermining future capacity.",
       "ipa": "/fˈɪskə‍l səstˌe‍ɪnəbˈɪlɪti/",
       "accepted_forms": [
         "fiscal sustainability"
       ],
-      "example": "The lesson uses “fiscal sustainability” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at C1 core level.",
+      "example": "The seminar examined how fiscal sustainability can shape outcomes and competing interpretations in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating fiscal sustainability as a simple explanation for a more complex finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use fiscal sustainability more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in finance.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_7_0_7_5_FINANCE",
-    "transcript": "",
-    "questions": []
+    "transcript": "During an advanced seminar on finance, the lecturer frames macroeconomic stability as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to systemic financial risk, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes wealth accumulation with regulatory oversight, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with capital-market efficiency: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, fiscal sustainability, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nAt a financial education workshop, advisers and young adults are reassessing personal financial decisions after evidence from recent experience challenged several assumptions that had previously gone unquestioned. The speaker frames macroeconomic stability as a useful starting point, but stresses that its significance changes when institutional and social conditions are taken into account. This argument is refined through a comparison between systemic financial risk and wealth accumulation, where apparently similar outcomes are shown to emerge from different underlying processes. When the discussion shifts to regulatory oversight, participants distinguish correlation from explanation and consider whether the observed pattern could have been produced by another factor. They then evaluate capital-market efficiency, acknowledging its potential benefits while also examining the trade-offs that a narrower analysis might overlook. The final concept, fiscal sustainability, allows the group to connect the case with wider patterns without claiming that one example proves a general rule. Throughout the listening, speakers paraphrase earlier points, qualify conclusions, and use cause, contrast, and conditional reasoning to build a more analytical account.",
+    "questions": [
+      {
+        "question_id": "VOC_7_0_7_5_FINANCE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key finance terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key finance terms in context and analyse how they relate to one another.",
+          "To understand the finance terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_FINANCE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "macroeconomic stability",
+        "accepted_answers": [
+          "macroeconomic stability"
+        ],
+        "explanation": "The transcript introduces macroeconomic stability first."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_FINANCE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "fiscal sustainability",
+        "accepted_answers": [
+          "fiscal sustainability"
+        ],
+        "explanation": "The transcript presents fiscal sustainability as the final concept."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_FINANCE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with wealth accumulation?",
+        "options": [
+          "systemic financial risk",
+          "regulatory oversight",
+          "capital-market efficiency",
+          "fiscal sustainability"
+        ],
+        "correct_answer": "regulatory oversight",
+        "accepted_answers": [
+          "regulatory oversight"
+        ],
+        "explanation": "The transcript explicitly places wealth accumulation in comparison with regulatory oversight."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_FINANCE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_FINANCE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before fiscal sustainability?",
+        "options": [
+          "macroeconomic stability",
+          "wealth accumulation",
+          "capital-market efficiency",
+          "systemic financial risk"
+        ],
+        "correct_answer": "capital-market efficiency",
+        "accepted_answers": [
+          "capital-market efficiency"
+        ],
+        "explanation": "The transcript discusses capital-market efficiency before moving to fiscal sustainability."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_FINANCE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_7_0_7_5_FINANCE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "macroeconomic stability"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “macroeconomic stability”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_FINANCE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "wealth accumulation"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “wealth accumulation”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_FINANCE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "capital-market efficiency"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “capital-market efficiency”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_7_0_7_5_FINANCE",

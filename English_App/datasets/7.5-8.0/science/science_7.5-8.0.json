@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "underdetermination",
       "description_vi": "tính bất định do thiếu căn cứ",
-      "explanation_en": "a band-appropriate science concept referring to tính bất định do thiếu căn cứ",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌʌndədɪtˌɜːmɪnˈe‍ɪʃən/",
       "accepted_forms": [
         "underdetermination"
       ],
-      "example": "The lesson uses “underdetermination” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C1 upper level.",
+      "example": "The seminar examined how underdetermination can shape outcomes and competing interpretations in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating underdetermination as a simple explanation for a more complex science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use underdetermination more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in science.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_002",
       "headword": "measurement invariance",
       "description_vi": "tính bất biến đo lường",
-      "explanation_en": "a band-appropriate science concept referring to tính bất biến đo lường",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/mˈɛʒəmənt ɪnvˈe‍əɹi‍əns/",
       "accepted_forms": [
         "measurement invariance"
       ],
-      "example": "The lesson uses “measurement invariance” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C1 upper level.",
+      "example": "The seminar examined how measurement invariance can shape outcomes and competing interpretations in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating measurement invariance as a simple explanation for a more complex science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use measurement invariance more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in science.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "Bayesian inference",
       "description_vi": "suy luận Bayes",
-      "explanation_en": "a band-appropriate science concept referring to suy luận Bayes",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/be‍ɪˈiːzi‍ən ˈɪnfəɹəns/",
       "accepted_forms": [
         "Bayesian inference"
       ],
-      "example": "The lesson uses “Bayesian inference” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C1 upper level.",
+      "example": "The seminar examined how Bayesian inference can shape outcomes and competing interpretations in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating Bayesian inference as a simple explanation for a more complex science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use Bayesian inference more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in science.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "construct validity",
       "description_vi": "độ giá trị cấu trúc",
-      "explanation_en": "a band-appropriate science concept referring to độ giá trị cấu trúc",
+      "explanation_en": "The extent to which a method or measure accurately captures what it is intended to assess.",
       "ipa": "/kˈɒnstɹʌkt valˈɪdɪti/",
       "accepted_forms": [
         "construct validity"
       ],
-      "example": "The lesson uses “construct validity” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C1 upper level.",
+      "example": "The seminar examined how construct validity can shape outcomes and competing interpretations in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating construct validity as a simple explanation for a more complex science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use construct validity more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in science.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "epistemic asymmetry",
       "description_vi": "bất đối xứng tri thức",
-      "explanation_en": "a band-appropriate science concept referring to bất đối xứng tri thức",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ɪpɪstˈɛmɪk e‍ɪsˈɪmətɹi/",
       "accepted_forms": [
         "epistemic asymmetry"
       ],
-      "example": "The lesson uses “epistemic asymmetry” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C1 upper level.",
+      "example": "The seminar examined how epistemic asymmetry can shape outcomes and competing interpretations in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating epistemic asymmetry as a simple explanation for a more complex science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use epistemic asymmetry more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in science.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "methodological triangulation",
       "description_vi": "tam giác hóa phương pháp",
-      "explanation_en": "a band-appropriate science concept referring to tam giác hóa phương pháp",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/mˌɛθədəlˈɒd‍ʒɪkə‍l tɹa‍ɪˈaŋɡjʊlˈe‍ɪʃən/",
       "accepted_forms": [
         "methodological triangulation"
       ],
-      "example": "The lesson uses “methodological triangulation” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C1 upper level.",
+      "example": "The seminar examined how methodological triangulation can shape outcomes and competing interpretations in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating methodological triangulation as a simple explanation for a more complex science issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use methodological triangulation more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in science.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_7_5_8_0_SCIENCE",
-    "transcript": "",
-    "questions": []
+    "transcript": "During an advanced seminar on science, the lecturer frames underdetermination as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to measurement invariance, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes Bayesian inference with construct validity, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with epistemic asymmetry: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, methodological triangulation, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nIn an advanced discussion at a university research group, researchers and students revisit a research project because the available evidence supports more than one plausible interpretation. Rather than treating underdetermination as a self-contained explanation, the speaker presents it as one analytical lens whose usefulness depends on the assumptions built into the analysis. The relationship between measurement invariance and Bayesian inference is then explored in greater depth: although the two may appear to point in the same direction, they can diverge once differences in context, incentives, or implementation are considered. The discussion of construct validity introduces a further layer of complexity, since its effects may be indirect, delayed, or distributed unevenly across groups. Participants subsequently assess epistemic asymmetry, weighing its apparent advantages against consequences that are less visible but potentially significant. By the time methodological triangulation is introduced, the group is able to connect specific observations with broader structures while still preserving uncertainty. The listening therefore relies on embedded clauses, concession, comparison, and carefully qualified claims so that the language mirrors the analytical demands of this band.",
+    "questions": [
+      {
+        "question_id": "VOC_7_5_8_0_SCIENCE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key science terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key science terms in context and analyse how they relate to one another.",
+          "To understand the science terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_SCIENCE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "underdetermination",
+        "accepted_answers": [
+          "underdetermination"
+        ],
+        "explanation": "The transcript introduces underdetermination first."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_SCIENCE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "methodological triangulation",
+        "accepted_answers": [
+          "methodological triangulation"
+        ],
+        "explanation": "The transcript presents methodological triangulation as the final concept."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_SCIENCE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with Bayesian inference?",
+        "options": [
+          "measurement invariance",
+          "construct validity",
+          "epistemic asymmetry",
+          "methodological triangulation"
+        ],
+        "correct_answer": "construct validity",
+        "accepted_answers": [
+          "construct validity"
+        ],
+        "explanation": "The transcript explicitly places Bayesian inference in comparison with construct validity."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_SCIENCE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_SCIENCE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before methodological triangulation?",
+        "options": [
+          "underdetermination",
+          "Bayesian inference",
+          "epistemic asymmetry",
+          "measurement invariance"
+        ],
+        "correct_answer": "epistemic asymmetry",
+        "accepted_answers": [
+          "epistemic asymmetry"
+        ],
+        "explanation": "The transcript discusses epistemic asymmetry before moving to methodological triangulation."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_SCIENCE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_7_5_8_0_SCIENCE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "underdetermination"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “underdetermination”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_SCIENCE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "Bayesian inference"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “Bayesian inference”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_SCIENCE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "epistemic asymmetry"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “epistemic asymmetry”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_7_5_8_0_SCIENCE",

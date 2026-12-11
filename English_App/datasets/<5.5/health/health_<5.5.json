@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "symptom",
       "description_vi": "triệu chứng",
-      "explanation_en": "a band-appropriate health concept referring to triệu chứng",
+      "explanation_en": "A physical or mental sign that may indicate a health problem.",
       "ipa": "/sˈɪmptəm/",
       "accepted_forms": [
         "symptom"
       ],
-      "example": "The lesson uses “symptom” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at B1 core level.",
+      "example": "The class discussed symptom in a practical health example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does symptom relate to this health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect symptom to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to health.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_002",
       "headword": "treatment",
       "description_vi": "sự điều trị",
-      "explanation_en": "a band-appropriate health concept referring to sự điều trị",
+      "explanation_en": "Medical care or action intended to improve a health condition.",
       "ipa": "/tɹˈiːtmənt/",
       "accepted_forms": [
         "treatment"
       ],
-      "example": "The lesson uses “treatment” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at B1 core level.",
+      "example": "The class discussed treatment in a practical health example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does treatment relate to this health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect treatment to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to health.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_003",
       "headword": "recover",
       "description_vi": "hồi phục",
-      "explanation_en": "a band-appropriate health concept referring to hồi phục",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ɹɪkˈʌvə/",
       "accepted_forms": [
         "recover"
       ],
-      "example": "The lesson uses “recover” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at B1 core level.",
+      "example": "The class discussed recover in a practical health example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does recover relate to this health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect recover to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to health.",
       "part_of_speech": "verb"
     },
     {
       "item_id": "VOC_004",
       "headword": "balanced diet",
       "description_vi": "chế độ ăn cân bằng",
-      "explanation_en": "a band-appropriate health concept referring to chế độ ăn cân bằng",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/bˈalənst dˈa‍ɪ‍ət/",
       "accepted_forms": [
         "balanced diet"
       ],
-      "example": "The lesson uses “balanced diet” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at B1 core level.",
+      "example": "The class discussed balanced diet in a practical health example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does balanced diet relate to this health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect balanced diet to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "exercise",
       "description_vi": "tập thể dục",
-      "explanation_en": "a band-appropriate health concept referring to tập thể dục",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˈɛksəsˌa‍ɪz/",
       "accepted_forms": [
         "exercise"
       ],
-      "example": "The lesson uses “exercise” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at B1 core level.",
+      "example": "The class discussed exercise in a practical health example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does exercise relate to this health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect exercise to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to health.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_006",
       "headword": "appointment",
       "description_vi": "cuộc hẹn khám",
-      "explanation_en": "a band-appropriate health concept referring to cuộc hẹn khám",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ɐpˈɔ‍ɪntmənt/",
       "accepted_forms": [
         "appointment"
       ],
-      "example": "The lesson uses “appointment” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at B1 core level.",
+      "example": "The class discussed appointment in a practical health example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does appointment relate to this health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect appointment to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to health.",
       "part_of_speech": "noun"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC__5_5_HEALTH",
-    "transcript": "",
-    "questions": []
+    "transcript": "A teacher leads a short discussion about health. The first idea is symptom, which the class connects to everyday situations. They then talk about treatment and compare it with recover. One student gives an example of balanced diet, and another explains why exercise can affect people's choices. At the end, the teacher introduces appointment. The main message is to understand the terms in context and use evidence from the specific situation before making a broad claim.\n\nThe situation takes place at a neighbourhood health clinic. Doctors and residents are talking about community health. They first discuss symptom. One person gives a simple example from daily life. Next, they mention treatment because it affects what people do. They also talk about recover, and they explain one clear problem connected with it. After that, the group looks at balanced diet. Some people think it is useful, but others say it can cause difficulties. The speaker then introduces exercise. A participant explains how it changes a normal decision. Finally, they discuss appointment. The group agrees that people should understand these ideas before they make a choice. The discussion stays practical and uses familiar examples, so listeners can connect each term with the topic instead of learning the words separately.",
+    "questions": [
+      {
+        "question_id": "VOC__5_5_HEALTH_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key health terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key health terms in context and analyse how they relate to one another.",
+          "To understand the health terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC__5_5_HEALTH_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "symptom",
+        "accepted_answers": [
+          "symptom"
+        ],
+        "explanation": "The transcript introduces symptom first."
+      },
+      {
+        "question_id": "VOC__5_5_HEALTH_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "appointment",
+        "accepted_answers": [
+          "appointment"
+        ],
+        "explanation": "The transcript presents appointment as the final concept."
+      },
+      {
+        "question_id": "VOC__5_5_HEALTH_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with recover?",
+        "options": [
+          "treatment",
+          "balanced diet",
+          "exercise",
+          "appointment"
+        ],
+        "correct_answer": "balanced diet",
+        "accepted_answers": [
+          "balanced diet"
+        ],
+        "explanation": "The transcript explicitly places recover in comparison with balanced diet."
+      },
+      {
+        "question_id": "VOC__5_5_HEALTH_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC__5_5_HEALTH_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before appointment?",
+        "options": [
+          "symptom",
+          "recover",
+          "exercise",
+          "treatment"
+        ],
+        "correct_answer": "exercise",
+        "accepted_answers": [
+          "exercise"
+        ],
+        "explanation": "The transcript discusses exercise before moving to appointment."
+      },
+      {
+        "question_id": "VOC__5_5_HEALTH_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC__5_5_HEALTH_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "symptom"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “symptom”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_HEALTH_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "recover"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “recover”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_HEALTH_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "exercise"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “exercise”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC__5_5_HEALTH",

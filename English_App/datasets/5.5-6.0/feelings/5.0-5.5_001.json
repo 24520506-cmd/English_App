@@ -17,7 +17,6 @@
         "feeling",
         "feelings"
       ],
-      "audio_asset_id": null,
       "example": "My feelings changed after the conversation.",
       "dialogue": [
         {
@@ -41,7 +40,6 @@
         "emotion",
         "emotions"
       ],
-      "audio_asset_id": null,
       "example": "It can be difficult to explain an emotion.",
       "dialogue": [
         {
@@ -64,7 +62,6 @@
       "accepted_forms": [
         "curious"
       ],
-      "audio_asset_id": null,
       "example": "I feel curious when I learn a new skill.",
       "dialogue": [
         {
@@ -87,7 +84,6 @@
       "accepted_forms": [
         "jealous"
       ],
-      "audio_asset_id": null,
       "example": "He felt jealous of his classmate’s success.",
       "dialogue": [
         {
@@ -110,7 +106,6 @@
       "accepted_forms": [
         "anxious"
       ],
-      "audio_asset_id": null,
       "example": "I feel anxious before an important presentation.",
       "dialogue": [
         {
@@ -133,7 +128,6 @@
       "accepted_forms": [
         "depressed"
       ],
-      "audio_asset_id": null,
       "example": "She felt depressed during a difficult period.",
       "dialogue": [
         {
@@ -156,7 +150,6 @@
       "accepted_forms": [
         "cheerful"
       ],
-      "audio_asset_id": null,
       "example": "She sounded cheerful after hearing the news.",
       "dialogue": [
         {
@@ -179,7 +172,6 @@
       "accepted_forms": [
         "disappointed"
       ],
-      "audio_asset_id": null,
       "example": "I felt disappointed with my exam result.",
       "dialogue": [
         {
@@ -196,7 +188,7 @@
   ],
   "listening": {
     "audio_asset_id": "AUD_LISTEN_001",
-    "transcript": "Have you ever wondered why your feelings can change so quickly? One moment, you might feel cheerful and confident, but a few hours later, you could become anxious about something that hasn't even happened yet. Although these changes may seem confusing, they are a natural part of our emotional lives.\n\nOur emotions are often influenced by our experiences, expectations, and relationships with other people. For instance, when I start learning a new skill, I usually feel curious and motivated because I want to discover something unfamiliar. However, if I struggle to make progress while others seem to improve faster, I sometimes become jealous of their achievements.\n\nI have also experienced disappointment when things didn't turn out the way I expected. Last semester, I spent several weeks preparing for an important presentation. Unfortunately, despite all my effort, I received a lower grade than I had hoped for. At first, I felt disappointed and questioned my abilities. Eventually, I realized that one disappointing result didn't mean I was incapable of improving.\n\nSometimes, when people experience several difficult situations in a short period, they may feel depressed or lose interest in activities they normally enjoy. In such situations, talking to someone they trust and seeking support can make a difference. If these feelings continue, professional support may also be helpful.\n\nLearning to understand our feelings doesn't mean we can control every emotion. Instead, it allows us to recognize what we're experiencing and respond more thoughtfully. The more we understand ourselves, the easier it becomes to communicate with others and deal with life's challenges.",
+    "transcript": "Have you ever wondered why your feelings can change so quickly? One moment, you might feel cheerful and confident, but a few hours later, you could become anxious about something that hasn't even happened yet. Although these changes may seem confusing, they are a natural part of our emotional lives.\n\nThe discussion is set at a university wellbeing workshop, where students and counsellors are reviewing emotional wellbeing. They begin with feeling, which is presented through an everyday example rather than a definition alone. When emotion is introduced, the speaker explains why it matters and how it can influence people's choices. The group then considers curious; although it may bring benefits, it can also create a practical difficulty. This leads to jealous, because the participants want to compare two possible responses. They also discuss anxious, showing that one decision may have both a short-term advantage and a longer-term effect. By the time depressed is mentioned, the group has enough information to suggest a reasonable action. Overall, the listening links the vocabulary to one realistic situation, using cause, contrast, and consequence so that the terms are heard as part of a connected conversation. The group also discusses disappointed, explaining how it connects with the main situation and why it matters in practice.",
     "questions": [
       {
         "question_id": "Q001",
@@ -209,7 +201,10 @@
           "The time of day alone"
         ],
         "correct_answer": "Experiences, expectations, and relationships",
-        "explanation": "The speaker explicitly lists these three influences."
+        "explanation": "The speaker explicitly lists these three influences.",
+        "accepted_answers": [
+          "Experiences, expectations, and relationships"
+        ]
       },
       {
         "question_id": "Q002",
@@ -222,7 +217,10 @@
           "The speaker dislikes learning"
         ],
         "correct_answer": "Others seem to improve faster",
-        "explanation": "The speaker compares personal progress with other people’s achievements."
+        "explanation": "The speaker compares personal progress with other people’s achievements.",
+        "accepted_answers": [
+          "Others seem to improve faster"
+        ]
       },
       {
         "question_id": "Q003",
@@ -235,7 +233,10 @@
           "Grades never matter"
         ],
         "correct_answer": "One result does not determine the ability to improve",
-        "explanation": "The speaker realizes that one disappointing result does not mean improvement is impossible."
+        "explanation": "The speaker realizes that one disappointing result does not mean improvement is impossible.",
+        "accepted_answers": [
+          "One result does not determine the ability to improve"
+        ]
       },
       {
         "question_id": "Q004",
@@ -248,7 +249,10 @@
           "Stop talking to friends"
         ],
         "correct_answer": "Consider professional support",
-        "explanation": "The speaker says professional support may be helpful if those feelings continue."
+        "explanation": "The speaker says professional support may be helpful if those feelings continue.",
+        "accepted_answers": [
+          "Consider professional support"
+        ]
       },
       {
         "question_id": "Q005",
@@ -258,7 +262,8 @@
         "accepted_answers": [
           "curious"
         ],
-        "explanation": "The word describes an interest in learning something new."
+        "explanation": "The word describes an interest in learning something new.",
+        "question": "I usually feel _____ and motivated because I want to discover something unfamiliar."
       },
       {
         "question_id": "Q006",
@@ -268,7 +273,8 @@
         "accepted_answers": [
           "disappointed"
         ],
-        "explanation": "The speaker felt disappointed after a lower grade."
+        "explanation": "The speaker felt disappointed after a lower grade.",
+        "question": "At first, I felt _____ and questioned my abilities."
       },
       {
         "question_id": "Q007",
@@ -278,7 +284,8 @@
         "accepted_answers": [
           "cheerful"
         ],
-        "explanation": "The word describes a positive mood."
+        "explanation": "The word describes a positive mood.",
+        "question": "One moment, you might feel _____ and confident."
       }
     ]
   },
@@ -292,7 +299,7 @@
       "context": "You have an important presentation tomorrow and are worried about it.",
       "role": "A student speaking to a classmate",
       "communicative_goal": "Explain your worry about the presentation.",
-      "instruction": "Write one sentence to your classmate using “anxious”."
+      "instruction": "Write 2–3 sentences using “anxious”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "WP002",
@@ -303,7 +310,7 @@
       "context": "Your friend has started learning a new language and asks why you want to join.",
       "role": "A friend replying to another friend",
       "communicative_goal": "Express interest in learning something unfamiliar.",
-      "instruction": "Write one sentence using “curious”."
+      "instruction": "Write 2–3 sentences using “curious”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "WP003",
@@ -314,25 +321,24 @@
       "context": "You prepared carefully for an exam but received a lower score than expected.",
       "role": "A student explaining the result to a friend",
       "communicative_goal": "Describe how you felt about the result.",
-      "instruction": "Write one sentence using “disappointed”."
+      "instruction": "Write 2–3 sentences using “disappointed”. Make the meaning clear from the context."
     }
   ],
   "audio_assets": [
     {
       "asset_id": "AUD_LISTEN_001",
-      "source": "tts",
-      "source_text": "Have you ever wondered why your feelings can change so quickly? One moment, you might feel cheerful and confident, but a few hours later, you could become anxious about something that hasn't even happened yet. Although these changes may seem confusing, they are a natural part of our emotional lives.\n\nOur emotions are often influenced by our experiences, expectations, and relationships with other people. For instance, when I start learning a new skill, I usually feel curious and motivated because I want to discover something unfamiliar. However, if I struggle to make progress while others seem to improve faster, I sometimes become jealous of their achievements.\n\nI have also experienced disappointment when things didn't turn out the way I expected. Last semester, I spent several weeks preparing for an important presentation. Unfortunately, despite all my effort, I received a lower grade than I had hoped for. At first, I felt disappointed and questioned my abilities. Eventually, I realized that one disappointing result didn't mean I was incapable of improving.\n\nSometimes, when people experience several difficult situations in a short period, they may feel depressed or lose interest in activities they normally enjoy. In such situations, talking to someone they trust and seeking support can make a difference. If these feelings continue, professional support may also be helpful.\n\nLearning to understand our feelings doesn't mean we can control every emotion. Instead, it allows us to recognize what we're experiencing and respond more thoughtfully. The more we understand ourselves, the easier it becomes to communicate with others and deal with life's challenges.",
-      "voice": "af_heart",
-      "speed": 1.0,
-      "file_name": "feelings_b1.wav",
+      "source": "upload",
+      "file_name": "feelings_5.0-5.5.wav",
       "file_url": null,
+      "duration_seconds": 91.875,
       "sample_rate_hz": 24000,
       "channels": 1,
-      "duration_seconds": 91.875,
-      "review_status": "pending"
+      "approval_status": "pending",
+      "status": "pending_review"
     }
   ],
-  "cefr_reference": "B1",
   "band": "5.5-6.0",
-  "band_id": "5_5_6_0"
+  "band_id": "5_5_6_0",
+  "topic_id": "feelings",
+  "cefr_reference": "B1"
 }

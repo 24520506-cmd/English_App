@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "epidemiological surveillance",
       "description_vi": "giám sát dịch tễ",
-      "explanation_en": "a band-appropriate health concept referring to giám sát dịch tễ",
+      "explanation_en": "Systematic monitoring used to collect information and detect patterns or risks.",
       "ipa": "/ˌɛpɪdˌɛmɪəlˈɒd‍ʒɪkə‍l səvˈe‍ɪləns/",
       "accepted_forms": [
         "epidemiological surveillance"
       ],
-      "example": "The lesson uses “epidemiological surveillance” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C1 core level.",
+      "example": "The seminar examined how epidemiological surveillance can shape outcomes and competing interpretations in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating epidemiological surveillance as a simple explanation for a more complex health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use epidemiological surveillance more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "healthcare inequity",
       "description_vi": "bất công y tế",
-      "explanation_en": "a band-appropriate health concept referring to bất công y tế",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/hˈɛlθke‍əɹ ɪnˈɛkwɪti/",
       "accepted_forms": [
         "healthcare inequity"
       ],
-      "example": "The lesson uses “healthcare inequity” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C1 core level.",
+      "example": "The seminar examined how healthcare inequity can shape outcomes and competing interpretations in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating healthcare inequity as a simple explanation for a more complex health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use healthcare inequity more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "therapeutic efficacy",
       "description_vi": "hiệu quả điều trị",
-      "explanation_en": "a band-appropriate health concept referring to hiệu quả điều trị",
+      "explanation_en": "The ability of an intervention or treatment to produce the intended result.",
       "ipa": "/θˌɛɹəpjˈuːtɪk ˈɛfɪkəsi/",
       "accepted_forms": [
         "therapeutic efficacy"
       ],
-      "example": "The lesson uses “therapeutic efficacy” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C1 core level.",
+      "example": "The seminar examined how therapeutic efficacy can shape outcomes and competing interpretations in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating therapeutic efficacy as a simple explanation for a more complex health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use therapeutic efficacy more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "behavioural intervention",
       "description_vi": "can thiệp hành vi",
-      "explanation_en": "a band-appropriate health concept referring to can thiệp hành vi",
+      "explanation_en": "A deliberate action intended to change an outcome or improve a situation.",
       "ipa": "/bɪhˈe‍ɪvjəɹə‍l ˌɪntəvˈɛnʃən/",
       "accepted_forms": [
         "behavioural intervention"
       ],
-      "example": "The lesson uses “behavioural intervention” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C1 core level.",
+      "example": "The seminar examined how behavioural intervention can shape outcomes and competing interpretations in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating behavioural intervention as a simple explanation for a more complex health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use behavioural intervention more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "population health",
       "description_vi": "sức khỏe dân số",
-      "explanation_en": "a band-appropriate health concept referring to sức khỏe dân số",
+      "explanation_en": "The people living in a particular area or belonging to a particular group.",
       "ipa": "/pˌɒpjʊlˈe‍ɪʃən hˈɛlθ/",
       "accepted_forms": [
         "population health"
       ],
-      "example": "The lesson uses “population health” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C1 core level.",
+      "example": "The seminar examined how population health can shape outcomes and competing interpretations in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating population health as a simple explanation for a more complex health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use population health more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "clinical governance",
       "description_vi": "quản trị lâm sàng",
-      "explanation_en": "a band-appropriate health concept referring to quản trị lâm sàng",
+      "explanation_en": "The rules, institutions and decision-making processes used to manage a system.",
       "ipa": "/klˈɪnɪkə‍l ɡˈʌvənəns/",
       "accepted_forms": [
         "clinical governance"
       ],
-      "example": "The lesson uses “clinical governance” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C1 core level.",
+      "example": "The seminar examined how clinical governance can shape outcomes and competing interpretations in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating clinical governance as a simple explanation for a more complex health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use clinical governance more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in health.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_7_0_7_5_HEALTH",
-    "transcript": "",
-    "questions": []
+    "transcript": "During an advanced seminar on health, the lecturer frames epidemiological surveillance as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to healthcare inequity, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes therapeutic efficacy with behavioural intervention, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with population health: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, clinical governance, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nAt a neighbourhood health clinic, doctors and residents are reassessing community health after evidence from recent experience challenged several assumptions that had previously gone unquestioned. The speaker frames epidemiological surveillance as a useful starting point, but stresses that its significance changes when institutional and social conditions are taken into account. This argument is refined through a comparison between healthcare inequity and therapeutic efficacy, where apparently similar outcomes are shown to emerge from different underlying processes. When the discussion shifts to behavioural intervention, participants distinguish correlation from explanation and consider whether the observed pattern could have been produced by another factor. They then evaluate population health, acknowledging its potential benefits while also examining the trade-offs that a narrower analysis might overlook. The final concept, clinical governance, allows the group to connect the case with wider patterns without claiming that one example proves a general rule. Throughout the listening, speakers paraphrase earlier points, qualify conclusions, and use cause, contrast, and conditional reasoning to build a more analytical account.",
+    "questions": [
+      {
+        "question_id": "VOC_7_0_7_5_HEALTH_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key health terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key health terms in context and analyse how they relate to one another.",
+          "To understand the health terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_HEALTH_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "epidemiological surveillance",
+        "accepted_answers": [
+          "epidemiological surveillance"
+        ],
+        "explanation": "The transcript introduces epidemiological surveillance first."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_HEALTH_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "clinical governance",
+        "accepted_answers": [
+          "clinical governance"
+        ],
+        "explanation": "The transcript presents clinical governance as the final concept."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_HEALTH_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with therapeutic efficacy?",
+        "options": [
+          "healthcare inequity",
+          "behavioural intervention",
+          "population health",
+          "clinical governance"
+        ],
+        "correct_answer": "behavioural intervention",
+        "accepted_answers": [
+          "behavioural intervention"
+        ],
+        "explanation": "The transcript explicitly places therapeutic efficacy in comparison with behavioural intervention."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_HEALTH_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_HEALTH_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before clinical governance?",
+        "options": [
+          "epidemiological surveillance",
+          "therapeutic efficacy",
+          "population health",
+          "healthcare inequity"
+        ],
+        "correct_answer": "population health",
+        "accepted_answers": [
+          "population health"
+        ],
+        "explanation": "The transcript discusses population health before moving to clinical governance."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_HEALTH_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_7_0_7_5_HEALTH_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "epidemiological surveillance"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “epidemiological surveillance”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_HEALTH_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "therapeutic efficacy"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “therapeutic efficacy”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_HEALTH_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "population health"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “population health”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_7_0_7_5_HEALTH",

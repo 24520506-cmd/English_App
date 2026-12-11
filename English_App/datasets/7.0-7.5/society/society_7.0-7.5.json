@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "social stratification",
       "description_vi": "phân tầng xã hội",
-      "explanation_en": "a band-appropriate society concept referring to phân tầng xã hội",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/sˈə‍ʊʃə‍l stɹˌatɪfɪkˈe‍ɪʃən/",
       "accepted_forms": [
         "social stratification"
       ],
-      "example": "The lesson uses “social stratification” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 core level.",
+      "example": "The seminar examined how social stratification can shape outcomes and competing interpretations in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating social stratification as a simple explanation for a more complex society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use social stratification more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in society.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "institutional legitimacy",
       "description_vi": "tính chính danh thể chế",
-      "explanation_en": "a band-appropriate society concept referring to tính chính danh thể chế",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌɪnstɪtjˈuːʃənə‍l ləd‍ʒˈɪtɪməsi/",
       "accepted_forms": [
         "institutional legitimacy"
       ],
-      "example": "The lesson uses “institutional legitimacy” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 core level.",
+      "example": "The seminar examined how institutional legitimacy can shape outcomes and competing interpretations in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating institutional legitimacy as a simple explanation for a more complex society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use institutional legitimacy more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in society.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "collective agency",
       "description_vi": "năng lực hành động tập thể",
-      "explanation_en": "a band-appropriate society concept referring to năng lực hành động tập thể",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kəlˈɛktɪv ˈe‍ɪd‍ʒənsi/",
       "accepted_forms": [
         "collective agency"
       ],
-      "example": "The lesson uses “collective agency” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 core level.",
+      "example": "The seminar examined how collective agency can shape outcomes and competing interpretations in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating collective agency as a simple explanation for a more complex society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use collective agency more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in society.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "distributive justice",
       "description_vi": "công bằng phân phối",
-      "explanation_en": "a band-appropriate society concept referring to công bằng phân phối",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/dɪstɹˈɪbjuːtˌɪv d‍ʒˈʌstɪs/",
       "accepted_forms": [
         "distributive justice"
       ],
-      "example": "The lesson uses “distributive justice” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 core level.",
+      "example": "The seminar examined how distributive justice can shape outcomes and competing interpretations in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating distributive justice as a simple explanation for a more complex society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use distributive justice more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in society.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "social capital",
       "description_vi": "vốn xã hội",
-      "explanation_en": "a band-appropriate society concept referring to vốn xã hội",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/sˈə‍ʊʃə‍l kˈapɪtə‍l/",
       "accepted_forms": [
         "social capital"
       ],
-      "example": "The lesson uses “social capital” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 core level.",
+      "example": "The seminar examined how social capital can shape outcomes and competing interpretations in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating social capital as a simple explanation for a more complex society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use social capital more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in society.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "policy intervention",
       "description_vi": "can thiệp chính sách",
-      "explanation_en": "a band-appropriate society concept referring to can thiệp chính sách",
+      "explanation_en": "A planned set of principles or actions used by an organisation or government.",
       "ipa": "/pˈɒlɪsi ˌɪntəvˈɛnʃən/",
       "accepted_forms": [
         "policy intervention"
       ],
-      "example": "The lesson uses “policy intervention” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 core level.",
+      "example": "The seminar examined how policy intervention can shape outcomes and competing interpretations in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating policy intervention as a simple explanation for a more complex society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use policy intervention more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in society.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_7_0_7_5_SOCIETY",
-    "transcript": "",
-    "questions": []
+    "transcript": "During an advanced seminar on society, the lecturer frames social stratification as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to institutional legitimacy, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes collective agency with distributive justice, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with social capital: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, policy intervention, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nAt a city community forum, residents and local officials are reassessing social policy after evidence from recent experience challenged several assumptions that had previously gone unquestioned. The speaker frames social stratification as a useful starting point, but stresses that its significance changes when institutional and social conditions are taken into account. This argument is refined through a comparison between institutional legitimacy and collective agency, where apparently similar outcomes are shown to emerge from different underlying processes. When the discussion shifts to distributive justice, participants distinguish correlation from explanation and consider whether the observed pattern could have been produced by another factor. They then evaluate social capital, acknowledging its potential benefits while also examining the trade-offs that a narrower analysis might overlook. The final concept, policy intervention, allows the group to connect the case with wider patterns without claiming that one example proves a general rule. Throughout the listening, speakers paraphrase earlier points, qualify conclusions, and use cause, contrast, and conditional reasoning to build a more analytical account.",
+    "questions": [
+      {
+        "question_id": "VOC_7_0_7_5_SOCIETY_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key society terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key society terms in context and analyse how they relate to one another.",
+          "To understand the society terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_SOCIETY_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "social stratification",
+        "accepted_answers": [
+          "social stratification"
+        ],
+        "explanation": "The transcript introduces social stratification first."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_SOCIETY_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "policy intervention",
+        "accepted_answers": [
+          "policy intervention"
+        ],
+        "explanation": "The transcript presents policy intervention as the final concept."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_SOCIETY_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with collective agency?",
+        "options": [
+          "institutional legitimacy",
+          "distributive justice",
+          "social capital",
+          "policy intervention"
+        ],
+        "correct_answer": "distributive justice",
+        "accepted_answers": [
+          "distributive justice"
+        ],
+        "explanation": "The transcript explicitly places collective agency in comparison with distributive justice."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_SOCIETY_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_SOCIETY_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before policy intervention?",
+        "options": [
+          "social stratification",
+          "collective agency",
+          "social capital",
+          "institutional legitimacy"
+        ],
+        "correct_answer": "social capital",
+        "accepted_answers": [
+          "social capital"
+        ],
+        "explanation": "The transcript discusses social capital before moving to policy intervention."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_SOCIETY_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_7_0_7_5_SOCIETY_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "social stratification"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “social stratification”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_SOCIETY_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "collective agency"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “collective agency”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_SOCIETY_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "social capital"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “social capital”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_7_0_7_5_SOCIETY",

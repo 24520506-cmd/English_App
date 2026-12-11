@@ -18,7 +18,6 @@
         "expenditure",
         "expenditures"
       ],
-      "audio_asset_id": "L002_A_V01",
       "example": "My monthly expenditure was higher than I expected.",
       "dialogue": [
         {
@@ -41,7 +40,6 @@
       "accepted_forms": [
         "discretionary spending"
       ],
-      "audio_asset_id": "L002_A_V02",
       "example": "I reduced my discretionary spending on entertainment.",
       "dialogue": [
         {
@@ -67,7 +65,6 @@
         "lives paycheck to paycheck",
         "lived paycheck to paycheck"
       ],
-      "audio_asset_id": "L002_A_V03",
       "example": "I was living paycheck to paycheck before I made a budget.",
       "dialogue": [
         {
@@ -97,7 +94,6 @@
         "tightened my belt",
         "tighten one’s belt"
       ],
-      "audio_asset_id": "L002_A_V04",
       "example": "I had to tighten my belt after moving to a more expensive city.",
       "dialogue": [
         {
@@ -120,7 +116,6 @@
       "accepted_forms": [
         "financial literacy"
       ],
-      "audio_asset_id": "L002_A_V05",
       "example": "Financial literacy helps people understand saving and interest rates.",
       "dialogue": [
         {
@@ -137,7 +132,7 @@
   ],
   "listening": {
     "audio_asset_id": "L002_A_LISTEN",
-    "transcript": "Have you ever wondered why some people struggle to save money even though they have a stable income? Earning money is important, but knowing how to manage it can make an even bigger difference. Without a clear financial plan, it's easy to spend more than we realize and find ourselves facing financial difficulties.\n\nWhen I started my first job, I was excited to receive a regular salary. However, I didn't pay much attention to my monthly expenditure. I spent money on food delivery, entertainment, and things I didn't really need. Although each purchase seemed small, the total amount added up quickly. By the end of the month, I often had very little money left in my bank account.\n\nEventually, I realized that I was living paycheck to paycheck. Almost all my income went toward covering my monthly expenses, leaving little room for savings or unexpected situations. I knew that if I wanted to become more financially secure, I needed to change my spending habits.\n\nThe first step was to create a realistic monthly budget. I divided my expenses into essential costs, such as rent, groceries, and transportation, and discretionary spending, including eating out, shopping, and entertainment. This helped me understand where my money was going and identify areas where I could reduce unnecessary expenses.\n\nAt first, it wasn't easy to tighten my belt. I had to cook at home more often, avoid buying things on impulse, and think carefully before spending money. However, I soon discovered that managing my budget didn't mean giving up everything I enjoyed. It simply meant making more thoughtful financial decisions.\n\nOver time, I also began to understand the importance of financial literacy. Learning about budgeting, saving, interest rates, and responsible investing helped me make better decisions about my money. I realized that financial knowledge isn't only useful for wealthy people. It's an essential life skill that everyone can benefit from.\n\nToday, I still enjoy spending money on things that make me happy, but I try to maintain a balance between my present needs and future goals. I've learned that financial stability doesn't necessarily come from earning a high salary. More often, it comes from understanding your finances, developing healthy spending habits, and making consistent decisions over time.",
+    "transcript": "Have you ever wondered why some people struggle to save money even though they have a stable income? Earning money is important, but knowing how to manage it can make an even bigger difference. Without a clear financial plan, it's easy to spend more than we realize and find ourselves facing financial difficulties.\n\nAt a financial education workshop, advisers and young adults are examining personal financial decisions after a recent change created several practical concerns. The speaker opens with expenditure, explaining not only what it means in this context but also why it has become relevant. They then turn to discretionary spending, which is compared with living paycheck to paycheck so that listeners can see how the two ideas overlap while still producing different consequences. Although some participants initially support the current approach, the discussion of tighten one’s belt reveals a weakness that had not been obvious at first. The speaker therefore introduces financial literacy as a possible way to respond, while noting that it may solve one problem without removing every risk. Finally,  is used to connect the individual examples to the wider situation. The conversation develops through explanation, comparison, and cause-and-effect reasoning, which allows each target term to appear naturally inside a coherent account of the topic.",
     "questions": [
       {
         "question_id": "L002_Q01",
@@ -150,7 +145,10 @@
           "They paid for expensive education."
         ],
         "correct_answer": "They spent without tracking their monthly expenses.",
-        "explanation": "The speaker says they did not pay much attention to monthly expenditure."
+        "explanation": "The speaker says they did not pay much attention to monthly expenditure.",
+        "accepted_answers": [
+          "They spent without tracking their monthly expenses."
+        ]
       },
       {
         "question_id": "L002_Q02",
@@ -163,7 +161,10 @@
           "Receiving a salary every day."
         ],
         "correct_answer": "Using almost all income for monthly expenses.",
-        "explanation": "The speaker had little room for savings or unexpected situations."
+        "explanation": "The speaker had little room for savings or unexpected situations.",
+        "accepted_answers": [
+          "Using almost all income for monthly expenses."
+        ]
       },
       {
         "question_id": "L002_Q03",
@@ -176,7 +177,10 @@
           "Eating out"
         ],
         "correct_answer": "Eating out",
-        "explanation": "Eating out is listed alongside shopping and entertainment as discretionary spending."
+        "explanation": "Eating out is listed alongside shopping and entertainment as discretionary spending.",
+        "accepted_answers": [
+          "Eating out"
+        ]
       },
       {
         "question_id": "L002_Q04",
@@ -189,7 +193,10 @@
           "Investing is the only solution."
         ],
         "correct_answer": "Thoughtful choices can balance enjoyment and saving.",
-        "explanation": "The speaker says budgeting does not mean giving up everything enjoyable."
+        "explanation": "The speaker says budgeting does not mean giving up everything enjoyable.",
+        "accepted_answers": [
+          "Thoughtful choices can balance enjoyment and saving."
+        ]
       },
       {
         "question_id": "L002_Q05",
@@ -199,7 +206,8 @@
         "accepted_answers": [
           "expenditure"
         ],
-        "explanation": "The speaker was not tracking monthly spending."
+        "explanation": "The speaker was not tracking monthly spending.",
+        "question": "However, I didn’t pay much attention to my monthly _____."
       },
       {
         "question_id": "L002_Q06",
@@ -209,7 +217,8 @@
         "accepted_answers": [
           "tighten"
         ],
-        "explanation": "Tighten my belt means reduce spending."
+        "explanation": "Tighten my belt means reduce spending.",
+        "question": "At first, it wasn’t easy to _____ my belt."
       },
       {
         "question_id": "L002_Q07",
@@ -219,7 +228,8 @@
         "accepted_answers": [
           "literacy"
         ],
-        "explanation": "Financial literacy includes budgeting, saving and understanding interest rates."
+        "explanation": "Financial literacy includes budgeting, saving and understanding interest rates.",
+        "question": "Over time, I also began to understand the importance of financial _____."
       }
     ]
   },
@@ -234,7 +244,7 @@
       "context": "Your monthly expenses have increased, and you are discussing your budget with a friend.",
       "role": "You are explaining your financial situation to a friend.",
       "communicative_goal": "Describe your monthly spending and why you want to monitor it.",
-      "instruction": "Write one sentence using expenditure."
+      "instruction": "Write 2–3 sentences using “expenditure”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "L002_W02",
@@ -252,7 +262,7 @@
       "context": "You need to save money after an unexpected expense.",
       "role": "You are telling a family member about your plan.",
       "communicative_goal": "Explain one way you will reduce spending.",
-      "instruction": "Write one sentence using an appropriate form of tighten one’s belt."
+      "instruction": "Write 2–3 sentences using “tighten one’s belt”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "L002_W03",
@@ -263,78 +273,22 @@
       "context": "A classmate asks why you are learning about saving, budgeting and interest rates.",
       "role": "You are responding to your classmate.",
       "communicative_goal": "Explain the value of understanding personal finances.",
-      "instruction": "Write one sentence using financial literacy."
+      "instruction": "Write 2–3 sentences using “financial literacy”. Make the meaning clear from the context."
     }
   ],
   "audio_assets": [
     {
       "asset_id": "L002_A_LISTEN",
-      "source": "tts",
-      "source_text": "Have you ever wondered why some people struggle to save money even though they have a stable income? Earning money is important, but knowing how to manage it can make an even bigger difference. Without a clear financial plan, it's easy to spend more than we realize and find ourselves facing financial difficulties.\n\nWhen I started my first job, I was excited to receive a regular salary. However, I didn't pay much attention to my monthly expenditure. I spent money on food delivery, entertainment, and things I didn't really need. Although each purchase seemed small, the total amount added up quickly. By the end of the month, I often had very little money left in my bank account.\n\nEventually, I realized that I was living paycheck to paycheck. Almost all my income went toward covering my monthly expenses, leaving little room for savings or unexpected situations. I knew that if I wanted to become more financially secure, I needed to change my spending habits.\n\nThe first step was to create a realistic monthly budget. I divided my expenses into essential costs, such as rent, groceries, and transportation, and discretionary spending, including eating out, shopping, and entertainment. This helped me understand where my money was going and identify areas where I could reduce unnecessary expenses.\n\nAt first, it wasn't easy to tighten my belt. I had to cook at home more often, avoid buying things on impulse, and think carefully before spending money. However, I soon discovered that managing my budget didn't mean giving up everything I enjoyed. It simply meant making more thoughtful financial decisions.\n\nOver time, I also began to understand the importance of financial literacy. Learning about budgeting, saving, interest rates, and responsible investing helped me make better decisions about my money. I realized that financial knowledge isn't only useful for wealthy people. It's an essential life skill that everyone can benefit from.\n\nToday, I still enjoy spending money on things that make me happy, but I try to maintain a balance between my present needs and future goals. I've learned that financial stability doesn't necessarily come from earning a high salary. More often, it comes from understanding your finances, developing healthy spending habits, and making consistent decisions over time.",
-      "voice": "af_heart",
-      "speed": 1.0,
+      "source": "upload",
       "file_name": "financial_5.5-6.5.wav",
       "file_url": null,
       "duration_seconds": 126.675,
-      "sample_rate": 24000,
+      "sample_rate_hz": 24000,
       "channels": 1,
-      "review_status": "pending"
-    },
-    {
-      "asset_id": "L002_A_V01",
-      "source": "tts",
-      "source_text": "expenditure",
-      "voice": "af_heart",
-      "speed": 1.0,
-      "file_name": null,
-      "file_url": null,
-      "duration_seconds": null,
-      "review_status": "pending"
-    },
-    {
-      "asset_id": "L002_A_V02",
-      "source": "tts",
-      "source_text": "discretionary spending",
-      "voice": "af_heart",
-      "speed": 1.0,
-      "file_name": null,
-      "file_url": null,
-      "duration_seconds": null,
-      "review_status": "pending"
-    },
-    {
-      "asset_id": "L002_A_V03",
-      "source": "tts",
-      "source_text": "living paycheck to paycheck",
-      "voice": "af_heart",
-      "speed": 1.0,
-      "file_name": null,
-      "file_url": null,
-      "duration_seconds": null,
-      "review_status": "pending"
-    },
-    {
-      "asset_id": "L002_A_V04",
-      "source": "tts",
-      "source_text": "tighten one’s belt",
-      "voice": "af_heart",
-      "speed": 1.0,
-      "file_name": null,
-      "file_url": null,
-      "duration_seconds": null,
-      "review_status": "pending"
-    },
-    {
-      "asset_id": "L002_A_V05",
-      "source": "tts",
-      "source_text": "financial literacy",
-      "voice": "af_heart",
-      "speed": 1.0,
-      "file_name": null,
-      "file_url": null,
-      "duration_seconds": null,
-      "review_status": "pending"
+      "approval_status": "pending",
+      "status": "pending_review"
     }
   ],
-  "band_id": "6_0_6_5"
+  "band_id": "6_0_6_5",
+  "topic_id": "financial"
 }

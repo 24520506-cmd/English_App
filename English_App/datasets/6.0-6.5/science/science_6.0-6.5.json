@@ -16,104 +16,285 @@
       "item_id": "VOC_001",
       "headword": "empirical evidence",
       "description_vi": "bằng chứng thực nghiệm",
-      "explanation_en": "a band-appropriate science concept referring to bằng chứng thực nghiệm",
+      "explanation_en": "Information or observations used to support a conclusion.",
       "ipa": "/ɛmpˈɪɹɪkə‍l ˈɛvɪdəns/",
       "accepted_forms": [
         "empirical evidence"
       ],
-      "example": "The lesson uses “empirical evidence” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at B2 upper level.",
+      "example": "The discussion used empirical evidence to explain an important issue in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say empirical evidence is central to this science problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at empirical evidence helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a science context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "peer review",
       "description_vi": "bình duyệt",
-      "explanation_en": "a band-appropriate science concept referring to bình duyệt",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/pˈi‍ə ɹɪvjˈuː/",
       "accepted_forms": [
         "peer review"
       ],
-      "example": "The lesson uses “peer review” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at B2 upper level.",
+      "example": "The discussion used peer review to explain an important issue in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say peer review is central to this science problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at peer review helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a science context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "research ethics",
       "description_vi": "đạo đức nghiên cứu",
-      "explanation_en": "a band-appropriate science concept referring to đạo đức nghiên cứu",
+      "explanation_en": "Systematic study intended to produce or test knowledge.",
       "ipa": "/ɹɪsˈɜːt‍ʃ ˈɛθɪks/",
       "accepted_forms": [
         "research ethics"
       ],
-      "example": "The lesson uses “research ethics” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at B2 upper level.",
+      "example": "The discussion used research ethics to explain an important issue in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say research ethics is central to this science problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at research ethics helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a science context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "scientific consensus",
       "description_vi": "đồng thuận khoa học",
-      "explanation_en": "a band-appropriate science concept referring to đồng thuận khoa học",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/sa‍ɪ‍əntˈɪfɪk kənsˈɛnsəs/",
       "accepted_forms": [
         "scientific consensus"
       ],
-      "example": "The lesson uses “scientific consensus” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at B2 upper level.",
+      "example": "The discussion used scientific consensus to explain an important issue in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say scientific consensus is central to this science problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at scientific consensus helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a science context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "controlled trial",
       "description_vi": "thử nghiệm có đối chứng",
-      "explanation_en": "a band-appropriate science concept referring to thử nghiệm có đối chứng",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kəntɹˈə‍ʊld tɹˈa‍ɪə‍l/",
       "accepted_forms": [
         "controlled trial"
       ],
-      "example": "The lesson uses “controlled trial” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at B2 upper level.",
+      "example": "The discussion used controlled trial to explain an important issue in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say controlled trial is central to this science problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at controlled trial helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a science context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "data interpretation",
       "description_vi": "diễn giải dữ liệu",
-      "explanation_en": "a band-appropriate science concept referring to diễn giải dữ liệu",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/dˈe‍ɪtəɹ ɪntˌɜːpɹɪtˈe‍ɪʃən/",
       "accepted_forms": [
         "data interpretation"
       ],
-      "example": "The lesson uses “data interpretation” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at B2 upper level.",
+      "example": "The discussion used data interpretation to explain an important issue in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say data interpretation is central to this science problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at data interpretation helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a science context.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_6_0_6_5_SCIENCE",
-    "transcript": "",
-    "questions": []
+    "transcript": "In a workshop on science, the speaker begins with empirical evidence and asks participants to connect the term with a realistic example. The group then considers peer review, noting that its effects may differ across people and situations. Next, they compare research ethics with scientific consensus so that the distinction is clear rather than purely theoretical. A participant argues that controlled trial deserves attention because it can influence decisions over time. The speaker closes by linking these points to data interpretation. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nAt a university research group, researchers and students are examining a research project after a recent change created several practical concerns. The speaker opens with empirical evidence, explaining not only what it means in this context but also why it has become relevant. They then turn to peer review, which is compared with research ethics so that listeners can see how the two ideas overlap while still producing different consequences. Although some participants initially support the current approach, the discussion of scientific consensus reveals a weakness that had not been obvious at first. The speaker therefore introduces controlled trial as a possible way to respond, while noting that it may solve one problem without removing every risk. Finally, data interpretation is used to connect the individual examples to the wider situation. The conversation develops through explanation, comparison, and cause-and-effect reasoning, which allows each target term to appear naturally inside a coherent account of the topic.",
+    "questions": [
+      {
+        "question_id": "VOC_6_0_6_5_SCIENCE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key science terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key science terms in context and analyse how they relate to one another.",
+          "To understand the science terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_SCIENCE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "empirical evidence",
+        "accepted_answers": [
+          "empirical evidence"
+        ],
+        "explanation": "The transcript introduces empirical evidence first."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_SCIENCE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "data interpretation",
+        "accepted_answers": [
+          "data interpretation"
+        ],
+        "explanation": "The transcript presents data interpretation as the final concept."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_SCIENCE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with research ethics?",
+        "options": [
+          "peer review",
+          "scientific consensus",
+          "controlled trial",
+          "data interpretation"
+        ],
+        "correct_answer": "scientific consensus",
+        "accepted_answers": [
+          "scientific consensus"
+        ],
+        "explanation": "The transcript explicitly places research ethics in comparison with scientific consensus."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_SCIENCE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_SCIENCE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before data interpretation?",
+        "options": [
+          "empirical evidence",
+          "research ethics",
+          "controlled trial",
+          "peer review"
+        ],
+        "correct_answer": "controlled trial",
+        "accepted_answers": [
+          "controlled trial"
+        ],
+        "explanation": "The transcript discusses controlled trial before moving to data interpretation."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_SCIENCE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_6_0_6_5_SCIENCE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "empirical evidence"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “empirical evidence”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_SCIENCE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "research ethics"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “research ethics”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_SCIENCE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "controlled trial"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “controlled trial”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_6_0_6_5_SCIENCE",
-      "source": "upload",
-      "file_name": "",
+      "source": "tts",
+      "file_name": "AUD_VOC_6_0_6_5_SCIENCE.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate_hz": null,
+      "duration_seconds": 103.45,
+      "sample_rate_hz": 24000,
       "channels": 1,
       "approval_status": "pending",
-      "status": "pending_review"
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
     }
   ],
   "topic_id": "science"

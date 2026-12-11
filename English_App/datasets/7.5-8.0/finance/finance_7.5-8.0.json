@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "countercyclical policy",
       "description_vi": "chính sách ngược chu kỳ",
-      "explanation_en": "a band-appropriate finance concept referring to chính sách ngược chu kỳ",
+      "explanation_en": "A planned set of principles or actions used by an organisation or government.",
       "ipa": "/kˌa‍ʊntəsˈa‍ɪklɪkə‍l pˈɒlɪsi/",
       "accepted_forms": [
         "countercyclical policy"
       ],
-      "example": "The lesson uses “countercyclical policy” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at C1 upper level.",
+      "example": "The seminar examined how countercyclical policy can shape outcomes and competing interpretations in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating countercyclical policy as a simple explanation for a more complex finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use countercyclical policy more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in finance.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "prudential regulation",
       "description_vi": "quy định thận trọng",
-      "explanation_en": "a band-appropriate finance concept referring to quy định thận trọng",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/pɹuːdˈɛnʃə‍l ɹˌɛɡjʊlˈe‍ɪʃən/",
       "accepted_forms": [
         "prudential regulation"
       ],
-      "example": "The lesson uses “prudential regulation” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at C1 upper level.",
+      "example": "The seminar examined how prudential regulation can shape outcomes and competing interpretations in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating prudential regulation as a simple explanation for a more complex finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use prudential regulation more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in finance.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "liquidity constraint",
       "description_vi": "ràng buộc thanh khoản",
-      "explanation_en": "a band-appropriate finance concept referring to ràng buộc thanh khoản",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/lɪkwˈɪdɪti kənstɹˈe‍ɪnt/",
       "accepted_forms": [
         "liquidity constraint"
       ],
-      "example": "The lesson uses “liquidity constraint” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at C1 upper level.",
+      "example": "The seminar examined how liquidity constraint can shape outcomes and competing interpretations in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating liquidity constraint as a simple explanation for a more complex finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use liquidity constraint more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in finance.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "sovereign-risk premium",
       "description_vi": "phần bù rủi ro quốc gia",
-      "explanation_en": "a band-appropriate finance concept referring to phần bù rủi ro quốc gia",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/sˈɒvəɹˌɪnɹˈɪsk pɹˈiːmi‍əm/",
       "accepted_forms": [
         "sovereign-risk premium"
       ],
-      "example": "The lesson uses “sovereign-risk premium” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at C1 upper level.",
+      "example": "The seminar examined how sovereign-risk premium can shape outcomes and competing interpretations in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating sovereign-risk premium as a simple explanation for a more complex finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use sovereign-risk premium more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in finance.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "financial contagion",
       "description_vi": "lây lan tài chính",
-      "explanation_en": "a band-appropriate finance concept referring to lây lan tài chính",
+      "explanation_en": "The spread of disruption or risk from one part of a system to another.",
       "ipa": "/fa‍ɪnˈanʃə‍l kəntˈe‍ɪd‍ʒən/",
       "accepted_forms": [
         "financial contagion"
       ],
-      "example": "The lesson uses “financial contagion” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at C1 upper level.",
+      "example": "The seminar examined how financial contagion can shape outcomes and competing interpretations in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating financial contagion as a simple explanation for a more complex finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use financial contagion more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in finance.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "intertemporal choice",
       "description_vi": "lựa chọn liên thời gian",
-      "explanation_en": "a band-appropriate finance concept referring to lựa chọn liên thời gian",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌɪntətˈɛmpəɹə‍l t‍ʃˈɔ‍ɪs/",
       "accepted_forms": [
         "intertemporal choice"
       ],
-      "example": "The lesson uses “intertemporal choice” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at C1 upper level.",
+      "example": "The seminar examined how intertemporal choice can shape outcomes and competing interpretations in finance.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating intertemporal choice as a simple explanation for a more complex finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use intertemporal choice more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in finance.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_7_5_8_0_FINANCE",
-    "transcript": "",
-    "questions": []
+    "transcript": "During an advanced seminar on finance, the lecturer frames countercyclical policy as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to prudential regulation, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes liquidity constraint with sovereign-risk premium, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with financial contagion: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, intertemporal choice, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nIn an advanced discussion at a financial education workshop, advisers and young adults revisit personal financial decisions because the available evidence supports more than one plausible interpretation. Rather than treating countercyclical policy as a self-contained explanation, the speaker presents it as one analytical lens whose usefulness depends on the assumptions built into the analysis. The relationship between prudential regulation and liquidity constraint is then explored in greater depth: although the two may appear to point in the same direction, they can diverge once differences in context, incentives, or implementation are considered. The discussion of sovereign-risk premium introduces a further layer of complexity, since its effects may be indirect, delayed, or distributed unevenly across groups. Participants subsequently assess financial contagion, weighing its apparent advantages against consequences that are less visible but potentially significant. By the time intertemporal choice is introduced, the group is able to connect specific observations with broader structures while still preserving uncertainty. The listening therefore relies on embedded clauses, concession, comparison, and carefully qualified claims so that the language mirrors the analytical demands of this band.",
+    "questions": [
+      {
+        "question_id": "VOC_7_5_8_0_FINANCE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key finance terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key finance terms in context and analyse how they relate to one another.",
+          "To understand the finance terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_FINANCE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "countercyclical policy",
+        "accepted_answers": [
+          "countercyclical policy"
+        ],
+        "explanation": "The transcript introduces countercyclical policy first."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_FINANCE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "intertemporal choice",
+        "accepted_answers": [
+          "intertemporal choice"
+        ],
+        "explanation": "The transcript presents intertemporal choice as the final concept."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_FINANCE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with liquidity constraint?",
+        "options": [
+          "prudential regulation",
+          "sovereign-risk premium",
+          "financial contagion",
+          "intertemporal choice"
+        ],
+        "correct_answer": "sovereign-risk premium",
+        "accepted_answers": [
+          "sovereign-risk premium"
+        ],
+        "explanation": "The transcript explicitly places liquidity constraint in comparison with sovereign-risk premium."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_FINANCE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_FINANCE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before intertemporal choice?",
+        "options": [
+          "countercyclical policy",
+          "liquidity constraint",
+          "financial contagion",
+          "prudential regulation"
+        ],
+        "correct_answer": "financial contagion",
+        "accepted_answers": [
+          "financial contagion"
+        ],
+        "explanation": "The transcript discusses financial contagion before moving to intertemporal choice."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_FINANCE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_7_5_8_0_FINANCE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "countercyclical policy"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “countercyclical policy”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_FINANCE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "liquidity constraint"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “liquidity constraint”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_FINANCE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "financial contagion"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “financial contagion”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_7_5_8_0_FINANCE",

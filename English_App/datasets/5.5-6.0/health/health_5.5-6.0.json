@@ -16,104 +16,285 @@
       "item_id": "VOC_001",
       "headword": "preventive care",
       "description_vi": "chăm sóc phòng ngừa",
-      "explanation_en": "a band-appropriate health concept referring to chăm sóc phòng ngừa",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/pɹɪvˈɛntɪv kˈe‍ə/",
       "accepted_forms": [
         "preventive care"
       ],
-      "example": "The lesson uses “preventive care” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at B2 foundation level.",
+      "example": "The class discussed preventive care in a practical health example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does preventive care relate to this health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect preventive care to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "mental health",
       "description_vi": "sức khỏe tinh thần",
-      "explanation_en": "a band-appropriate health concept referring to sức khỏe tinh thần",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/mˈɛntə‍l hˈɛlθ/",
       "accepted_forms": [
         "mental health"
       ],
-      "example": "The lesson uses “mental health” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at B2 foundation level.",
+      "example": "The class discussed mental health in a practical health example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does mental health relate to this health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect mental health to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "nutrient",
       "description_vi": "chất dinh dưỡng",
-      "explanation_en": "a band-appropriate health concept referring to chất dinh dưỡng",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/njˈuːtɹi‍ənt/",
       "accepted_forms": [
         "nutrient"
       ],
-      "example": "The lesson uses “nutrient” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at B2 foundation level.",
+      "example": "The class discussed nutrient in a practical health example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does nutrient relate to this health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect nutrient to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to health.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_004",
       "headword": "diagnosis",
       "description_vi": "chẩn đoán",
-      "explanation_en": "a band-appropriate health concept referring to chẩn đoán",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/dˌa‍ɪəɡnˈə‍ʊsɪs/",
       "accepted_forms": [
         "diagnosis"
       ],
-      "example": "The lesson uses “diagnosis” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at B2 foundation level.",
+      "example": "The class discussed diagnosis in a practical health example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does diagnosis relate to this health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect diagnosis to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to health.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_005",
       "headword": "chronic disease",
       "description_vi": "bệnh mãn tính",
-      "explanation_en": "a band-appropriate health concept referring to bệnh mãn tính",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kɹˈɒnɪk dɪzˈiːz/",
       "accepted_forms": [
         "chronic disease"
       ],
-      "example": "The lesson uses “chronic disease” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at B2 foundation level.",
+      "example": "The class discussed chronic disease in a practical health example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does chronic disease relate to this health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect chronic disease to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to health.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "healthcare access",
       "description_vi": "khả năng tiếp cận y tế",
-      "explanation_en": "a band-appropriate health concept referring to khả năng tiếp cận y tế",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/hˈɛlθke‍əɹ ˈaksɛs/",
       "accepted_forms": [
         "healthcare access"
       ],
-      "example": "The lesson uses “healthcare access” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at B2 foundation level.",
+      "example": "The class discussed healthcare access in a practical health example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does healthcare access relate to this health issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect healthcare access to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to health.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_5_5_6_0_HEALTH",
-    "transcript": "",
-    "questions": []
+    "transcript": "In a workshop on health, the speaker begins with preventive care and asks participants to connect the term with a realistic example. The group then considers mental health, noting that its effects may differ across people and situations. Next, they compare nutrient with diagnosis so that the distinction is clear rather than purely theoretical. A participant argues that chronic disease deserves attention because it can influence decisions over time. The speaker closes by linking these points to healthcare access. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nThe discussion is set at a neighbourhood health clinic, where doctors and residents are reviewing community health. They begin with preventive care, which is presented through an everyday example rather than a definition alone. When mental health is introduced, the speaker explains why it matters and how it can influence people's choices. The group then considers nutrient; although it may bring benefits, it can also create a practical difficulty. This leads to diagnosis, because the participants want to compare two possible responses. They also discuss chronic disease, showing that one decision may have both a short-term advantage and a longer-term effect. By the time healthcare access is mentioned, the group has enough information to suggest a reasonable action. Overall, the listening links the vocabulary to one realistic situation, using cause, contrast, and consequence so that the terms are heard as part of a connected conversation.",
+    "questions": [
+      {
+        "question_id": "VOC_5_5_6_0_HEALTH_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key health terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key health terms in context and analyse how they relate to one another.",
+          "To understand the health terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_HEALTH_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "preventive care",
+        "accepted_answers": [
+          "preventive care"
+        ],
+        "explanation": "The transcript introduces preventive care first."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_HEALTH_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "healthcare access",
+        "accepted_answers": [
+          "healthcare access"
+        ],
+        "explanation": "The transcript presents healthcare access as the final concept."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_HEALTH_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with nutrient?",
+        "options": [
+          "mental health",
+          "diagnosis",
+          "chronic disease",
+          "healthcare access"
+        ],
+        "correct_answer": "diagnosis",
+        "accepted_answers": [
+          "diagnosis"
+        ],
+        "explanation": "The transcript explicitly places nutrient in comparison with diagnosis."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_HEALTH_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_HEALTH_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before healthcare access?",
+        "options": [
+          "preventive care",
+          "nutrient",
+          "chronic disease",
+          "mental health"
+        ],
+        "correct_answer": "chronic disease",
+        "accepted_answers": [
+          "chronic disease"
+        ],
+        "explanation": "The transcript discusses chronic disease before moving to healthcare access."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_HEALTH_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_5_5_6_0_HEALTH_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "preventive care"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “preventive care”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_HEALTH_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "nutrient"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “nutrient”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_HEALTH_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "chronic disease"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “chronic disease”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_5_5_6_0_HEALTH",
-      "source": "upload",
-      "file_name": "",
+      "source": "tts",
+      "file_name": "AUD_VOC_5_5_6_0_HEALTH.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate_hz": null,
+      "duration_seconds": 94.275,
+      "sample_rate_hz": 24000,
       "channels": 1,
       "approval_status": "pending",
-      "status": "pending_review"
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
     }
   ],
   "topic_id": "health"

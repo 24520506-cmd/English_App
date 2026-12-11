@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "salary",
       "description_vi": "lương",
-      "explanation_en": "a band-appropriate work concept referring to lương",
+      "explanation_en": "Regular pay received for work.",
       "ipa": "/sˈaləɹi/",
       "accepted_forms": [
         "salary"
       ],
-      "example": "The lesson uses “salary” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at B1 core level.",
+      "example": "The class discussed salary in a practical work example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does salary relate to this work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect salary to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to work.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_002",
       "headword": "colleague",
       "description_vi": "đồng nghiệp",
-      "explanation_en": "a band-appropriate work concept referring to đồng nghiệp",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kˈɒliːɡ/",
       "accepted_forms": [
         "colleague"
       ],
-      "example": "The lesson uses “colleague” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at B1 core level.",
+      "example": "The class discussed colleague in a practical work example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does colleague relate to this work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect colleague to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to work.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_003",
       "headword": "employer",
       "description_vi": "người sử dụng lao động",
-      "explanation_en": "a band-appropriate work concept referring to người sử dụng lao động",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ɛmplˈɔ‍ɪə/",
       "accepted_forms": [
         "employer"
       ],
-      "example": "The lesson uses “employer” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at B1 core level.",
+      "example": "The class discussed employer in a practical work example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does employer relate to this work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect employer to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to work.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_004",
       "headword": "apply for a job",
       "description_vi": "ứng tuyển việc làm",
-      "explanation_en": "a band-appropriate work concept referring to ứng tuyển việc làm",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ɐplˈa‍ɪ fəɹə d‍ʒˈɒb/",
       "accepted_forms": [
         "apply for a job"
       ],
-      "example": "The lesson uses “apply for a job” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at B1 core level.",
+      "example": "The class discussed apply for a job in a practical work example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does apply for a job relate to this work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect apply for a job to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to work.",
       "part_of_speech": "verb phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "experience",
       "description_vi": "kinh nghiệm",
-      "explanation_en": "a band-appropriate work concept referring to kinh nghiệm",
+      "explanation_en": "Knowledge or skill gained through doing or observing something.",
       "ipa": "/ɛkspˈi‍əɹɪəns/",
       "accepted_forms": [
         "experience"
       ],
-      "example": "The lesson uses “experience” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at B1 core level.",
+      "example": "The class discussed experience in a practical work example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does experience relate to this work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect experience to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to work.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_006",
       "headword": "responsibility",
       "description_vi": "trách nhiệm",
-      "explanation_en": "a band-appropriate work concept referring to trách nhiệm",
+      "explanation_en": "A duty or task that a person is expected to manage.",
       "ipa": "/ɹɪspˌɒnsəbˈɪlɪti/",
       "accepted_forms": [
         "responsibility"
       ],
-      "example": "The lesson uses “responsibility” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at B1 core level.",
+      "example": "The class discussed responsibility in a practical work example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does responsibility relate to this work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect responsibility to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to work.",
       "part_of_speech": "noun"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC__5_5_WORK",
-    "transcript": "",
-    "questions": []
+    "transcript": "A teacher leads a short discussion about work. The first idea is salary, which the class connects to everyday situations. They then talk about colleague and compare it with employer. One student gives an example of apply for a job, and another explains why experience can affect people's choices. At the end, the teacher introduces responsibility. The main message is to understand the terms in context and use evidence from the specific situation before making a broad claim.\n\nThe situation takes place at a medium-sized company. Managers and employees are talking about workplace policy. They first discuss salary. One person gives a simple example from daily life. Next, they mention colleague because it affects what people do. They also talk about employer, and they explain one clear problem connected with it. After that, the group looks at apply for a job. Some people think it is useful, but others say it can cause difficulties. The speaker then introduces experience. A participant explains how it changes a normal decision. Finally, they discuss responsibility. The group agrees that people should understand these ideas before they make a choice. The discussion stays practical and uses familiar examples, so listeners can connect each term with the topic instead of learning the words separately.",
+    "questions": [
+      {
+        "question_id": "VOC__5_5_WORK_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key work terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key work terms in context and analyse how they relate to one another.",
+          "To understand the work terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC__5_5_WORK_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "salary",
+        "accepted_answers": [
+          "salary"
+        ],
+        "explanation": "The transcript introduces salary first."
+      },
+      {
+        "question_id": "VOC__5_5_WORK_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "responsibility",
+        "accepted_answers": [
+          "responsibility"
+        ],
+        "explanation": "The transcript presents responsibility as the final concept."
+      },
+      {
+        "question_id": "VOC__5_5_WORK_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with employer?",
+        "options": [
+          "colleague",
+          "apply for a job",
+          "experience",
+          "responsibility"
+        ],
+        "correct_answer": "apply for a job",
+        "accepted_answers": [
+          "apply for a job"
+        ],
+        "explanation": "The transcript explicitly places employer in comparison with apply for a job."
+      },
+      {
+        "question_id": "VOC__5_5_WORK_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC__5_5_WORK_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before responsibility?",
+        "options": [
+          "salary",
+          "employer",
+          "experience",
+          "colleague"
+        ],
+        "correct_answer": "experience",
+        "accepted_answers": [
+          "experience"
+        ],
+        "explanation": "The transcript discusses experience before moving to responsibility."
+      },
+      {
+        "question_id": "VOC__5_5_WORK_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC__5_5_WORK_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "salary"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “salary”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_WORK_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "employer"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “employer”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_WORK_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "experience"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “experience”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC__5_5_WORK",

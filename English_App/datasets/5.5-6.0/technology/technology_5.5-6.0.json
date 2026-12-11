@@ -21,9 +21,18 @@
       "accepted_forms": [
         "automation"
       ],
-      "example": "The lesson uses “automation” accurately in a technology discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing technology at B2 foundation level.",
+      "example": "The class discussed automation in a practical technology example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does automation relate to this technology issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect automation to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to technology.",
       "part_of_speech": "noun"
     },
     {
@@ -35,9 +44,18 @@
       "accepted_forms": [
         "cybersecurity"
       ],
-      "example": "The lesson uses “cybersecurity” accurately in a technology discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing technology at B2 foundation level.",
+      "example": "The class discussed cybersecurity in a practical technology example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does cybersecurity relate to this technology issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect cybersecurity to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to technology.",
       "part_of_speech": "noun"
     },
     {
@@ -49,9 +67,18 @@
       "accepted_forms": [
         "database"
       ],
-      "example": "The lesson uses “database” accurately in a technology discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing technology at B2 foundation level.",
+      "example": "The class discussed database in a practical technology example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does database relate to this technology issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect database to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to technology.",
       "part_of_speech": "noun"
     },
     {
@@ -63,9 +90,18 @@
       "accepted_forms": [
         "privacy"
       ],
-      "example": "The lesson uses “privacy” accurately in a technology discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing technology at B2 foundation level.",
+      "example": "The class discussed privacy in a practical technology example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does privacy relate to this technology issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect privacy to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to technology.",
       "part_of_speech": "noun"
     },
     {
@@ -77,9 +113,18 @@
       "accepted_forms": [
         "innovation"
       ],
-      "example": "The lesson uses “innovation” accurately in a technology discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing technology at B2 foundation level.",
+      "example": "The class discussed innovation in a practical technology example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does innovation relate to this technology issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect innovation to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to technology.",
       "part_of_speech": "noun"
     },
     {
@@ -91,29 +136,165 @@
       "accepted_forms": [
         "digital literacy"
       ],
-      "example": "The lesson uses “digital literacy” accurately in a technology discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing technology at B2 foundation level.",
+      "example": "The class discussed digital literacy in a practical technology example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does digital literacy relate to this technology issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect digital literacy to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to technology.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_5_5_6_0_TECHNOLOGY",
-    "transcript": "",
-    "questions": []
+    "transcript": "In a workshop on technology, the speaker begins with automation and asks participants to connect the term with a realistic example. The group then considers cybersecurity, noting that its effects may differ across people and situations. Next, they compare database with privacy so that the distinction is clear rather than purely theoretical. A participant argues that innovation deserves attention because it can influence decisions over time. The speaker closes by linking these points to digital literacy. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nThe discussion is set at a community technology centre, where staff and local users are reviewing digital services. They begin with automation, which is presented through an everyday example rather than a definition alone. When cybersecurity is introduced, the speaker explains why it matters and how it can influence people's choices. The group then considers database; although it may bring benefits, it can also create a practical difficulty. This leads to privacy, because the participants want to compare two possible responses. They also discuss innovation, showing that one decision may have both a short-term advantage and a longer-term effect. By the time digital literacy is mentioned, the group has enough information to suggest a reasonable action. Overall, the listening links the vocabulary to one realistic situation, using cause, contrast, and consequence so that the terms are heard as part of a connected conversation.",
+    "questions": [
+      {
+        "question_id": "VOC_5_5_6_0_TECHNOLOGY_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key technology terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key technology terms in context and analyse how they relate to one another.",
+          "To understand the technology terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_TECHNOLOGY_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "automation",
+        "accepted_answers": [
+          "automation"
+        ],
+        "explanation": "The transcript introduces automation first."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_TECHNOLOGY_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "digital literacy",
+        "accepted_answers": [
+          "digital literacy"
+        ],
+        "explanation": "The transcript presents digital literacy as the final concept."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_TECHNOLOGY_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with database?",
+        "options": [
+          "cybersecurity",
+          "privacy",
+          "innovation",
+          "digital literacy"
+        ],
+        "correct_answer": "privacy",
+        "accepted_answers": [
+          "privacy"
+        ],
+        "explanation": "The transcript explicitly places database in comparison with privacy."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_TECHNOLOGY_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_TECHNOLOGY_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before digital literacy?",
+        "options": [
+          "automation",
+          "database",
+          "innovation",
+          "cybersecurity"
+        ],
+        "correct_answer": "innovation",
+        "accepted_answers": [
+          "innovation"
+        ],
+        "explanation": "The transcript discusses innovation before moving to digital literacy."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_TECHNOLOGY_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_5_5_6_0_TECHNOLOGY_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "automation"
+      ],
+      "context": "You are discussing technology and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “automation”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_TECHNOLOGY_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "database"
+      ],
+      "context": "You are discussing technology and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “database”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_TECHNOLOGY_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "innovation"
+      ],
+      "context": "You are discussing technology and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “innovation”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_5_5_6_0_TECHNOLOGY",
-      "source": "upload",
-      "file_name": "",
+      "source": "tts",
+      "file_name": "AUD_VOC_5_5_6_0_TECHNOLOGY.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate_hz": null,
+      "duration_seconds": 94.45,
+      "sample_rate_hz": 24000,
       "channels": 1,
       "approval_status": "pending",
-      "status": "pending_review"
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
     }
   ],
   "topic_id": "technology"

@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "cultural appropriation",
       "description_vi": "chiếm dụng văn hóa",
-      "explanation_en": "a band-appropriate culture concept referring to chiếm dụng văn hóa",
+      "explanation_en": "The adoption or use of elements from another culture, especially where power and context are contested.",
       "ipa": "/kˈʌlt‍ʃəɹə‍l ɐpɹˌə‍ʊpɹɪˈe‍ɪʃən/",
       "accepted_forms": [
         "cultural appropriation"
       ],
-      "example": "The lesson uses “cultural appropriation” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at C1 threshold level.",
+      "example": "The discussion used cultural appropriation to explain an important issue in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say cultural appropriation is central to this culture problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at cultural appropriation helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a culture context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "heritage conservation",
       "description_vi": "bảo tồn di sản",
-      "explanation_en": "a band-appropriate culture concept referring to bảo tồn di sản",
+      "explanation_en": "The protection and careful management of valuable natural or cultural resources.",
       "ipa": "/hˈɛɹɪtɪd‍ʒ kˌɒnsəvˈe‍ɪʃən/",
       "accepted_forms": [
         "heritage conservation"
       ],
-      "example": "The lesson uses “heritage conservation” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at C1 threshold level.",
+      "example": "The discussion used heritage conservation to explain an important issue in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say heritage conservation is central to this culture problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at heritage conservation helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a culture context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "cultural homogenisation",
       "description_vi": "đồng nhất hóa văn hóa",
-      "explanation_en": "a band-appropriate culture concept referring to đồng nhất hóa văn hóa",
+      "explanation_en": "A process through which differences are reduced and things become increasingly similar.",
       "ipa": "/kˈʌlt‍ʃəɹə‍l hˌɒmə‍ʊd‍ʒna‍ɪzˈe‍ɪʃən/",
       "accepted_forms": [
         "cultural homogenisation"
       ],
-      "example": "The lesson uses “cultural homogenisation” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at C1 threshold level.",
+      "example": "The discussion used cultural homogenisation to explain an important issue in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say cultural homogenisation is central to this culture problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at cultural homogenisation helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a culture context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "diasporic identity",
       "description_vi": "bản sắc cộng đồng di cư",
-      "explanation_en": "a band-appropriate culture concept referring to bản sắc cộng đồng di cư",
+      "explanation_en": "The qualities, affiliations and meanings through which people or groups understand who they are.",
       "ipa": "/dˌa‍ɪəspˈɒɹɪk a‍ɪdˈɛntɪti/",
       "accepted_forms": [
         "diasporic identity"
       ],
-      "example": "The lesson uses “diasporic identity” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at C1 threshold level.",
+      "example": "The discussion used diasporic identity to explain an important issue in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say diasporic identity is central to this culture problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at diasporic identity helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a culture context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "intercultural competence",
       "description_vi": "năng lực liên văn hóa",
-      "explanation_en": "a band-appropriate culture concept referring to năng lực liên văn hóa",
+      "explanation_en": "The ability to apply knowledge and skills effectively in a particular context.",
       "ipa": "/ˌɪntəkˈʌlt‍ʃəɹə‍l kˈɒmpɪtəns/",
       "accepted_forms": [
         "intercultural competence"
       ],
-      "example": "The lesson uses “intercultural competence” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at C1 threshold level.",
+      "example": "The discussion used intercultural competence to explain an important issue in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say intercultural competence is central to this culture problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at intercultural competence helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a culture context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "symbolic meaning",
       "description_vi": "ý nghĩa biểu tượng",
-      "explanation_en": "a band-appropriate culture concept referring to ý nghĩa biểu tượng",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/sɪmbˈɒlɪk mˈiːnɪŋ/",
       "accepted_forms": [
         "symbolic meaning"
       ],
-      "example": "The lesson uses “symbolic meaning” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at C1 threshold level.",
+      "example": "The discussion used symbolic meaning to explain an important issue in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say symbolic meaning is central to this culture problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at symbolic meaning helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a culture context.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_6_5_7_0_CULTURE",
-    "transcript": "",
-    "questions": []
+    "transcript": "A seminar on culture opens by examining cultural appropriation as a useful starting point rather than a complete explanation. The speaker then links heritage conservation to differences in context, warning that the same pattern may have unequal effects. When the group turns to cultural homogenisation, they contrast it with diasporic identity to show how apparently similar ideas can lead to different interpretations. Attention then shifts to intercultural competence, which one participant describes as important for understanding longer-term consequences. Finally, the discussion considers symbolic meaning and how it interacts with the earlier concepts. The seminar concludes that strong analysis should distinguish evidence, interpretation and assumption, and should use evidence from the specific context before making broad claims.\n\nDuring a review at a local cultural centre, artists and community members consider a cultural programme from several perspectives because a simple solution has proved insufficient. The discussion begins with cultural appropriation; while the term appears straightforward, its practical effect depends on who is affected and under what conditions. This becomes clearer when heritage conservation is contrasted with cultural homogenisation, since the two concepts may interact even though they describe different parts of the situation. The speaker then examines diasporic identity, arguing that its value cannot be judged without considering both immediate outcomes and longer-term consequences. A further complication arises with intercultural competence: although it may improve one aspect of the problem, it can create trade-offs elsewhere. By introducing symbolic meaning, the group moves from isolated examples to a broader interpretation of the issue. Rather than accepting the first explanation, participants compare evidence, qualify their claims, and identify the circumstances in which a different conclusion might be justified.",
+    "questions": [
+      {
+        "question_id": "VOC_6_5_7_0_CULTURE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key culture terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key culture terms in context and analyse how they relate to one another.",
+          "To understand the culture terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_CULTURE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "cultural appropriation",
+        "accepted_answers": [
+          "cultural appropriation"
+        ],
+        "explanation": "The transcript introduces cultural appropriation first."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_CULTURE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "symbolic meaning",
+        "accepted_answers": [
+          "symbolic meaning"
+        ],
+        "explanation": "The transcript presents symbolic meaning as the final concept."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_CULTURE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with cultural homogenisation?",
+        "options": [
+          "heritage conservation",
+          "diasporic identity",
+          "intercultural competence",
+          "symbolic meaning"
+        ],
+        "correct_answer": "diasporic identity",
+        "accepted_answers": [
+          "diasporic identity"
+        ],
+        "explanation": "The transcript explicitly places cultural homogenisation in comparison with diasporic identity."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_CULTURE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_CULTURE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before symbolic meaning?",
+        "options": [
+          "cultural appropriation",
+          "cultural homogenisation",
+          "intercultural competence",
+          "heritage conservation"
+        ],
+        "correct_answer": "intercultural competence",
+        "accepted_answers": [
+          "intercultural competence"
+        ],
+        "explanation": "The transcript discusses intercultural competence before moving to symbolic meaning."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_CULTURE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_6_5_7_0_CULTURE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "cultural appropriation"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “cultural appropriation”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_CULTURE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "cultural homogenisation"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “cultural homogenisation”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_CULTURE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "intercultural competence"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “intercultural competence”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_6_5_7_0_CULTURE",

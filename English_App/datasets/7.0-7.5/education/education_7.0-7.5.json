@@ -21,9 +21,18 @@
       "accepted_forms": [
         "metacognition"
       ],
-      "example": "The lesson uses “metacognition” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at C1 core level.",
+      "example": "The seminar examined how metacognition can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating metacognition as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use metacognition more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
       "part_of_speech": "noun"
     },
     {
@@ -35,9 +44,18 @@
       "accepted_forms": [
         "differentiated instruction"
       ],
-      "example": "The lesson uses “differentiated instruction” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at C1 core level.",
+      "example": "The seminar examined how differentiated instruction can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating differentiated instruction as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use differentiated instruction more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -49,9 +67,18 @@
       "accepted_forms": [
         "academic rigour"
       ],
-      "example": "The lesson uses “academic rigour” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at C1 core level.",
+      "example": "The seminar examined how academic rigour can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating academic rigour as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use academic rigour more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -63,9 +90,18 @@
       "accepted_forms": [
         "curriculum alignment"
       ],
-      "example": "The lesson uses “curriculum alignment” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at C1 core level.",
+      "example": "The seminar examined how curriculum alignment can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating curriculum alignment as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use curriculum alignment more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -77,9 +113,18 @@
       "accepted_forms": [
         "summative evaluation"
       ],
-      "example": "The lesson uses “summative evaluation” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at C1 core level.",
+      "example": "The seminar examined how summative evaluation can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating summative evaluation as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use summative evaluation more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -91,18 +136,152 @@
       "accepted_forms": [
         "cognitive development"
       ],
-      "example": "The lesson uses “cognitive development” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at C1 core level.",
+      "example": "The seminar examined how cognitive development can shape outcomes and competing interpretations in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating cognitive development as a simple explanation for a more complex education issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use cognitive development more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in education.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_7_0_7_5_EDUCATION",
-    "transcript": "",
-    "questions": []
+    "transcript": "During an advanced seminar on education, the lecturer frames metacognition as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to differentiated instruction, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes academic rigour with curriculum alignment, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with summative evaluation: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, cognitive development, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nAt a public college, teachers and students are reassessing learning policy after evidence from recent experience challenged several assumptions that had previously gone unquestioned. The speaker frames metacognition as a useful starting point, but stresses that its significance changes when institutional and social conditions are taken into account. This argument is refined through a comparison between differentiated instruction and academic rigour, where apparently similar outcomes are shown to emerge from different underlying processes. When the discussion shifts to curriculum alignment, participants distinguish correlation from explanation and consider whether the observed pattern could have been produced by another factor. They then evaluate summative evaluation, acknowledging its potential benefits while also examining the trade-offs that a narrower analysis might overlook. The final concept, cognitive development, allows the group to connect the case with wider patterns without claiming that one example proves a general rule. Throughout the listening, speakers paraphrase earlier points, qualify conclusions, and use cause, contrast, and conditional reasoning to build a more analytical account.",
+    "questions": [
+      {
+        "question_id": "VOC_7_0_7_5_EDUCATION_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key education terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key education terms in context and analyse how they relate to one another.",
+          "To understand the education terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_EDUCATION_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "metacognition",
+        "accepted_answers": [
+          "metacognition"
+        ],
+        "explanation": "The transcript introduces metacognition first."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_EDUCATION_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "cognitive development",
+        "accepted_answers": [
+          "cognitive development"
+        ],
+        "explanation": "The transcript presents cognitive development as the final concept."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_EDUCATION_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with academic rigour?",
+        "options": [
+          "differentiated instruction",
+          "curriculum alignment",
+          "summative evaluation",
+          "cognitive development"
+        ],
+        "correct_answer": "curriculum alignment",
+        "accepted_answers": [
+          "curriculum alignment"
+        ],
+        "explanation": "The transcript explicitly places academic rigour in comparison with curriculum alignment."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_EDUCATION_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_EDUCATION_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before cognitive development?",
+        "options": [
+          "metacognition",
+          "academic rigour",
+          "summative evaluation",
+          "differentiated instruction"
+        ],
+        "correct_answer": "summative evaluation",
+        "accepted_answers": [
+          "summative evaluation"
+        ],
+        "explanation": "The transcript discusses summative evaluation before moving to cognitive development."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_EDUCATION_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_7_0_7_5_EDUCATION_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "metacognition"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “metacognition”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_EDUCATION_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "academic rigour"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “academic rigour”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_EDUCATION_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "summative evaluation"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “summative evaluation”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_7_0_7_5_EDUCATION",

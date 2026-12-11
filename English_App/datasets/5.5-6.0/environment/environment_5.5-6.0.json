@@ -21,9 +21,18 @@
       "accepted_forms": [
         "sustainable"
       ],
-      "example": "The lesson uses “sustainable” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at B2 foundation level.",
+      "example": "The class discussed sustainable in a practical environment example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does sustainable relate to this environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect sustainable to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to environment.",
       "part_of_speech": "adjective"
     },
     {
@@ -35,9 +44,18 @@
       "accepted_forms": [
         "emission"
       ],
-      "example": "The lesson uses “emission” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at B2 foundation level.",
+      "example": "The class discussed emission in a practical environment example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does emission relate to this environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect emission to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to environment.",
       "part_of_speech": "noun"
     },
     {
@@ -49,9 +67,18 @@
       "accepted_forms": [
         "renewable energy"
       ],
-      "example": "The lesson uses “renewable energy” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at B2 foundation level.",
+      "example": "The class discussed renewable energy in a practical environment example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does renewable energy relate to this environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect renewable energy to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to environment.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -63,9 +90,18 @@
       "accepted_forms": [
         "conservation"
       ],
-      "example": "The lesson uses “conservation” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at B2 foundation level.",
+      "example": "The class discussed conservation in a practical environment example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does conservation relate to this environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect conservation to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to environment.",
       "part_of_speech": "noun"
     },
     {
@@ -77,9 +113,18 @@
       "accepted_forms": [
         "landfill"
       ],
-      "example": "The lesson uses “landfill” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at B2 foundation level.",
+      "example": "The class discussed landfill in a practical environment example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does landfill relate to this environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect landfill to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to environment.",
       "part_of_speech": "noun"
     },
     {
@@ -91,29 +136,165 @@
       "accepted_forms": [
         "biodegradable"
       ],
-      "example": "The lesson uses “biodegradable” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at B2 foundation level.",
+      "example": "The class discussed biodegradable in a practical environment example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does biodegradable relate to this environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect biodegradable to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to environment.",
       "part_of_speech": "adjective"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_5_5_6_0_ENVIRONMENT",
-    "transcript": "",
-    "questions": []
+    "transcript": "In a workshop on environment, the speaker begins with sustainable and asks participants to connect the term with a realistic example. The group then considers emission, noting that its effects may differ across people and situations. Next, they compare renewable energy with conservation so that the distinction is clear rather than purely theoretical. A participant argues that landfill deserves attention because it can influence decisions over time. The speaker closes by linking these points to biodegradable. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nThe discussion is set at a coastal town council, where residents and environmental officers are reviewing environmental planning. They begin with sustainable, which is presented through an everyday example rather than a definition alone. When emission is introduced, the speaker explains why it matters and how it can influence people's choices. The group then considers renewable energy; although it may bring benefits, it can also create a practical difficulty. This leads to conservation, because the participants want to compare two possible responses. They also discuss landfill, showing that one decision may have both a short-term advantage and a longer-term effect. By the time biodegradable is mentioned, the group has enough information to suggest a reasonable action. Overall, the listening links the vocabulary to one realistic situation, using cause, contrast, and consequence so that the terms are heard as part of a connected conversation.",
+    "questions": [
+      {
+        "question_id": "VOC_5_5_6_0_ENVIRONMENT_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key environment terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key environment terms in context and analyse how they relate to one another.",
+          "To understand the environment terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_ENVIRONMENT_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "sustainable",
+        "accepted_answers": [
+          "sustainable"
+        ],
+        "explanation": "The transcript introduces sustainable first."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_ENVIRONMENT_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "biodegradable",
+        "accepted_answers": [
+          "biodegradable"
+        ],
+        "explanation": "The transcript presents biodegradable as the final concept."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_ENVIRONMENT_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with renewable energy?",
+        "options": [
+          "emission",
+          "conservation",
+          "landfill",
+          "biodegradable"
+        ],
+        "correct_answer": "conservation",
+        "accepted_answers": [
+          "conservation"
+        ],
+        "explanation": "The transcript explicitly places renewable energy in comparison with conservation."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_ENVIRONMENT_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_ENVIRONMENT_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before biodegradable?",
+        "options": [
+          "sustainable",
+          "renewable energy",
+          "landfill",
+          "emission"
+        ],
+        "correct_answer": "landfill",
+        "accepted_answers": [
+          "landfill"
+        ],
+        "explanation": "The transcript discusses landfill before moving to biodegradable."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_ENVIRONMENT_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_5_5_6_0_ENVIRONMENT_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "sustainable"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “sustainable”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_ENVIRONMENT_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "renewable energy"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “renewable energy”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_ENVIRONMENT_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "landfill"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “landfill”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_5_5_6_0_ENVIRONMENT",
-      "source": "upload",
-      "file_name": "",
+      "source": "tts",
+      "file_name": "AUD_VOC_5_5_6_0_ENVIRONMENT.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate_hz": null,
+      "duration_seconds": 95.375,
+      "sample_rate_hz": 24000,
       "channels": 1,
       "approval_status": "pending",
-      "status": "pending_review"
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
     }
   ],
   "topic_id": "environment"

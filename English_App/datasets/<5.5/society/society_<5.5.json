@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "community",
       "description_vi": "cộng đồng",
-      "explanation_en": "a band-appropriate society concept referring to cộng đồng",
+      "explanation_en": "A group of people connected by place, interests or shared identity.",
       "ipa": "/kəmjˈuːnɪti/",
       "accepted_forms": [
         "community"
       ],
-      "example": "The lesson uses “community” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at B1 core level.",
+      "example": "The class discussed community in a practical society example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does community relate to this society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect community to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to society.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_002",
       "headword": "neighbourhood",
       "description_vi": "khu dân cư",
-      "explanation_en": "a band-appropriate society concept referring to khu dân cư",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/nˈe‍ɪbəhˌʊd/",
       "accepted_forms": [
         "neighbourhood"
       ],
-      "example": "The lesson uses “neighbourhood” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at B1 core level.",
+      "example": "The class discussed neighbourhood in a practical society example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does neighbourhood relate to this society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect neighbourhood to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to society.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_003",
       "headword": "volunteer",
       "description_vi": "tình nguyện viên",
-      "explanation_en": "a band-appropriate society concept referring to tình nguyện viên",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/vˌɒləntˈi‍ə/",
       "accepted_forms": [
         "volunteer"
       ],
-      "example": "The lesson uses “volunteer” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at B1 core level.",
+      "example": "The class discussed volunteer in a practical society example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does volunteer relate to this society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect volunteer to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to society.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_004",
       "headword": "public service",
       "description_vi": "dịch vụ công",
-      "explanation_en": "a band-appropriate society concept referring to dịch vụ công",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/pˈʌblɪk sˈɜːvɪs/",
       "accepted_forms": [
         "public service"
       ],
-      "example": "The lesson uses “public service” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at B1 core level.",
+      "example": "The class discussed public service in a practical society example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does public service relate to this society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect public service to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to society.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "population",
       "description_vi": "dân số",
-      "explanation_en": "a band-appropriate society concept referring to dân số",
+      "explanation_en": "The people living in a particular area or belonging to a particular group.",
       "ipa": "/pˌɒpjʊlˈe‍ɪʃən/",
       "accepted_forms": [
         "population"
       ],
-      "example": "The lesson uses “population” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at B1 core level.",
+      "example": "The class discussed population in a practical society example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does population relate to this society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect population to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to society.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_006",
       "headword": "equal",
       "description_vi": "bình đẳng",
-      "explanation_en": "a band-appropriate society concept referring to bình đẳng",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˈiːkwə‍l/",
       "accepted_forms": [
         "equal"
       ],
-      "example": "The lesson uses “equal” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at B1 core level.",
+      "example": "The class discussed equal in a practical society example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does equal relate to this society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect equal to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to society.",
       "part_of_speech": "adjective"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC__5_5_SOCIETY",
-    "transcript": "",
-    "questions": []
+    "transcript": "A teacher leads a short discussion about society. The first idea is community, which the class connects to everyday situations. They then talk about neighbourhood and compare it with volunteer. One student gives an example of public service, and another explains why population can affect people's choices. At the end, the teacher introduces equal. The main message is to understand the terms in context and use evidence from the specific situation before making a broad claim.\n\nThe situation takes place at a city community forum. Residents and local officials are talking about social policy. They first discuss community. One person gives a simple example from daily life. Next, they mention neighbourhood because it affects what people do. They also talk about volunteer, and they explain one clear problem connected with it. After that, the group looks at public service. Some people think it is useful, but others say it can cause difficulties. The speaker then introduces population. A participant explains how it changes a normal decision. Finally, they discuss equal. The group agrees that people should understand these ideas before they make a choice. The discussion stays practical and uses familiar examples, so listeners can connect each term with the topic instead of learning the words separately.",
+    "questions": [
+      {
+        "question_id": "VOC__5_5_SOCIETY_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key society terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key society terms in context and analyse how they relate to one another.",
+          "To understand the society terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC__5_5_SOCIETY_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "community",
+        "accepted_answers": [
+          "community"
+        ],
+        "explanation": "The transcript introduces community first."
+      },
+      {
+        "question_id": "VOC__5_5_SOCIETY_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "equal",
+        "accepted_answers": [
+          "equal"
+        ],
+        "explanation": "The transcript presents equal as the final concept."
+      },
+      {
+        "question_id": "VOC__5_5_SOCIETY_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with volunteer?",
+        "options": [
+          "neighbourhood",
+          "public service",
+          "population",
+          "equal"
+        ],
+        "correct_answer": "public service",
+        "accepted_answers": [
+          "public service"
+        ],
+        "explanation": "The transcript explicitly places volunteer in comparison with public service."
+      },
+      {
+        "question_id": "VOC__5_5_SOCIETY_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC__5_5_SOCIETY_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before equal?",
+        "options": [
+          "community",
+          "volunteer",
+          "population",
+          "neighbourhood"
+        ],
+        "correct_answer": "population",
+        "accepted_answers": [
+          "population"
+        ],
+        "explanation": "The transcript discusses population before moving to equal."
+      },
+      {
+        "question_id": "VOC__5_5_SOCIETY_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC__5_5_SOCIETY_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "community"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “community”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_SOCIETY_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "volunteer"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “volunteer”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_SOCIETY_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "population"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “population”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC__5_5_SOCIETY",

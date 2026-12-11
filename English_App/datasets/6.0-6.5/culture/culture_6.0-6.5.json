@@ -16,104 +16,285 @@
       "item_id": "VOC_001",
       "headword": "cultural assimilation",
       "description_vi": "đồng hóa văn hóa",
-      "explanation_en": "a band-appropriate culture concept referring to đồng hóa văn hóa",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kˈʌlt‍ʃəɹə‍l ɐsˌɪmɪlˈe‍ɪʃən/",
       "accepted_forms": [
         "cultural assimilation"
       ],
-      "example": "The lesson uses “cultural assimilation” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at B2 upper level.",
+      "example": "The discussion used cultural assimilation to explain an important issue in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say cultural assimilation is central to this culture problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at cultural assimilation helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a culture context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "intangible heritage",
       "description_vi": "di sản phi vật thể",
-      "explanation_en": "a band-appropriate culture concept referring to di sản phi vật thể",
+      "explanation_en": "Cultural or natural traditions, places and practices passed from one generation to another.",
       "ipa": "/ɪntˈand‍ʒɪbə‍l hˈɛɹɪtɪd‍ʒ/",
       "accepted_forms": [
         "intangible heritage"
       ],
-      "example": "The lesson uses “intangible heritage” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at B2 upper level.",
+      "example": "The discussion used intangible heritage to explain an important issue in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say intangible heritage is central to this culture problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at intangible heritage helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a culture context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "cultural representation",
       "description_vi": "sự đại diện văn hóa",
-      "explanation_en": "a band-appropriate culture concept referring to sự đại diện văn hóa",
+      "explanation_en": "The way people, groups or ideas are portrayed, expressed or made visible.",
       "ipa": "/kˈʌlt‍ʃəɹə‍l ɹˌɛpɹɪzˈɛntˈe‍ɪʃən/",
       "accepted_forms": [
         "cultural representation"
       ],
-      "example": "The lesson uses “cultural representation” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at B2 upper level.",
+      "example": "The discussion used cultural representation to explain an important issue in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say cultural representation is central to this culture problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at cultural representation helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a culture context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "cross-cultural communication",
       "description_vi": "giao tiếp liên văn hóa",
-      "explanation_en": "a band-appropriate culture concept referring to giao tiếp liên văn hóa",
+      "explanation_en": "The exchange of information, meanings or perspectives between people or groups.",
       "ipa": "/kɹˈɒskˈʌlt‍ʃəɹə‍l kəmjˌuːnɪkˈe‍ɪʃən/",
       "accepted_forms": [
         "cross-cultural communication"
       ],
-      "example": "The lesson uses “cross-cultural communication” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at B2 upper level.",
+      "example": "The discussion used cross-cultural communication to explain an important issue in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say cross-cultural communication is central to this culture problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at cross-cultural communication helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a culture context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "collective memory",
       "description_vi": "ký ức tập thể",
-      "explanation_en": "a band-appropriate culture concept referring to ký ức tập thể",
+      "explanation_en": "Shared or individual ways of remembering and interpreting past events.",
       "ipa": "/kəlˈɛktɪv mˈɛməɹi/",
       "accepted_forms": [
         "collective memory"
       ],
-      "example": "The lesson uses “collective memory” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at B2 upper level.",
+      "example": "The discussion used collective memory to explain an important issue in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say collective memory is central to this culture problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at collective memory helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a culture context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "creative expression",
       "description_vi": "biểu đạt sáng tạo",
-      "explanation_en": "a band-appropriate culture concept referring to biểu đạt sáng tạo",
+      "explanation_en": "The communication of ideas, identity or emotion through language, art or behaviour.",
       "ipa": "/kɹiːˈe‍ɪtɪv ɛkspɹˈɛʃən/",
       "accepted_forms": [
         "creative expression"
       ],
-      "example": "The lesson uses “creative expression” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at B2 upper level.",
+      "example": "The discussion used creative expression to explain an important issue in culture.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say creative expression is central to this culture problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at creative expression helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a culture context.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_6_0_6_5_CULTURE",
-    "transcript": "",
-    "questions": []
+    "transcript": "In a workshop on culture, the speaker begins with cultural assimilation and asks participants to connect the term with a realistic example. The group then considers intangible heritage, noting that its effects may differ across people and situations. Next, they compare cultural representation with cross-cultural communication so that the distinction is clear rather than purely theoretical. A participant argues that collective memory deserves attention because it can influence decisions over time. The speaker closes by linking these points to creative expression. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nAt a local cultural centre, artists and community members are examining a cultural programme after a recent change created several practical concerns. The speaker opens with cultural assimilation, explaining not only what it means in this context but also why it has become relevant. They then turn to intangible heritage, which is compared with cultural representation so that listeners can see how the two ideas overlap while still producing different consequences. Although some participants initially support the current approach, the discussion of cross-cultural communication reveals a weakness that had not been obvious at first. The speaker therefore introduces collective memory as a possible way to respond, while noting that it may solve one problem without removing every risk. Finally, creative expression is used to connect the individual examples to the wider situation. The conversation develops through explanation, comparison, and cause-and-effect reasoning, which allows each target term to appear naturally inside a coherent account of the topic.",
+    "questions": [
+      {
+        "question_id": "VOC_6_0_6_5_CULTURE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key culture terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key culture terms in context and analyse how they relate to one another.",
+          "To understand the culture terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_CULTURE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "cultural assimilation",
+        "accepted_answers": [
+          "cultural assimilation"
+        ],
+        "explanation": "The transcript introduces cultural assimilation first."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_CULTURE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "creative expression",
+        "accepted_answers": [
+          "creative expression"
+        ],
+        "explanation": "The transcript presents creative expression as the final concept."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_CULTURE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with cultural representation?",
+        "options": [
+          "intangible heritage",
+          "cross-cultural communication",
+          "collective memory",
+          "creative expression"
+        ],
+        "correct_answer": "cross-cultural communication",
+        "accepted_answers": [
+          "cross-cultural communication"
+        ],
+        "explanation": "The transcript explicitly places cultural representation in comparison with cross-cultural communication."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_CULTURE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_CULTURE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before creative expression?",
+        "options": [
+          "cultural assimilation",
+          "cultural representation",
+          "collective memory",
+          "intangible heritage"
+        ],
+        "correct_answer": "collective memory",
+        "accepted_answers": [
+          "collective memory"
+        ],
+        "explanation": "The transcript discusses collective memory before moving to creative expression."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_CULTURE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_6_0_6_5_CULTURE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "cultural assimilation"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “cultural assimilation”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_CULTURE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "cultural representation"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “cultural representation”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_CULTURE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "collective memory"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “collective memory”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_6_0_6_5_CULTURE",
-      "source": "upload",
-      "file_name": "",
+      "source": "tts",
+      "file_name": "AUD_VOC_6_0_6_5_CULTURE.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate_hz": null,
+      "duration_seconds": 108.475,
+      "sample_rate_hz": 24000,
       "channels": 1,
       "approval_status": "pending",
-      "status": "pending_review"
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
     }
   ],
   "topic_id": "culture"

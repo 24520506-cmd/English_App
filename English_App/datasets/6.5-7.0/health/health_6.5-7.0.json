@@ -16,104 +16,285 @@
       "item_id": "VOC_001",
       "headword": "healthcare infrastructure",
       "description_vi": "hạ tầng y tế",
-      "explanation_en": "a band-appropriate health concept referring to hạ tầng y tế",
+      "explanation_en": "The underlying systems and facilities needed for an activity or service to function.",
       "ipa": "/hˈɛlθke‍əɹ ˈɪnfɹəstɹˌʌkt‍ʃə/",
       "accepted_forms": [
         "healthcare infrastructure"
       ],
-      "example": "The lesson uses “healthcare infrastructure” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C1 threshold level.",
+      "example": "The discussion used healthcare infrastructure to explain an important issue in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say healthcare infrastructure is central to this health problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at healthcare infrastructure helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a health context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "preventive intervention",
       "description_vi": "can thiệp phòng ngừa",
-      "explanation_en": "a band-appropriate health concept referring to can thiệp phòng ngừa",
+      "explanation_en": "A deliberate action intended to change an outcome or improve a situation.",
       "ipa": "/pɹɪvˈɛntɪv ˌɪntəvˈɛnʃən/",
       "accepted_forms": [
         "preventive intervention"
       ],
-      "example": "The lesson uses “preventive intervention” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C1 threshold level.",
+      "example": "The discussion used preventive intervention to explain an important issue in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say preventive intervention is central to this health problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at preventive intervention helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a health context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "epidemiological trend",
       "description_vi": "xu hướng dịch tễ",
-      "explanation_en": "a band-appropriate health concept referring to xu hướng dịch tễ",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌɛpɪdˌɛmɪəlˈɒd‍ʒɪkə‍l tɹˈɛnd/",
       "accepted_forms": [
         "epidemiological trend"
       ],
-      "example": "The lesson uses “epidemiological trend” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C1 threshold level.",
+      "example": "The discussion used epidemiological trend to explain an important issue in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say epidemiological trend is central to this health problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at epidemiological trend helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a health context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "patient-centred care",
       "description_vi": "chăm sóc lấy bệnh nhân làm trung tâm",
-      "explanation_en": "a band-appropriate health concept referring to chăm sóc lấy bệnh nhân làm trung tâm",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/pˈe‍ɪʃəntsˈɛntəd kˈe‍ə/",
       "accepted_forms": [
         "patient-centred care"
       ],
-      "example": "The lesson uses “patient-centred care” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C1 threshold level.",
+      "example": "The discussion used patient-centred care to explain an important issue in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say patient-centred care is central to this health problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at patient-centred care helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a health context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "non-communicable disease",
       "description_vi": "bệnh không lây nhiễm",
-      "explanation_en": "a band-appropriate health concept referring to bệnh không lây nhiễm",
+      "explanation_en": "A term used in health to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/nˈɒŋkəmjˈuːnɪkəbə‍l dɪzˈiːz/",
       "accepted_forms": [
         "non-communicable disease"
       ],
-      "example": "The lesson uses “non-communicable disease” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C1 threshold level.",
+      "example": "The discussion used non-communicable disease to explain an important issue in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say non-communicable disease is central to this health problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at non-communicable disease helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a health context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "health policy reform",
       "description_vi": "cải cách chính sách y tế",
-      "explanation_en": "a band-appropriate health concept referring to cải cách chính sách y tế",
+      "explanation_en": "A planned set of principles or actions used by an organisation or government.",
       "ipa": "/hˈɛlθ pˈɒlɪsi ɹɪfˈɔːm/",
       "accepted_forms": [
         "health policy reform"
       ],
-      "example": "The lesson uses “health policy reform” accurately in a health discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing health at C1 threshold level.",
+      "example": "The discussion used health policy reform to explain an important issue in health.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say health policy reform is central to this health problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at health policy reform helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a health context.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_6_5_7_0_HEALTH",
-    "transcript": "",
-    "questions": []
+    "transcript": "A seminar on health opens by examining healthcare infrastructure as a useful starting point rather than a complete explanation. The speaker then links preventive intervention to differences in context, warning that the same pattern may have unequal effects. When the group turns to epidemiological trend, they contrast it with patient-centred care to show how apparently similar ideas can lead to different interpretations. Attention then shifts to non-communicable disease, which one participant describes as important for understanding longer-term consequences. Finally, the discussion considers health policy reform and how it interacts with the earlier concepts. The seminar concludes that strong analysis should distinguish evidence, interpretation and assumption, and should use evidence from the specific context before making broad claims.\n\nDuring a review at a neighbourhood health clinic, doctors and residents consider community health from several perspectives because a simple solution has proved insufficient. The discussion begins with healthcare infrastructure; while the term appears straightforward, its practical effect depends on who is affected and under what conditions. This becomes clearer when preventive intervention is contrasted with epidemiological trend, since the two concepts may interact even though they describe different parts of the situation. The speaker then examines patient-centred care, arguing that its value cannot be judged without considering both immediate outcomes and longer-term consequences. A further complication arises with non-communicable disease: although it may improve one aspect of the problem, it can create trade-offs elsewhere. By introducing health policy reform, the group moves from isolated examples to a broader interpretation of the issue. Rather than accepting the first explanation, participants compare evidence, qualify their claims, and identify the circumstances in which a different conclusion might be justified.",
+    "questions": [
+      {
+        "question_id": "VOC_6_5_7_0_HEALTH_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key health terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key health terms in context and analyse how they relate to one another.",
+          "To understand the health terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_HEALTH_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "healthcare infrastructure",
+        "accepted_answers": [
+          "healthcare infrastructure"
+        ],
+        "explanation": "The transcript introduces healthcare infrastructure first."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_HEALTH_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "health policy reform",
+        "accepted_answers": [
+          "health policy reform"
+        ],
+        "explanation": "The transcript presents health policy reform as the final concept."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_HEALTH_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with epidemiological trend?",
+        "options": [
+          "preventive intervention",
+          "patient-centred care",
+          "non-communicable disease",
+          "health policy reform"
+        ],
+        "correct_answer": "patient-centred care",
+        "accepted_answers": [
+          "patient-centred care"
+        ],
+        "explanation": "The transcript explicitly places epidemiological trend in comparison with patient-centred care."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_HEALTH_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_HEALTH_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before health policy reform?",
+        "options": [
+          "healthcare infrastructure",
+          "epidemiological trend",
+          "non-communicable disease",
+          "preventive intervention"
+        ],
+        "correct_answer": "non-communicable disease",
+        "accepted_answers": [
+          "non-communicable disease"
+        ],
+        "explanation": "The transcript discusses non-communicable disease before moving to health policy reform."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_HEALTH_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_6_5_7_0_HEALTH_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "healthcare infrastructure"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “healthcare infrastructure”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_HEALTH_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "epidemiological trend"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “epidemiological trend”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_HEALTH_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "non-communicable disease"
+      ],
+      "context": "You are discussing health and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “non-communicable disease”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_6_5_7_0_HEALTH",
-      "source": "upload",
-      "file_name": "",
+      "source": "tts",
+      "file_name": "AUD_VOC_6_5_7_0_HEALTH.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate_hz": null,
+      "duration_seconds": 120.85,
+      "sample_rate_hz": 24000,
       "channels": 1,
       "approval_status": "pending",
-      "status": "pending_review"
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
     }
   ],
   "topic_id": "health"

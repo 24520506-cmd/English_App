@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "precarious employment",
       "description_vi": "việc làm bấp bênh",
-      "explanation_en": "a band-appropriate work concept referring to việc làm bấp bênh",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/pɹɪkˈe‍əɹi‍əs ɛmplˈɔ‍ɪmənt/",
       "accepted_forms": [
         "precarious employment"
       ],
-      "example": "The lesson uses “precarious employment” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at C1 core level.",
+      "example": "The seminar examined how precarious employment can shape outcomes and competing interpretations in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating precarious employment as a simple explanation for a more complex work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use precarious employment more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in work.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "organisational restructuring",
       "description_vi": "tái cấu trúc tổ chức",
-      "explanation_en": "a band-appropriate work concept referring to tái cấu trúc tổ chức",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌɔːɡɐna‍ɪzˈe‍ɪʃənə‍l ɹɪstɹˈʌkt‍ʃəɹɪŋ/",
       "accepted_forms": [
         "organisational restructuring"
       ],
-      "example": "The lesson uses “organisational restructuring” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at C1 core level.",
+      "example": "The seminar examined how organisational restructuring can shape outcomes and competing interpretations in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating organisational restructuring as a simple explanation for a more complex work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use organisational restructuring more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in work.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "workforce displacement",
       "description_vi": "sự thay thế lao động",
-      "explanation_en": "a band-appropriate work concept referring to sự thay thế lao động",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/wˈɜːkfɔːs dɪsplˈe‍ɪsmənt/",
       "accepted_forms": [
         "workforce displacement"
       ],
-      "example": "The lesson uses “workforce displacement” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at C1 core level.",
+      "example": "The seminar examined how workforce displacement can shape outcomes and competing interpretations in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating workforce displacement as a simple explanation for a more complex work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use workforce displacement more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in work.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "collective bargaining",
       "description_vi": "thương lượng tập thể",
-      "explanation_en": "a band-appropriate work concept referring to thương lượng tập thể",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kəlˈɛktɪv bˈɑːɡɪnɪŋ/",
       "accepted_forms": [
         "collective bargaining"
       ],
-      "example": "The lesson uses “collective bargaining” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at C1 core level.",
+      "example": "The seminar examined how collective bargaining can shape outcomes and competing interpretations in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating collective bargaining as a simple explanation for a more complex work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use collective bargaining more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in work.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "occupational autonomy",
       "description_vi": "tính tự chủ nghề nghiệp",
-      "explanation_en": "a band-appropriate work concept referring to tính tự chủ nghề nghiệp",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌɒkjʊpˈe‍ɪʃənə‍l ɔːtˈɒnəmi/",
       "accepted_forms": [
         "occupational autonomy"
       ],
-      "example": "The lesson uses “occupational autonomy” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at C1 core level.",
+      "example": "The seminar examined how occupational autonomy can shape outcomes and competing interpretations in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating occupational autonomy as a simple explanation for a more complex work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use occupational autonomy more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in work.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "human-capital development",
       "description_vi": "phát triển vốn nhân lực",
-      "explanation_en": "a band-appropriate work concept referring to phát triển vốn nhân lực",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/hjˈuːməŋkˈapɪtə‍l dɪvˈɛləpmənt/",
       "accepted_forms": [
         "human-capital development"
       ],
-      "example": "The lesson uses “human-capital development” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at C1 core level.",
+      "example": "The seminar examined how human-capital development can shape outcomes and competing interpretations in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating human-capital development as a simple explanation for a more complex work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use human-capital development more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in work.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_7_0_7_5_WORK",
-    "transcript": "",
-    "questions": []
+    "transcript": "During an advanced seminar on work, the lecturer frames precarious employment as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to organisational restructuring, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes workforce displacement with collective bargaining, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with occupational autonomy: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, human-capital development, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nAt a medium-sized company, managers and employees are reassessing workplace policy after evidence from recent experience challenged several assumptions that had previously gone unquestioned. The speaker frames precarious employment as a useful starting point, but stresses that its significance changes when institutional and social conditions are taken into account. This argument is refined through a comparison between organisational restructuring and workforce displacement, where apparently similar outcomes are shown to emerge from different underlying processes. When the discussion shifts to collective bargaining, participants distinguish correlation from explanation and consider whether the observed pattern could have been produced by another factor. They then evaluate occupational autonomy, acknowledging its potential benefits while also examining the trade-offs that a narrower analysis might overlook. The final concept, human-capital development, allows the group to connect the case with wider patterns without claiming that one example proves a general rule. Throughout the listening, speakers paraphrase earlier points, qualify conclusions, and use cause, contrast, and conditional reasoning to build a more analytical account.",
+    "questions": [
+      {
+        "question_id": "VOC_7_0_7_5_WORK_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key work terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key work terms in context and analyse how they relate to one another.",
+          "To understand the work terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_WORK_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "precarious employment",
+        "accepted_answers": [
+          "precarious employment"
+        ],
+        "explanation": "The transcript introduces precarious employment first."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_WORK_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "human-capital development",
+        "accepted_answers": [
+          "human-capital development"
+        ],
+        "explanation": "The transcript presents human-capital development as the final concept."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_WORK_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with workforce displacement?",
+        "options": [
+          "organisational restructuring",
+          "collective bargaining",
+          "occupational autonomy",
+          "human-capital development"
+        ],
+        "correct_answer": "collective bargaining",
+        "accepted_answers": [
+          "collective bargaining"
+        ],
+        "explanation": "The transcript explicitly places workforce displacement in comparison with collective bargaining."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_WORK_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_WORK_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before human-capital development?",
+        "options": [
+          "precarious employment",
+          "workforce displacement",
+          "occupational autonomy",
+          "organisational restructuring"
+        ],
+        "correct_answer": "occupational autonomy",
+        "accepted_answers": [
+          "occupational autonomy"
+        ],
+        "explanation": "The transcript discusses occupational autonomy before moving to human-capital development."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_WORK_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_7_0_7_5_WORK_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "precarious employment"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “precarious employment”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_WORK_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "workforce displacement"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “workforce displacement”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_WORK_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "occupational autonomy"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “occupational autonomy”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_7_0_7_5_WORK",

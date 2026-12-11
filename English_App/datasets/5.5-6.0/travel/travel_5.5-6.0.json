@@ -16,104 +16,285 @@
       "item_id": "VOC_001",
       "headword": "cultural immersion",
       "description_vi": "hòa mình vào văn hóa",
-      "explanation_en": "a band-appropriate travel concept referring to hòa mình vào văn hóa",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kˈʌlt‍ʃəɹə‍l ɪmˈɜːʃən/",
       "accepted_forms": [
         "cultural immersion"
       ],
-      "example": "The lesson uses “cultural immersion” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at B2 foundation level.",
+      "example": "The class discussed cultural immersion in a practical travel example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does cultural immersion relate to this travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect cultural immersion to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to travel.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "tourist attraction",
       "description_vi": "điểm thu hút du khách",
-      "explanation_en": "a band-appropriate travel concept referring to điểm thu hút du khách",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/tˈʊ‍əɹɪst ɐtɹˈakʃən/",
       "accepted_forms": [
         "tourist attraction"
       ],
-      "example": "The lesson uses “tourist attraction” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at B2 foundation level.",
+      "example": "The class discussed tourist attraction in a practical travel example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does tourist attraction relate to this travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect tourist attraction to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to travel.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "itinerary",
       "description_vi": "lịch trình",
-      "explanation_en": "a band-appropriate travel concept referring to lịch trình",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/a‍ɪtˈɪnəɹəɹi/",
       "accepted_forms": [
         "itinerary"
       ],
-      "example": "The lesson uses “itinerary” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at B2 foundation level.",
+      "example": "The class discussed itinerary in a practical travel example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does itinerary relate to this travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect itinerary to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to travel.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_004",
       "headword": "hospitality",
       "description_vi": "dịch vụ hiếu khách",
-      "explanation_en": "a band-appropriate travel concept referring to dịch vụ hiếu khách",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/hˌɒspɪtˈalɪti/",
       "accepted_forms": [
         "hospitality"
       ],
-      "example": "The lesson uses “hospitality” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at B2 foundation level.",
+      "example": "The class discussed hospitality in a practical travel example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does hospitality relate to this travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect hospitality to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to travel.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_005",
       "headword": "peak season",
       "description_vi": "mùa cao điểm",
-      "explanation_en": "a band-appropriate travel concept referring to mùa cao điểm",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/pˈiːk sˈiːzən/",
       "accepted_forms": [
         "peak season"
       ],
-      "example": "The lesson uses “peak season” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at B2 foundation level.",
+      "example": "The class discussed peak season in a practical travel example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does peak season relate to this travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect peak season to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to travel.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "responsible tourism",
       "description_vi": "du lịch có trách nhiệm",
-      "explanation_en": "a band-appropriate travel concept referring to du lịch có trách nhiệm",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ɹɪspˈɒnsɪbə‍l tˈʊ‍əɹɪzəm/",
       "accepted_forms": [
         "responsible tourism"
       ],
-      "example": "The lesson uses “responsible tourism” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at B2 foundation level.",
+      "example": "The class discussed responsible tourism in a practical travel example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does responsible tourism relate to this travel issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect responsible tourism to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to travel.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_5_5_6_0_TRAVEL",
-    "transcript": "",
-    "questions": []
+    "transcript": "In a workshop on travel, the speaker begins with cultural immersion and asks participants to connect the term with a realistic example. The group then considers tourist attraction, noting that its effects may differ across people and situations. Next, they compare itinerary with hospitality so that the distinction is clear rather than purely theoretical. A participant argues that peak season deserves attention because it can influence decisions over time. The speaker closes by linking these points to responsible tourism. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nThe discussion is set at a regional tourism office, where local guides and visitors are reviewing tourism planning. They begin with cultural immersion, which is presented through an everyday example rather than a definition alone. When tourist attraction is introduced, the speaker explains why it matters and how it can influence people's choices. The group then considers itinerary; although it may bring benefits, it can also create a practical difficulty. This leads to hospitality, because the participants want to compare two possible responses. They also discuss peak season, showing that one decision may have both a short-term advantage and a longer-term effect. By the time responsible tourism is mentioned, the group has enough information to suggest a reasonable action. Overall, the listening links the vocabulary to one realistic situation, using cause, contrast, and consequence so that the terms are heard as part of a connected conversation.",
+    "questions": [
+      {
+        "question_id": "VOC_5_5_6_0_TRAVEL_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key travel terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key travel terms in context and analyse how they relate to one another.",
+          "To understand the travel terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_TRAVEL_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "cultural immersion",
+        "accepted_answers": [
+          "cultural immersion"
+        ],
+        "explanation": "The transcript introduces cultural immersion first."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_TRAVEL_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "responsible tourism",
+        "accepted_answers": [
+          "responsible tourism"
+        ],
+        "explanation": "The transcript presents responsible tourism as the final concept."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_TRAVEL_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with itinerary?",
+        "options": [
+          "tourist attraction",
+          "hospitality",
+          "peak season",
+          "responsible tourism"
+        ],
+        "correct_answer": "hospitality",
+        "accepted_answers": [
+          "hospitality"
+        ],
+        "explanation": "The transcript explicitly places itinerary in comparison with hospitality."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_TRAVEL_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_TRAVEL_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before responsible tourism?",
+        "options": [
+          "cultural immersion",
+          "itinerary",
+          "peak season",
+          "tourist attraction"
+        ],
+        "correct_answer": "peak season",
+        "accepted_answers": [
+          "peak season"
+        ],
+        "explanation": "The transcript discusses peak season before moving to responsible tourism."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_TRAVEL_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_5_5_6_0_TRAVEL_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "cultural immersion"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “cultural immersion”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_TRAVEL_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "itinerary"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “itinerary”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_TRAVEL_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "peak season"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “peak season”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_5_5_6_0_TRAVEL",
-      "source": "upload",
-      "file_name": "",
+      "source": "tts",
+      "file_name": "AUD_VOC_5_5_6_0_TRAVEL.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate_hz": null,
+      "duration_seconds": 95.8,
+      "sample_rate_hz": 24000,
       "channels": 1,
       "approval_status": "pending",
-      "status": "pending_review"
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
     }
   ],
   "topic_id": "travel"

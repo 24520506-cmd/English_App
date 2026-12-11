@@ -21,9 +21,18 @@
       "accepted_forms": [
         "academic achievement"
       ],
-      "example": "The lesson uses “academic achievement” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at B2 upper level.",
+      "example": "The discussion used academic achievement to explain an important issue in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say academic achievement is central to this education problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at academic achievement helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a education context.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -35,9 +44,18 @@
       "accepted_forms": [
         "critical thinking"
       ],
-      "example": "The lesson uses “critical thinking” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at B2 upper level.",
+      "example": "The discussion used critical thinking to explain an important issue in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say critical thinking is central to this education problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at critical thinking helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a education context.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -49,9 +67,18 @@
       "accepted_forms": [
         "lifelong learning"
       ],
-      "example": "The lesson uses “lifelong learning” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at B2 upper level.",
+      "example": "The discussion used lifelong learning to explain an important issue in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say lifelong learning is central to this education problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at lifelong learning helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a education context.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -63,9 +90,18 @@
       "accepted_forms": [
         "tuition fees"
       ],
-      "example": "The lesson uses “tuition fees” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at B2 upper level.",
+      "example": "The discussion used tuition fees to explain an important issue in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say tuition fees is central to this education problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at tuition fees helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a education context.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -77,9 +113,18 @@
       "accepted_forms": [
         "learning outcomes"
       ],
-      "example": "The lesson uses “learning outcomes” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at B2 upper level.",
+      "example": "The discussion used learning outcomes to explain an important issue in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say learning outcomes is central to this education problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at learning outcomes helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a education context.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -91,29 +136,165 @@
       "accepted_forms": [
         "distance learning"
       ],
-      "example": "The lesson uses “distance learning” accurately in a education discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing education at B2 upper level.",
+      "example": "The discussion used distance learning to explain an important issue in education.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say distance learning is central to this education problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at distance learning helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a education context.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_6_0_6_5_EDUCATION",
-    "transcript": "",
-    "questions": []
+    "transcript": "In a workshop on education, the speaker begins with academic achievement and asks participants to connect the term with a realistic example. The group then considers critical thinking, noting that its effects may differ across people and situations. Next, they compare lifelong learning with tuition fees so that the distinction is clear rather than purely theoretical. A participant argues that learning outcomes deserves attention because it can influence decisions over time. The speaker closes by linking these points to distance learning. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nAt a public college, teachers and students are examining learning policy after a recent change created several practical concerns. The speaker opens with academic achievement, explaining not only what it means in this context but also why it has become relevant. They then turn to critical thinking, which is compared with lifelong learning so that listeners can see how the two ideas overlap while still producing different consequences. Although some participants initially support the current approach, the discussion of tuition fees reveals a weakness that had not been obvious at first. The speaker therefore introduces learning outcomes as a possible way to respond, while noting that it may solve one problem without removing every risk. Finally, distance learning is used to connect the individual examples to the wider situation. The conversation develops through explanation, comparison, and cause-and-effect reasoning, which allows each target term to appear naturally inside a coherent account of the topic.",
+    "questions": [
+      {
+        "question_id": "VOC_6_0_6_5_EDUCATION_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key education terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key education terms in context and analyse how they relate to one another.",
+          "To understand the education terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_EDUCATION_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "academic achievement",
+        "accepted_answers": [
+          "academic achievement"
+        ],
+        "explanation": "The transcript introduces academic achievement first."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_EDUCATION_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "distance learning",
+        "accepted_answers": [
+          "distance learning"
+        ],
+        "explanation": "The transcript presents distance learning as the final concept."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_EDUCATION_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with lifelong learning?",
+        "options": [
+          "critical thinking",
+          "tuition fees",
+          "learning outcomes",
+          "distance learning"
+        ],
+        "correct_answer": "tuition fees",
+        "accepted_answers": [
+          "tuition fees"
+        ],
+        "explanation": "The transcript explicitly places lifelong learning in comparison with tuition fees."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_EDUCATION_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_EDUCATION_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before distance learning?",
+        "options": [
+          "academic achievement",
+          "lifelong learning",
+          "learning outcomes",
+          "critical thinking"
+        ],
+        "correct_answer": "learning outcomes",
+        "accepted_answers": [
+          "learning outcomes"
+        ],
+        "explanation": "The transcript discusses learning outcomes before moving to distance learning."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_EDUCATION_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_6_0_6_5_EDUCATION_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "academic achievement"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “academic achievement”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_EDUCATION_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "lifelong learning"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “lifelong learning”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_EDUCATION_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "learning outcomes"
+      ],
+      "context": "You are discussing education and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “learning outcomes”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_6_0_6_5_EDUCATION",
-      "source": "upload",
-      "file_name": "",
+      "source": "tts",
+      "file_name": "AUD_VOC_6_0_6_5_EDUCATION.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate_hz": null,
+      "duration_seconds": 102.075,
+      "sample_rate_hz": 24000,
       "channels": 1,
       "approval_status": "pending",
-      "status": "pending_review"
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
     }
   ],
   "topic_id": "education"

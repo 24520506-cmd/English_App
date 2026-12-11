@@ -3,7 +3,7 @@
   "lesson_id": "VOC_8__WORK",
   "version": 1,
   "title": "Work Vocabulary — Band 8+",
-  "band_id": "8_PLUS",
+  "band_id": "8_0_PLUS",
   "band": "8+",
   "cefr_reference": "C2",
   "difficulty_tier": "C2",
@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "labour-process indeterminacy",
       "description_vi": "tính bất định của quá trình lao động",
-      "explanation_en": "a band-appropriate work concept referring to tính bất định của quá trình lao động",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/lˈe‍ɪbəpɹˈə‍ʊsɛs ˌɪndɪtˈɜːmɪnəsi/",
       "accepted_forms": [
         "labour-process indeterminacy"
       ],
-      "example": "The lesson uses “labour-process indeterminacy” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at C2 level.",
+      "example": "The seminar examined how labour-process indeterminacy can shape outcomes and competing interpretations in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating labour-process indeterminacy as a simple explanation for a more complex work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use labour-process indeterminacy more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in work.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "post-Fordist organisation",
       "description_vi": "tổ chức hậu Ford",
-      "explanation_en": "a band-appropriate work concept referring to tổ chức hậu Ford",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/pˈə‍ʊstfˈɔːdɪst ˌɔːɡɐna‍ɪzˈe‍ɪʃən/",
       "accepted_forms": [
         "post-Fordist organisation"
       ],
-      "example": "The lesson uses “post-Fordist organisation” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at C2 level.",
+      "example": "The seminar examined how post-Fordist organisation can shape outcomes and competing interpretations in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating post-Fordist organisation as a simple explanation for a more complex work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use post-Fordist organisation more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in work.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "occupational closure",
       "description_vi": "sự khép kín nghề nghiệp",
-      "explanation_en": "a band-appropriate work concept referring to sự khép kín nghề nghiệp",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌɒkjʊpˈe‍ɪʃənə‍l klˈə‍ʊʒə/",
       "accepted_forms": [
         "occupational closure"
       ],
-      "example": "The lesson uses “occupational closure” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at C2 level.",
+      "example": "The seminar examined how occupational closure can shape outcomes and competing interpretations in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating occupational closure as a simple explanation for a more complex work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use occupational closure more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in work.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "managerial governmentality",
       "description_vi": "quản trị tính bằng quản lý",
-      "explanation_en": "a band-appropriate work concept referring to quản trị tính bằng quản lý",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/mˌanɐd‍ʒˈi‍əɹiə‍l ɡˌʌvənmˈɛntˈalɪti/",
       "accepted_forms": [
         "managerial governmentality"
       ],
-      "example": "The lesson uses “managerial governmentality” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at C2 level.",
+      "example": "The seminar examined how managerial governmentality can shape outcomes and competing interpretations in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating managerial governmentality as a simple explanation for a more complex work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use managerial governmentality more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in work.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "institutional bricolage",
       "description_vi": "sự chắp ghép thể chế",
-      "explanation_en": "a band-appropriate work concept referring to sự chắp ghép thể chế",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌɪnstɪtjˈuːʃənə‍l bɹˈɪkɒlɪd‍ʒ/",
       "accepted_forms": [
         "institutional bricolage"
       ],
-      "example": "The lesson uses “institutional bricolage” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at C2 level.",
+      "example": "The seminar examined how institutional bricolage can shape outcomes and competing interpretations in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating institutional bricolage as a simple explanation for a more complex work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use institutional bricolage more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in work.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "commodification of labour",
       "description_vi": "hàng hóa hóa lao động",
-      "explanation_en": "a band-appropriate work concept referring to hàng hóa hóa lao động",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kəmˌɒdɪfɪkˈe‍ɪʃən ɒv lˈe‍ɪbə/",
       "accepted_forms": [
         "commodification of labour"
       ],
-      "example": "The lesson uses “commodification of labour” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at C2 level.",
+      "example": "The seminar examined how commodification of labour can shape outcomes and competing interpretations in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating commodification of labour as a simple explanation for a more complex work issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use commodification of labour more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in work.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_8__WORK",
-    "transcript": "",
-    "questions": []
+    "transcript": "An expert discussion of work begins by treating labour-process indeterminacy as a contested analytical category whose explanatory value depends on how it is defined and operationalised. The speaker then introduces post-Fordist organisation, noting that observations which appear equivalent at first glance may reflect different mechanisms once institutional context is taken seriously. To clarify this problem, the seminar places occupational closure alongside managerial governmentality; the comparison reveals how theoretical assumptions can shape what counts as relevant evidence. The analysis becomes more demanding when institutional bricolage is considered, because its effects may be recursive, indirect or unevenly distributed across cases. The final concept, commodification of labour, is presented not as a conclusion but as a way of reorganising the earlier evidence. The speaker ultimately argues that sophisticated analysis requires provisional judgments, careful use of evidence from the specific context, and willingness to revise claims when alternative explanations account for the same observations more convincingly.\n\nThe seminar at a medium-sized company approaches workplace policy as a contested field in which definitions, evidence, and interpretation are mutually dependent rather than neatly separable. The speaker initially uses labour-process indeterminacy to establish an analytical frame, yet immediately qualifies its explanatory reach by asking what assumptions make the category meaningful in the first place. This problem becomes more pronounced when post-Fordist organisation is set against occupational closure: what appears to be a straightforward contrast may dissolve once causal mechanisms, institutional incentives, and asymmetries of power are examined simultaneously. The treatment of managerial governmentality complicates the analysis further, because its consequences can be recursive—altering the very conditions through which later evidence is interpreted. Participants then scrutinise institutional bricolage, not simply in terms of whether it works, but according to whose interests it serves, which costs remain hidden, and what alternative account could explain the same observations. The final concept, commodification of labour, is used to synthesise the discussion without closing it down. Consequently, the listening employs subordination, nominalisation, concession, and multi-layered qualification, requiring listeners to track relationships between claims rather than merely identify isolated facts.",
+    "questions": [
+      {
+        "question_id": "VOC_8__WORK_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key work terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key work terms in context and analyse how they relate to one another.",
+          "To understand the work terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_8__WORK_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "labour-process indeterminacy",
+        "accepted_answers": [
+          "labour-process indeterminacy"
+        ],
+        "explanation": "The transcript introduces labour-process indeterminacy first."
+      },
+      {
+        "question_id": "VOC_8__WORK_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "commodification of labour",
+        "accepted_answers": [
+          "commodification of labour"
+        ],
+        "explanation": "The transcript presents commodification of labour as the final concept."
+      },
+      {
+        "question_id": "VOC_8__WORK_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with occupational closure?",
+        "options": [
+          "post-Fordist organisation",
+          "managerial governmentality",
+          "institutional bricolage",
+          "commodification of labour"
+        ],
+        "correct_answer": "managerial governmentality",
+        "accepted_answers": [
+          "managerial governmentality"
+        ],
+        "explanation": "The transcript explicitly places occupational closure in comparison with managerial governmentality."
+      },
+      {
+        "question_id": "VOC_8__WORK_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_8__WORK_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before commodification of labour?",
+        "options": [
+          "labour-process indeterminacy",
+          "occupational closure",
+          "institutional bricolage",
+          "post-Fordist organisation"
+        ],
+        "correct_answer": "institutional bricolage",
+        "accepted_answers": [
+          "institutional bricolage"
+        ],
+        "explanation": "The transcript discusses institutional bricolage before moving to commodification of labour."
+      },
+      {
+        "question_id": "VOC_8__WORK_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_8__WORK_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "labour-process indeterminacy"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “labour-process indeterminacy”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_8__WORK_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "occupational closure"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “occupational closure”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_8__WORK_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "institutional bricolage"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “institutional bricolage”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_8__WORK",

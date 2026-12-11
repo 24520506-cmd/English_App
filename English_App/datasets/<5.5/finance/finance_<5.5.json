@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "income",
       "description_vi": "thu nhập",
-      "explanation_en": "a band-appropriate finance concept referring to thu nhập",
+      "explanation_en": "Money received by a person or household from work, investments or other sources.",
       "ipa": "/ˈɪŋkʌm/",
       "accepted_forms": [
         "income"
       ],
-      "example": "The lesson uses “income” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at B1 core level.",
+      "example": "The class discussed income in a practical finance example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does income relate to this finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect income to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to finance.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_002",
       "headword": "expense",
       "description_vi": "chi phí",
-      "explanation_en": "a band-appropriate finance concept referring to chi phí",
+      "explanation_en": "Money spent on goods, services or other needs.",
       "ipa": "/ɛkspˈɛns/",
       "accepted_forms": [
         "expense"
       ],
-      "example": "The lesson uses “expense” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at B1 core level.",
+      "example": "The class discussed expense in a practical finance example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does expense relate to this finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect expense to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to finance.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_003",
       "headword": "budget",
       "description_vi": "ngân sách",
-      "explanation_en": "a band-appropriate finance concept referring to ngân sách",
+      "explanation_en": "A plan for how money will be earned, saved and spent.",
       "ipa": "/bˈʌd‍ʒɪt/",
       "accepted_forms": [
         "budget"
       ],
-      "example": "The lesson uses “budget” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at B1 core level.",
+      "example": "The class discussed budget in a practical finance example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does budget relate to this finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect budget to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to finance.",
       "part_of_speech": "noun"
     },
     {
       "item_id": "VOC_004",
       "headword": "save money",
       "description_vi": "tiết kiệm tiền",
-      "explanation_en": "a band-appropriate finance concept referring to tiết kiệm tiền",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/sˈe‍ɪv mˈʌni/",
       "accepted_forms": [
         "save money"
       ],
-      "example": "The lesson uses “save money” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at B1 core level.",
+      "example": "The class discussed save money in a practical finance example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does save money relate to this finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect save money to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to finance.",
       "part_of_speech": "verb phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "afford",
       "description_vi": "có khả năng chi trả",
-      "explanation_en": "a band-appropriate finance concept referring to có khả năng chi trả",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ɐfˈɔːd/",
       "accepted_forms": [
         "afford"
       ],
-      "example": "The lesson uses “afford” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at B1 core level.",
+      "example": "The class discussed afford in a practical finance example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does afford relate to this finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect afford to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to finance.",
       "part_of_speech": "verb"
     },
     {
       "item_id": "VOC_006",
       "headword": "bank account",
       "description_vi": "tài khoản ngân hàng",
-      "explanation_en": "a band-appropriate finance concept referring to tài khoản ngân hàng",
+      "explanation_en": "A term used in finance to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/bˈaŋk ɐkˈa‍ʊnt/",
       "accepted_forms": [
         "bank account"
       ],
-      "example": "The lesson uses “bank account” accurately in a finance discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing finance at B1 core level.",
+      "example": "The class discussed bank account in a practical finance example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does bank account relate to this finance issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect bank account to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to finance.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC__5_5_FINANCE",
-    "transcript": "",
-    "questions": []
+    "transcript": "A teacher leads a short discussion about finance. The first idea is income, which the class connects to everyday situations. They then talk about expense and compare it with budget. One student gives an example of save money, and another explains why afford can affect people's choices. At the end, the teacher introduces bank account. The main message is to understand the terms in context and use evidence from the specific situation before making a broad claim.\n\nThe situation takes place at a financial education workshop. Advisers and young adults are talking about personal financial decisions. They first discuss income. One person gives a simple example from daily life. Next, they mention expense because it affects what people do. They also talk about budget, and they explain one clear problem connected with it. After that, the group looks at save money. Some people think it is useful, but others say it can cause difficulties. The speaker then introduces afford. A participant explains how it changes a normal decision. Finally, they discuss bank account. The group agrees that people should understand these ideas before they make a choice. The discussion stays practical and uses familiar examples, so listeners can connect each term with the topic instead of learning the words separately.",
+    "questions": [
+      {
+        "question_id": "VOC__5_5_FINANCE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key finance terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key finance terms in context and analyse how they relate to one another.",
+          "To understand the finance terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC__5_5_FINANCE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "income",
+        "accepted_answers": [
+          "income"
+        ],
+        "explanation": "The transcript introduces income first."
+      },
+      {
+        "question_id": "VOC__5_5_FINANCE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "bank account",
+        "accepted_answers": [
+          "bank account"
+        ],
+        "explanation": "The transcript presents bank account as the final concept."
+      },
+      {
+        "question_id": "VOC__5_5_FINANCE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with budget?",
+        "options": [
+          "expense",
+          "save money",
+          "afford",
+          "bank account"
+        ],
+        "correct_answer": "save money",
+        "accepted_answers": [
+          "save money"
+        ],
+        "explanation": "The transcript explicitly places budget in comparison with save money."
+      },
+      {
+        "question_id": "VOC__5_5_FINANCE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC__5_5_FINANCE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before bank account?",
+        "options": [
+          "income",
+          "budget",
+          "afford",
+          "expense"
+        ],
+        "correct_answer": "afford",
+        "accepted_answers": [
+          "afford"
+        ],
+        "explanation": "The transcript discusses afford before moving to bank account."
+      },
+      {
+        "question_id": "VOC__5_5_FINANCE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC__5_5_FINANCE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "income"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “income”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_FINANCE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "budget"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “budget”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC__5_5_FINANCE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "afford"
+      ],
+      "context": "You are discussing finance and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “afford”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC__5_5_FINANCE",

@@ -16,104 +16,285 @@
       "item_id": "VOC_001",
       "headword": "sustainable tourism",
       "description_vi": "du lịch bền vững",
-      "explanation_en": "a band-appropriate travel concept referring to du lịch bền vững",
+      "explanation_en": "An approach designed to meet present needs without undermining future capacity.",
       "ipa": "/səstˈe‍ɪnəbə‍l tˈʊ‍əɹɪzəm/",
       "accepted_forms": [
         "sustainable tourism"
       ],
-      "example": "The lesson uses “sustainable tourism” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at B2 upper level.",
+      "example": "The discussion used sustainable tourism to explain an important issue in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say sustainable tourism is central to this travel problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at sustainable tourism helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a travel context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "tourism revenue",
       "description_vi": "doanh thu du lịch",
-      "explanation_en": "a band-appropriate travel concept referring to doanh thu du lịch",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/tˈʊ‍əɹɪzəm ɹˈɛvənjˌuː/",
       "accepted_forms": [
         "tourism revenue"
       ],
-      "example": "The lesson uses “tourism revenue” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at B2 upper level.",
+      "example": "The discussion used tourism revenue to explain an important issue in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say tourism revenue is central to this travel problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at tourism revenue helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a travel context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "local economy",
       "description_vi": "kinh tế địa phương",
-      "explanation_en": "a band-appropriate travel concept referring to kinh tế địa phương",
+      "explanation_en": "A term used in travel to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/lˈə‍ʊkə‍l ɪkˈɒnəmi/",
       "accepted_forms": [
         "local economy"
       ],
-      "example": "The lesson uses “local economy” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at B2 upper level.",
+      "example": "The discussion used local economy to explain an important issue in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say local economy is central to this travel problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at local economy helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a travel context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "overcrowded destination",
       "description_vi": "điểm đến quá tải",
-      "explanation_en": "a band-appropriate travel concept referring to điểm đến quá tải",
+      "explanation_en": "The place a traveller intends to reach.",
       "ipa": "/ˌə‍ʊvəkɹˈa‍ʊdɪd dˌɛstɪnˈe‍ɪʃən/",
       "accepted_forms": [
         "overcrowded destination"
       ],
-      "example": "The lesson uses “overcrowded destination” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at B2 upper level.",
+      "example": "The discussion used overcrowded destination to explain an important issue in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say overcrowded destination is central to this travel problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at overcrowded destination helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a travel context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "cultural authenticity",
       "description_vi": "tính chân thực văn hóa",
-      "explanation_en": "a band-appropriate travel concept referring to tính chân thực văn hóa",
+      "explanation_en": "The perceived genuineness or faithfulness of an experience, practice or representation.",
       "ipa": "/kˈʌlt‍ʃəɹə‍l ɔːθəntˈɪsɪti/",
       "accepted_forms": [
         "cultural authenticity"
       ],
-      "example": "The lesson uses “cultural authenticity” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at B2 upper level.",
+      "example": "The discussion used cultural authenticity to explain an important issue in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say cultural authenticity is central to this travel problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at cultural authenticity helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a travel context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "transport infrastructure",
       "description_vi": "hạ tầng giao thông",
-      "explanation_en": "a band-appropriate travel concept referring to hạ tầng giao thông",
+      "explanation_en": "The underlying systems and facilities needed for an activity or service to function.",
       "ipa": "/tɹˈanspɔːt ˈɪnfɹəstɹˌʌkt‍ʃə/",
       "accepted_forms": [
         "transport infrastructure"
       ],
-      "example": "The lesson uses “transport infrastructure” accurately in a travel discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing travel at B2 upper level.",
+      "example": "The discussion used transport infrastructure to explain an important issue in travel.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say transport infrastructure is central to this travel problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at transport infrastructure helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a travel context.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_6_0_6_5_TRAVEL",
-    "transcript": "",
-    "questions": []
+    "transcript": "In a workshop on travel, the speaker begins with sustainable tourism and asks participants to connect the term with a realistic example. The group then considers tourism revenue, noting that its effects may differ across people and situations. Next, they compare local economy with overcrowded destination so that the distinction is clear rather than purely theoretical. A participant argues that cultural authenticity deserves attention because it can influence decisions over time. The speaker closes by linking these points to transport infrastructure. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nAt a regional tourism office, local guides and visitors are examining tourism planning after a recent change created several practical concerns. The speaker opens with sustainable tourism, explaining not only what it means in this context but also why it has become relevant. They then turn to tourism revenue, which is compared with local economy so that listeners can see how the two ideas overlap while still producing different consequences. Although some participants initially support the current approach, the discussion of overcrowded destination reveals a weakness that had not been obvious at first. The speaker therefore introduces cultural authenticity as a possible way to respond, while noting that it may solve one problem without removing every risk. Finally, transport infrastructure is used to connect the individual examples to the wider situation. The conversation develops through explanation, comparison, and cause-and-effect reasoning, which allows each target term to appear naturally inside a coherent account of the topic.",
+    "questions": [
+      {
+        "question_id": "VOC_6_0_6_5_TRAVEL_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key travel terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key travel terms in context and analyse how they relate to one another.",
+          "To understand the travel terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_TRAVEL_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "sustainable tourism",
+        "accepted_answers": [
+          "sustainable tourism"
+        ],
+        "explanation": "The transcript introduces sustainable tourism first."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_TRAVEL_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "transport infrastructure",
+        "accepted_answers": [
+          "transport infrastructure"
+        ],
+        "explanation": "The transcript presents transport infrastructure as the final concept."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_TRAVEL_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with local economy?",
+        "options": [
+          "tourism revenue",
+          "overcrowded destination",
+          "cultural authenticity",
+          "transport infrastructure"
+        ],
+        "correct_answer": "overcrowded destination",
+        "accepted_answers": [
+          "overcrowded destination"
+        ],
+        "explanation": "The transcript explicitly places local economy in comparison with overcrowded destination."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_TRAVEL_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_TRAVEL_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before transport infrastructure?",
+        "options": [
+          "sustainable tourism",
+          "local economy",
+          "cultural authenticity",
+          "tourism revenue"
+        ],
+        "correct_answer": "cultural authenticity",
+        "accepted_answers": [
+          "cultural authenticity"
+        ],
+        "explanation": "The transcript discusses cultural authenticity before moving to transport infrastructure."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_TRAVEL_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_6_0_6_5_TRAVEL_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "sustainable tourism"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “sustainable tourism”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_TRAVEL_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "local economy"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “local economy”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_TRAVEL_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "cultural authenticity"
+      ],
+      "context": "You are discussing travel and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “cultural authenticity”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_6_0_6_5_TRAVEL",
-      "source": "upload",
-      "file_name": "",
+      "source": "tts",
+      "file_name": "AUD_VOC_6_0_6_5_TRAVEL.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate_hz": null,
+      "duration_seconds": 105.85,
+      "sample_rate_hz": 24000,
       "channels": 1,
       "approval_status": "pending",
-      "status": "pending_review"
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
     }
   ],
   "topic_id": "travel"

@@ -16,104 +16,285 @@
       "item_id": "VOC_001",
       "headword": "cultural identity",
       "description_vi": "bản sắc văn hóa",
-      "explanation_en": "a band-appropriate culture concept referring to bản sắc văn hóa",
+      "explanation_en": "The qualities, affiliations and meanings through which people or groups understand who they are.",
       "ipa": "/kˈʌlt‍ʃəɹə‍l a‍ɪdˈɛntɪti/",
       "accepted_forms": [
         "cultural identity"
       ],
-      "example": "The lesson uses “cultural identity” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at B2 foundation level.",
+      "example": "The class discussed cultural identity in a practical culture example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does cultural identity relate to this culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect cultural identity to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to culture.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "cultural diversity",
       "description_vi": "đa dạng văn hóa",
-      "explanation_en": "a band-appropriate culture concept referring to đa dạng văn hóa",
+      "explanation_en": "The presence and inclusion of different groups, perspectives or forms.",
       "ipa": "/kˈʌlt‍ʃəɹə‍l da‍ɪvˈɜːsɪti/",
       "accepted_forms": [
         "cultural diversity"
       ],
-      "example": "The lesson uses “cultural diversity” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at B2 foundation level.",
+      "example": "The class discussed cultural diversity in a practical culture example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does cultural diversity relate to this culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect cultural diversity to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to culture.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "traditional values",
       "description_vi": "giá trị truyền thống",
-      "explanation_en": "a band-appropriate culture concept referring to giá trị truyền thống",
+      "explanation_en": "A belief, practice or custom passed down over time.",
       "ipa": "/tɹɐdˈɪʃənə‍l vˈaljuːz/",
       "accepted_forms": [
         "traditional values"
       ],
-      "example": "The lesson uses “traditional values” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at B2 foundation level.",
+      "example": "The class discussed traditional values in a practical culture example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does traditional values relate to this culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect traditional values to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to culture.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "cultural exchange",
       "description_vi": "giao lưu văn hóa",
-      "explanation_en": "a band-appropriate culture concept referring to giao lưu văn hóa",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kˈʌlt‍ʃəɹə‍l ɛkst‍ʃˈe‍ɪnd‍ʒ/",
       "accepted_forms": [
         "cultural exchange"
       ],
-      "example": "The lesson uses “cultural exchange” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at B2 foundation level.",
+      "example": "The class discussed cultural exchange in a practical culture example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does cultural exchange relate to this culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect cultural exchange to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to culture.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "preserve heritage",
       "description_vi": "bảo tồn di sản",
-      "explanation_en": "a band-appropriate culture concept referring to bảo tồn di sản",
+      "explanation_en": "Cultural or natural traditions, places and practices passed from one generation to another.",
       "ipa": "/pɹɪzˈɜːv hˈɛɹɪtɪd‍ʒ/",
       "accepted_forms": [
         "preserve heritage"
       ],
-      "example": "The lesson uses “preserve heritage” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at B2 foundation level.",
+      "example": "The class discussed preserve heritage in a practical culture example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does preserve heritage relate to this culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect preserve heritage to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to culture.",
       "part_of_speech": "verb phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "popular culture",
       "description_vi": "văn hóa đại chúng",
-      "explanation_en": "a band-appropriate culture concept referring to văn hóa đại chúng",
+      "explanation_en": "A term used in culture to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/pˈɒpjʊlə kˈʌlt‍ʃə/",
       "accepted_forms": [
         "popular culture"
       ],
-      "example": "The lesson uses “popular culture” accurately in a culture discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing culture at B2 foundation level.",
+      "example": "The class discussed popular culture in a practical culture example.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How does popular culture relate to this culture issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "It helps us explain the situation clearly when we connect popular culture to a real example."
+        }
+      ],
+      "usage_situation": "Use this term when talking about a practical situation related to culture.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_5_5_6_0_CULTURE",
-    "transcript": "",
-    "questions": []
+    "transcript": "In a workshop on culture, the speaker begins with cultural identity and asks participants to connect the term with a realistic example. The group then considers cultural diversity, noting that its effects may differ across people and situations. Next, they compare traditional values with cultural exchange so that the distinction is clear rather than purely theoretical. A participant argues that preserve heritage deserves attention because it can influence decisions over time. The speaker closes by linking these points to popular culture. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nThe discussion is set at a local cultural centre, where artists and community members are reviewing a cultural programme. They begin with cultural identity, which is presented through an everyday example rather than a definition alone. When cultural diversity is introduced, the speaker explains why it matters and how it can influence people's choices. The group then considers traditional values; although it may bring benefits, it can also create a practical difficulty. This leads to cultural exchange, because the participants want to compare two possible responses. They also discuss preserve heritage, showing that one decision may have both a short-term advantage and a longer-term effect. By the time popular culture is mentioned, the group has enough information to suggest a reasonable action. Overall, the listening links the vocabulary to one realistic situation, using cause, contrast, and consequence so that the terms are heard as part of a connected conversation.",
+    "questions": [
+      {
+        "question_id": "VOC_5_5_6_0_CULTURE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key culture terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key culture terms in context and analyse how they relate to one another.",
+          "To understand the culture terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_CULTURE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "cultural identity",
+        "accepted_answers": [
+          "cultural identity"
+        ],
+        "explanation": "The transcript introduces cultural identity first."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_CULTURE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "popular culture",
+        "accepted_answers": [
+          "popular culture"
+        ],
+        "explanation": "The transcript presents popular culture as the final concept."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_CULTURE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with traditional values?",
+        "options": [
+          "cultural diversity",
+          "cultural exchange",
+          "preserve heritage",
+          "popular culture"
+        ],
+        "correct_answer": "cultural exchange",
+        "accepted_answers": [
+          "cultural exchange"
+        ],
+        "explanation": "The transcript explicitly places traditional values in comparison with cultural exchange."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_CULTURE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_CULTURE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before popular culture?",
+        "options": [
+          "cultural identity",
+          "traditional values",
+          "preserve heritage",
+          "cultural diversity"
+        ],
+        "correct_answer": "preserve heritage",
+        "accepted_answers": [
+          "preserve heritage"
+        ],
+        "explanation": "The transcript discusses preserve heritage before moving to popular culture."
+      },
+      {
+        "question_id": "VOC_5_5_6_0_CULTURE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_5_5_6_0_CULTURE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "cultural identity"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “cultural identity”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_CULTURE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "traditional values"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “traditional values”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_5_5_6_0_CULTURE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "preserve heritage"
+      ],
+      "context": "You are discussing culture and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “preserve heritage”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_5_5_6_0_CULTURE",
-      "source": "upload",
-      "file_name": "",
+      "source": "tts",
+      "file_name": "AUD_VOC_5_5_6_0_CULTURE.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate_hz": null,
+      "duration_seconds": 100.375,
+      "sample_rate_hz": 24000,
       "channels": 1,
       "approval_status": "pending",
-      "status": "pending_review"
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
     }
   ],
   "topic_id": "culture"

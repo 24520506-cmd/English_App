@@ -16,104 +16,285 @@
       "item_id": "VOC_001",
       "headword": "labour market",
       "description_vi": "thị trường lao động",
-      "explanation_en": "a band-appropriate work concept referring to thị trường lao động",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/lˈe‍ɪbə mˈɑːkɪt/",
       "accepted_forms": [
         "labour market"
       ],
-      "example": "The lesson uses “labour market” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at B2 upper level.",
+      "example": "The discussion used labour market to explain an important issue in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say labour market is central to this work problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at labour market helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a work context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "professional development",
       "description_vi": "phát triển chuyên môn",
-      "explanation_en": "a band-appropriate work concept referring to phát triển chuyên môn",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/pɹəfˈɛʃənə‍l dɪvˈɛləpmənt/",
       "accepted_forms": [
         "professional development"
       ],
-      "example": "The lesson uses “professional development” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at B2 upper level.",
+      "example": "The discussion used professional development to explain an important issue in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say professional development is central to this work problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at professional development helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a work context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "employee retention",
       "description_vi": "giữ chân nhân viên",
-      "explanation_en": "a band-appropriate work concept referring to giữ chân nhân viên",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ɛmplˈɔ‍ɪiː ɹɪtˈɛnʃən/",
       "accepted_forms": [
         "employee retention"
       ],
-      "example": "The lesson uses “employee retention” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at B2 upper level.",
+      "example": "The discussion used employee retention to explain an important issue in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say employee retention is central to this work problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at employee retention helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a work context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "work-life balance",
       "description_vi": "cân bằng công việc-cuộc sống",
-      "explanation_en": "a band-appropriate work concept referring to cân bằng công việc-cuộc sống",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/wˈɜːklˈa‍ɪf bˈaləns/",
       "accepted_forms": [
         "work-life balance"
       ],
-      "example": "The lesson uses “work-life balance” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at B2 upper level.",
+      "example": "The discussion used work-life balance to explain an important issue in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say work-life balance is central to this work problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at work-life balance helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a work context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "performance appraisal",
       "description_vi": "đánh giá hiệu suất",
-      "explanation_en": "a band-appropriate work concept referring to đánh giá hiệu suất",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/pəfˈɔːməns ɐpɹˈe‍ɪzə‍l/",
       "accepted_forms": [
         "performance appraisal"
       ],
-      "example": "The lesson uses “performance appraisal” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at B2 upper level.",
+      "example": "The discussion used performance appraisal to explain an important issue in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say performance appraisal is central to this work problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at performance appraisal helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a work context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "occupational stress",
       "description_vi": "căng thẳng nghề nghiệp",
-      "explanation_en": "a band-appropriate work concept referring to căng thẳng nghề nghiệp",
+      "explanation_en": "A term used in work to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌɒkjʊpˈe‍ɪʃənə‍l stɹˈɛs/",
       "accepted_forms": [
         "occupational stress"
       ],
-      "example": "The lesson uses “occupational stress” accurately in a work discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing work at B2 upper level.",
+      "example": "The discussion used occupational stress to explain an important issue in work.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say occupational stress is central to this work problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at occupational stress helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a work context.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_6_0_6_5_WORK",
-    "transcript": "",
-    "questions": []
+    "transcript": "In a workshop on work, the speaker begins with labour market and asks participants to connect the term with a realistic example. The group then considers professional development, noting that its effects may differ across people and situations. Next, they compare employee retention with work-life balance so that the distinction is clear rather than purely theoretical. A participant argues that performance appraisal deserves attention because it can influence decisions over time. The speaker closes by linking these points to occupational stress. The final recommendation is to use evidence from the specific context before drawing a broad conclusion.\n\nAt a medium-sized company, managers and employees are examining workplace policy after a recent change created several practical concerns. The speaker opens with labour market, explaining not only what it means in this context but also why it has become relevant. They then turn to professional development, which is compared with employee retention so that listeners can see how the two ideas overlap while still producing different consequences. Although some participants initially support the current approach, the discussion of work-life balance reveals a weakness that had not been obvious at first. The speaker therefore introduces performance appraisal as a possible way to respond, while noting that it may solve one problem without removing every risk. Finally, occupational stress is used to connect the individual examples to the wider situation. The conversation develops through explanation, comparison, and cause-and-effect reasoning, which allows each target term to appear naturally inside a coherent account of the topic.",
+    "questions": [
+      {
+        "question_id": "VOC_6_0_6_5_WORK_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key work terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key work terms in context and analyse how they relate to one another.",
+          "To understand the work terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_WORK_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "labour market",
+        "accepted_answers": [
+          "labour market"
+        ],
+        "explanation": "The transcript introduces labour market first."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_WORK_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "occupational stress",
+        "accepted_answers": [
+          "occupational stress"
+        ],
+        "explanation": "The transcript presents occupational stress as the final concept."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_WORK_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with employee retention?",
+        "options": [
+          "professional development",
+          "work-life balance",
+          "performance appraisal",
+          "occupational stress"
+        ],
+        "correct_answer": "work-life balance",
+        "accepted_answers": [
+          "work-life balance"
+        ],
+        "explanation": "The transcript explicitly places employee retention in comparison with work-life balance."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_WORK_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_WORK_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before occupational stress?",
+        "options": [
+          "labour market",
+          "employee retention",
+          "performance appraisal",
+          "professional development"
+        ],
+        "correct_answer": "performance appraisal",
+        "accepted_answers": [
+          "performance appraisal"
+        ],
+        "explanation": "The transcript discusses performance appraisal before moving to occupational stress."
+      },
+      {
+        "question_id": "VOC_6_0_6_5_WORK_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_6_0_6_5_WORK_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "labour market"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “labour market”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_WORK_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "employee retention"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “employee retention”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_0_6_5_WORK_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "performance appraisal"
+      ],
+      "context": "You are discussing work and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “performance appraisal”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_6_0_6_5_WORK",
-      "source": "upload",
-      "file_name": "",
+      "source": "tts",
+      "file_name": "AUD_VOC_6_0_6_5_WORK.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate_hz": null,
+      "duration_seconds": 103.325,
+      "sample_rate_hz": 24000,
       "channels": 1,
       "approval_status": "pending",
-      "status": "pending_review"
+      "status": "pending_review",
+      "voice": "af_heart",
+      "speed": 1.0
     }
   ],
   "topic_id": "work"

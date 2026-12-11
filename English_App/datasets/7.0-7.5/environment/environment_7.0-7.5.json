@@ -21,9 +21,18 @@
       "accepted_forms": [
         "anthropogenic emissions"
       ],
-      "example": "The lesson uses “anthropogenic emissions” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at C1 core level.",
+      "example": "The seminar examined how anthropogenic emissions can shape outcomes and competing interpretations in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating anthropogenic emissions as a simple explanation for a more complex environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use anthropogenic emissions more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in environment.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -35,9 +44,18 @@
       "accepted_forms": [
         "ecological footprint"
       ],
-      "example": "The lesson uses “ecological footprint” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at C1 core level.",
+      "example": "The seminar examined how ecological footprint can shape outcomes and competing interpretations in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating ecological footprint as a simple explanation for a more complex environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use ecological footprint more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in environment.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -49,9 +67,18 @@
       "accepted_forms": [
         "biodiversity loss"
       ],
-      "example": "The lesson uses “biodiversity loss” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at C1 core level.",
+      "example": "The seminar examined how biodiversity loss can shape outcomes and competing interpretations in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating biodiversity loss as a simple explanation for a more complex environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use biodiversity loss more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in environment.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -63,9 +90,18 @@
       "accepted_forms": [
         "mitigation strategy"
       ],
-      "example": "The lesson uses “mitigation strategy” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at C1 core level.",
+      "example": "The seminar examined how mitigation strategy can shape outcomes and competing interpretations in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating mitigation strategy as a simple explanation for a more complex environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use mitigation strategy more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in environment.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -77,9 +113,18 @@
       "accepted_forms": [
         "conservation imperative"
       ],
-      "example": "The lesson uses “conservation imperative” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at C1 core level.",
+      "example": "The seminar examined how conservation imperative can shape outcomes and competing interpretations in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating conservation imperative as a simple explanation for a more complex environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use conservation imperative more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in environment.",
       "part_of_speech": "noun phrase"
     },
     {
@@ -91,18 +136,152 @@
       "accepted_forms": [
         "environmental externality"
       ],
-      "example": "The lesson uses “environmental externality” accurately in a environment discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing environment at C1 core level.",
+      "example": "The seminar examined how environmental externality can shape outcomes and competing interpretations in environment.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating environmental externality as a simple explanation for a more complex environment issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use environmental externality more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in environment.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_7_0_7_5_ENVIRONMENT",
-    "transcript": "",
-    "questions": []
+    "transcript": "During an advanced seminar on environment, the lecturer frames anthropogenic emissions as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to ecological footprint, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes biodiversity loss with mitigation strategy, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with conservation imperative: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, environmental externality, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nAt a coastal town council, residents and environmental officers are reassessing environmental planning after evidence from recent experience challenged several assumptions that had previously gone unquestioned. The speaker frames anthropogenic emissions as a useful starting point, but stresses that its significance changes when institutional and social conditions are taken into account. This argument is refined through a comparison between ecological footprint and biodiversity loss, where apparently similar outcomes are shown to emerge from different underlying processes. When the discussion shifts to mitigation strategy, participants distinguish correlation from explanation and consider whether the observed pattern could have been produced by another factor. They then evaluate conservation imperative, acknowledging its potential benefits while also examining the trade-offs that a narrower analysis might overlook. The final concept, environmental externality, allows the group to connect the case with wider patterns without claiming that one example proves a general rule. Throughout the listening, speakers paraphrase earlier points, qualify conclusions, and use cause, contrast, and conditional reasoning to build a more analytical account.",
+    "questions": [
+      {
+        "question_id": "VOC_7_0_7_5_ENVIRONMENT_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key environment terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key environment terms in context and analyse how they relate to one another.",
+          "To understand the environment terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_ENVIRONMENT_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "anthropogenic emissions",
+        "accepted_answers": [
+          "anthropogenic emissions"
+        ],
+        "explanation": "The transcript introduces anthropogenic emissions first."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_ENVIRONMENT_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "environmental externality",
+        "accepted_answers": [
+          "environmental externality"
+        ],
+        "explanation": "The transcript presents environmental externality as the final concept."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_ENVIRONMENT_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with biodiversity loss?",
+        "options": [
+          "ecological footprint",
+          "mitigation strategy",
+          "conservation imperative",
+          "environmental externality"
+        ],
+        "correct_answer": "mitigation strategy",
+        "accepted_answers": [
+          "mitigation strategy"
+        ],
+        "explanation": "The transcript explicitly places biodiversity loss in comparison with mitigation strategy."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_ENVIRONMENT_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_ENVIRONMENT_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before environmental externality?",
+        "options": [
+          "anthropogenic emissions",
+          "biodiversity loss",
+          "conservation imperative",
+          "ecological footprint"
+        ],
+        "correct_answer": "conservation imperative",
+        "accepted_answers": [
+          "conservation imperative"
+        ],
+        "explanation": "The transcript discusses conservation imperative before moving to environmental externality."
+      },
+      {
+        "question_id": "VOC_7_0_7_5_ENVIRONMENT_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_7_0_7_5_ENVIRONMENT_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "anthropogenic emissions"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “anthropogenic emissions”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_ENVIRONMENT_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "biodiversity loss"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “biodiversity loss”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_0_7_5_ENVIRONMENT_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "conservation imperative"
+      ],
+      "context": "You are discussing environment and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “conservation imperative”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_7_0_7_5_ENVIRONMENT",

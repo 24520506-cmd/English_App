@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "institutional trust",
       "description_vi": "niềm tin thể chế",
-      "explanation_en": "a band-appropriate society concept referring to niềm tin thể chế",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌɪnstɪtjˈuːʃənə‍l tɹˈʌst/",
       "accepted_forms": [
         "institutional trust"
       ],
-      "example": "The lesson uses “institutional trust” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 threshold level.",
+      "example": "The discussion used institutional trust to explain an important issue in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say institutional trust is central to this society problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at institutional trust helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a society context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "social exclusion",
       "description_vi": "loại trừ xã hội",
-      "explanation_en": "a band-appropriate society concept referring to loại trừ xã hội",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/sˈə‍ʊʃə‍l ɛksklˈuːʒən/",
       "accepted_forms": [
         "social exclusion"
       ],
-      "example": "The lesson uses “social exclusion” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 threshold level.",
+      "example": "The discussion used social exclusion to explain an important issue in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say social exclusion is central to this society problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at social exclusion helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a society context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "demographic transition",
       "description_vi": "chuyển đổi nhân khẩu học",
-      "explanation_en": "a band-appropriate society concept referring to chuyển đổi nhân khẩu học",
+      "explanation_en": "A gradual shift from one state, system or pattern to another.",
       "ipa": "/dˌɛməɡɹˈafɪk tɹansˈɪʃən/",
       "accepted_forms": [
         "demographic transition"
       ],
-      "example": "The lesson uses “demographic transition” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 threshold level.",
+      "example": "The discussion used demographic transition to explain an important issue in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say demographic transition is central to this society problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at demographic transition helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a society context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "participatory governance",
       "description_vi": "quản trị có sự tham gia",
-      "explanation_en": "a band-appropriate society concept referring to quản trị có sự tham gia",
+      "explanation_en": "The rules, institutions and decision-making processes used to manage a system.",
       "ipa": "/pɑːtˈɪsɪpətəɹi ɡˈʌvənəns/",
       "accepted_forms": [
         "participatory governance"
       ],
-      "example": "The lesson uses “participatory governance” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 threshold level.",
+      "example": "The discussion used participatory governance to explain an important issue in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say participatory governance is central to this society problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at participatory governance helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a society context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "structural inequality",
       "description_vi": "bất bình đẳng cơ cấu",
-      "explanation_en": "a band-appropriate society concept referring to bất bình đẳng cơ cấu",
+      "explanation_en": "Unequal access, opportunities, resources or outcomes within a society or system.",
       "ipa": "/stɹˈʌkt‍ʃəɹə‍l ɪniːkwˈɒlɪti/",
       "accepted_forms": [
         "structural inequality"
       ],
-      "example": "The lesson uses “structural inequality” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 threshold level.",
+      "example": "The discussion used structural inequality to explain an important issue in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say structural inequality is central to this society problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at structural inequality helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a society context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "community resilience",
       "description_vi": "khả năng chống chịu cộng đồng",
-      "explanation_en": "a band-appropriate society concept referring to khả năng chống chịu cộng đồng",
+      "explanation_en": "The capacity to withstand disruption, adapt and recover effectively.",
       "ipa": "/kəmjˈuːnɪti ɹɪsˈɪli‍əns/",
       "accepted_forms": [
         "community resilience"
       ],
-      "example": "The lesson uses “community resilience” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 threshold level.",
+      "example": "The discussion used community resilience to explain an important issue in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say community resilience is central to this society problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at community resilience helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a society context.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_6_5_7_0_SOCIETY",
-    "transcript": "",
-    "questions": []
+    "transcript": "A seminar on society opens by examining institutional trust as a useful starting point rather than a complete explanation. The speaker then links social exclusion to differences in context, warning that the same pattern may have unequal effects. When the group turns to demographic transition, they contrast it with participatory governance to show how apparently similar ideas can lead to different interpretations. Attention then shifts to structural inequality, which one participant describes as important for understanding longer-term consequences. Finally, the discussion considers community resilience and how it interacts with the earlier concepts. The seminar concludes that strong analysis should distinguish evidence, interpretation and assumption, and should use evidence from the specific context before making broad claims.\n\nDuring a review at a city community forum, residents and local officials consider social policy from several perspectives because a simple solution has proved insufficient. The discussion begins with institutional trust; while the term appears straightforward, its practical effect depends on who is affected and under what conditions. This becomes clearer when social exclusion is contrasted with demographic transition, since the two concepts may interact even though they describe different parts of the situation. The speaker then examines participatory governance, arguing that its value cannot be judged without considering both immediate outcomes and longer-term consequences. A further complication arises with structural inequality: although it may improve one aspect of the problem, it can create trade-offs elsewhere. By introducing community resilience, the group moves from isolated examples to a broader interpretation of the issue. Rather than accepting the first explanation, participants compare evidence, qualify their claims, and identify the circumstances in which a different conclusion might be justified.",
+    "questions": [
+      {
+        "question_id": "VOC_6_5_7_0_SOCIETY_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key society terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key society terms in context and analyse how they relate to one another.",
+          "To understand the society terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_SOCIETY_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "institutional trust",
+        "accepted_answers": [
+          "institutional trust"
+        ],
+        "explanation": "The transcript introduces institutional trust first."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_SOCIETY_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "community resilience",
+        "accepted_answers": [
+          "community resilience"
+        ],
+        "explanation": "The transcript presents community resilience as the final concept."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_SOCIETY_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with demographic transition?",
+        "options": [
+          "social exclusion",
+          "participatory governance",
+          "structural inequality",
+          "community resilience"
+        ],
+        "correct_answer": "participatory governance",
+        "accepted_answers": [
+          "participatory governance"
+        ],
+        "explanation": "The transcript explicitly places demographic transition in comparison with participatory governance."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_SOCIETY_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_SOCIETY_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before community resilience?",
+        "options": [
+          "institutional trust",
+          "demographic transition",
+          "structural inequality",
+          "social exclusion"
+        ],
+        "correct_answer": "structural inequality",
+        "accepted_answers": [
+          "structural inequality"
+        ],
+        "explanation": "The transcript discusses structural inequality before moving to community resilience."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_SOCIETY_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_6_5_7_0_SOCIETY_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "institutional trust"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “institutional trust”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_SOCIETY_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "demographic transition"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “demographic transition”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_SOCIETY_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "structural inequality"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “structural inequality”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_6_5_7_0_SOCIETY",

@@ -19,7 +19,6 @@
       "accepted_forms": [
         "asset allocation"
       ],
-      "audio_asset_id": null,
       "example": "A balanced asset allocation can reflect personal financial goals.",
       "dialogue": [
         {
@@ -42,7 +41,6 @@
       "accepted_forms": [
         "risk tolerance"
       ],
-      "audio_asset_id": null,
       "example": "Risk tolerance varies according to personal circumstances.",
       "dialogue": [
         {
@@ -65,7 +63,6 @@
       "accepted_forms": [
         "liquidity"
       ],
-      "audio_asset_id": null,
       "example": "Cash usually offers greater liquidity than property.",
       "dialogue": [
         {
@@ -88,7 +85,6 @@
       "accepted_forms": [
         "opportunity cost"
       ],
-      "audio_asset_id": null,
       "example": "The opportunity cost of buying a car may include delaying further education.",
       "dialogue": [
         {
@@ -111,7 +107,6 @@
       "accepted_forms": [
         "wealth accumulation"
       ],
-      "audio_asset_id": null,
       "example": "Wealth accumulation can depend on saving habits and economic conditions.",
       "dialogue": [
         {
@@ -134,7 +129,6 @@
       "accepted_forms": [
         "diversification"
       ],
-      "audio_asset_id": null,
       "example": "Diversification can reduce exposure to a single company performance.",
       "dialogue": [
         {
@@ -157,7 +151,6 @@
       "accepted_forms": [
         "financial vulnerability"
       ],
-      "audio_asset_id": null,
       "example": "Limited cash reserves can increase financial vulnerability.",
       "dialogue": [
         {
@@ -180,7 +173,6 @@
       "accepted_forms": [
         "long-term financial sustainability"
       ],
-      "audio_asset_id": null,
       "example": "Emergency savings support long-term financial sustainability.",
       "dialogue": [
         {
@@ -197,7 +189,7 @@
   ],
   "listening": {
     "audio_asset_id": "FIN_7_5_8_0_A_LISTEN",
-    "transcript": "Financial security is frequently associated with a high income or the ownership of valuable assets. Yet neither of these factors necessarily guarantees long-term stability. In an increasingly unpredictable economic environment, individuals must consider not only how much wealth they possess, but also how effectively they manage uncertainty, competing priorities, and potential financial risks.\n\nOne important aspect of financial planning is asset allocation, which involves distributing resources among different categories of investments, such as stocks, bonds, and cash. The purpose is not simply to maximize returns, but to establish a balance between potential growth and the possibility of financial loss.\n\nHowever, an appropriate allocation depends heavily on an individual's risk tolerance. A young professional with stable employment and limited financial responsibilities may be more comfortable with market fluctuations than someone approaching retirement. Nevertheless, age alone is not a reliable measure of risk tolerance; financial obligations, personal experience, and the ability to absorb losses must also be considered.\n\nAnother factor that is frequently underestimated is liquidity, or the ease with which an asset can be converted into cash without a substantial reduction in value. Property, for example, may represent considerable wealth, but it cannot always be sold quickly when unexpected expenses arise. Consequently, an individual may appear financially secure on paper while experiencing serious difficulties meeting immediate obligations.\n\nThis distinction becomes particularly important when examining financial vulnerability. Consider two households with similar levels of total wealth. The first holds most of its assets in property and has limited cash reserves, whereas the second maintains a smaller investment portfolio alongside an accessible emergency fund. Although the first household may possess greater wealth overall, it could be more vulnerable to sudden financial demands.\n\nFinancial decisions also involve opportunity cost, which refers to the benefits that must be given up when one option is chosen over another. Someone who uses all their savings to purchase an expensive vehicle, for instance, may sacrifice the opportunity to invest in education, maintain an emergency reserve, or pursue other long-term objectives.\n\nIn the context of wealth accumulation, such decisions can have consequences that extend far beyond their immediate financial impact. Consistent saving and investing may support gradual financial growth, but the process is influenced by market conditions, inflation, personal circumstances, and the timing of financial decisions.\n\nA commonly discussed strategy for managing investment risk is diversification. By spreading investments across different assets, individuals may reduce their exposure to the poor performance of any single investment. However, diversification does not eliminate risk entirely, particularly during periods when several financial markets decline simultaneously.\n\nThese considerations highlight the importance of long-term financial sustainability. A financial strategy should not be judged solely by the returns it generates during favorable economic conditions. It should also be evaluated according to whether individuals can maintain essential spending, respond to unexpected events, and adjust their plans when circumstances change.\n\nInterestingly, financial stability can sometimes require decisions that appear less profitable in the short term. Maintaining cash reserves, for example, may produce lower investment returns than allocating the same money to higher-risk assets. Nevertheless, the flexibility provided by accessible savings can be particularly valuable during economic uncertainty.\n\nUltimately, responsible financial decision-making involves more than selecting investments with attractive potential returns. It requires understanding the relationship between risk, liquidity, opportunity cost, and personal financial objectives. Rather than pursuing wealth accumulation at any cost, individuals may benefit from developing strategies that remain practical and adaptable across different economic conditions.",
+    "transcript": "Financial security is frequently associated with a high income or the ownership of valuable assets. Yet neither of these factors necessarily guarantees long-term stability. In an increasingly unpredictable economic environment, individuals must consider not only how much wealth they possess, but also how effectively they manage uncertainty, competing priorities, and potential financial risks.\n\nIn an advanced discussion at a financial education workshop, advisers and young adults revisit personal financial decisions because the available evidence supports more than one plausible interpretation. Rather than treating asset allocation as a self-contained explanation, the speaker presents it as one analytical lens whose usefulness depends on the assumptions built into the analysis. The relationship between risk tolerance and liquidity is then explored in greater depth: although the two may appear to point in the same direction, they can diverge once differences in context, incentives, or implementation are considered. The discussion of opportunity cost introduces a further layer of complexity, since its effects may be indirect, delayed, or distributed unevenly across groups. Participants subsequently assess wealth accumulation, weighing its apparent advantages against consequences that are less visible but potentially significant. By the time diversification is introduced, the group is able to connect specific observations with broader structures while still preserving uncertainty. The listening therefore relies on embedded clauses, concession, comparison, and carefully qualified claims so that the language mirrors the analytical demands of this band. The analysis additionally draws on financial vulnerability, which complicates the earlier account by revealing a further trade-off that would otherwise remain implicit. The analysis additionally draws on long-term financial sustainability, which complicates the earlier account by revealing a further trade-off that would otherwise remain implicit.",
     "questions": [
       {
         "question_id": "FIN_7_5_8_0_Q01",
@@ -210,7 +202,10 @@
           "Investment returns are the only important factor."
         ],
         "correct_answer": "Financial security depends on managing risk and access to resources, not wealth alone.",
-        "explanation": "The passage emphasizes managing uncertainty, liquidity, and financial obligations."
+        "explanation": "The passage emphasizes managing uncertainty, liquidity, and financial obligations.",
+        "accepted_answers": [
+          "Financial security depends on managing risk and access to resources, not wealth alone."
+        ]
       },
       {
         "question_id": "FIN_7_5_8_0_Q02",
@@ -223,7 +218,10 @@
           "Because risk tolerance is identical for everyone."
         ],
         "correct_answer": "Because obligations, experience, and capacity to absorb losses also matter.",
-        "explanation": "The speaker lists financial obligations, personal experience, and capacity to absorb losses."
+        "explanation": "The speaker lists financial obligations, personal experience, and capacity to absorb losses.",
+        "accepted_answers": [
+          "Because obligations, experience, and capacity to absorb losses also matter."
+        ]
       },
       {
         "question_id": "FIN_7_5_8_0_Q03",
@@ -236,7 +234,10 @@
           "The one with fewer assets always."
         ],
         "correct_answer": "The one with more property but little cash.",
-        "explanation": "The first household has wealth concentrated in property and limited cash reserves."
+        "explanation": "The first household has wealth concentrated in property and limited cash reserves.",
+        "accepted_answers": [
+          "The one with more property but little cash."
+        ]
       },
       {
         "question_id": "FIN_7_5_8_0_Q04",
@@ -249,7 +250,10 @@
           "It cannot prevent losses when multiple markets fall together."
         ],
         "correct_answer": "It cannot prevent losses when multiple markets fall together.",
-        "explanation": "The passage explicitly says diversification does not eliminate risk entirely."
+        "explanation": "The passage explicitly says diversification does not eliminate risk entirely.",
+        "accepted_answers": [
+          "It cannot prevent losses when multiple markets fall together."
+        ]
       },
       {
         "question_id": "FIN_7_5_8_0_Q05",
@@ -259,7 +263,8 @@
         "accepted_answers": [
           "risk tolerance"
         ],
-        "explanation": "This is the factor named immediately after asset allocation."
+        "explanation": "This is the factor named immediately after asset allocation.",
+        "question": "An appropriate allocation depends heavily on an individual's _____."
       },
       {
         "question_id": "FIN_7_5_8_0_Q06",
@@ -269,7 +274,8 @@
         "accepted_answers": [
           "liquidity"
         ],
-        "explanation": "It is defined as the ease of converting an asset into cash."
+        "explanation": "It is defined as the ease of converting an asset into cash.",
+        "question": "Another factor that is frequently underestimated is _____."
       },
       {
         "question_id": "FIN_7_5_8_0_Q07",
@@ -279,7 +285,8 @@
         "accepted_answers": [
           "opportunity cost"
         ],
-        "explanation": "The term describes the benefit forgone by choosing an alternative."
+        "explanation": "The term describes the benefit forgone by choosing an alternative.",
+        "question": "Financial decisions also involve _____, which refers to the benefits that must be given up when one option is chosen over another."
       }
     ],
     "listening_config": {
@@ -300,7 +307,7 @@
       "context": "You are reviewing how to divide savings among different asset types.",
       "role": "A person planning finances",
       "communicative_goal": "Explain why spreading resources across categories may matter.",
-      "instruction": "Write 2–3 sentences using “asset allocation”."
+      "instruction": "Write 2–3 sentences using “asset allocation”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "FIN_7_5_8_0_WP02",
@@ -311,7 +318,7 @@
       "context": "A family owns valuable property but has little money available for emergencies.",
       "role": "A financial educator",
       "communicative_goal": "Explain the difference between wealth and readily available cash.",
-      "instruction": "Write 2–3 sentences using “liquidity”."
+      "instruction": "Write 2–3 sentences using “liquidity”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "FIN_7_5_8_0_WP03",
@@ -322,22 +329,21 @@
       "context": "A friend plans to invest all their savings in one company.",
       "role": "A friend discussing financial risks",
       "communicative_goal": "Describe a possible limitation of concentrating investments.",
-      "instruction": "Write 2–3 sentences using “diversification”."
+      "instruction": "Write 2–3 sentences using “diversification”. Make the meaning clear from the context."
     }
   ],
   "audio_assets": [
     {
       "asset_id": "FIN_7_5_8_0_A_LISTEN",
-      "source": "tts",
-      "source_text": "Financial security is frequently associated with a high income or the ownership of valuable assets. Yet neither of these factors necessarily guarantees long-term stability. In an increasingly unpredictable economic environment, individuals must consider not only how much wealth they possess, but also how effectively they manage uncertainty, competing priorities, and potential financial risks.\n\nOne important aspect of financial planning is asset allocation, which involves distributing resources among different categories of investments, such as stocks, bonds, and cash. The purpose is not simply to maximize returns, but to establish a balance between potential growth and the possibility of financial loss.\n\nHowever, an appropriate allocation depends heavily on an individual's risk tolerance. A young professional with stable employment and limited financial responsibilities may be more comfortable with market fluctuations than someone approaching retirement. Nevertheless, age alone is not a reliable measure of risk tolerance; financial obligations, personal experience, and the ability to absorb losses must also be considered.\n\nAnother factor that is frequently underestimated is liquidity, or the ease with which an asset can be converted into cash without a substantial reduction in value. Property, for example, may represent considerable wealth, but it cannot always be sold quickly when unexpected expenses arise. Consequently, an individual may appear financially secure on paper while experiencing serious difficulties meeting immediate obligations.\n\nThis distinction becomes particularly important when examining financial vulnerability. Consider two households with similar levels of total wealth. The first holds most of its assets in property and has limited cash reserves, whereas the second maintains a smaller investment portfolio alongside an accessible emergency fund. Although the first household may possess greater wealth overall, it could be more vulnerable to sudden financial demands.\n\nFinancial decisions also involve opportunity cost, which refers to the benefits that must be given up when one option is chosen over another. Someone who uses all their savings to purchase an expensive vehicle, for instance, may sacrifice the opportunity to invest in education, maintain an emergency reserve, or pursue other long-term objectives.\n\nIn the context of wealth accumulation, such decisions can have consequences that extend far beyond their immediate financial impact. Consistent saving and investing may support gradual financial growth, but the process is influenced by market conditions, inflation, personal circumstances, and the timing of financial decisions.\n\nA commonly discussed strategy for managing investment risk is diversification. By spreading investments across different assets, individuals may reduce their exposure to the poor performance of any single investment. However, diversification does not eliminate risk entirely, particularly during periods when several financial markets decline simultaneously.\n\nThese considerations highlight the importance of long-term financial sustainability. A financial strategy should not be judged solely by the returns it generates during favorable economic conditions. It should also be evaluated according to whether individuals can maintain essential spending, respond to unexpected events, and adjust their plans when circumstances change.\n\nInterestingly, financial stability can sometimes require decisions that appear less profitable in the short term. Maintaining cash reserves, for example, may produce lower investment returns than allocating the same money to higher-risk assets. Nevertheless, the flexibility provided by accessible savings can be particularly valuable during economic uncertainty.\n\nUltimately, responsible financial decision-making involves more than selecting investments with attractive potential returns. It requires understanding the relationship between risk, liquidity, opportunity cost, and personal financial objectives. Rather than pursuing wealth accumulation at any cost, individuals may benefit from developing strategies that remain practical and adaptable across different economic conditions.",
-      "voice": "af_heart",
-      "speed": 1.05,
+      "source": "upload",
       "file_name": "financial_7.5-8.0.wav",
       "file_url": null,
-      "duration_seconds": null,
-      "sample_rate": 24000,
-      "status": "ready_for_upload",
-      "review_status": "pending"
+      "duration_seconds": 267.55,
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
     }
-  ]
+  ],
+  "topic_id": "financial"
 }

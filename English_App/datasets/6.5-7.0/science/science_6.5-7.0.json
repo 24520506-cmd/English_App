@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "methodological limitation",
       "description_vi": "hạn chế phương pháp luận",
-      "explanation_en": "a band-appropriate science concept referring to hạn chế phương pháp luận",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/mˌɛθədəlˈɒd‍ʒɪkə‍l lˌɪmɪtˈe‍ɪʃən/",
       "accepted_forms": [
         "methodological limitation"
       ],
-      "example": "The lesson uses “methodological limitation” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C1 threshold level.",
+      "example": "The discussion used methodological limitation to explain an important issue in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say methodological limitation is central to this science problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at methodological limitation helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a science context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "causal inference",
       "description_vi": "suy luận nhân quả",
-      "explanation_en": "a band-appropriate science concept referring to suy luận nhân quả",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/kˈɔːzə‍l ˈɪnfəɹəns/",
       "accepted_forms": [
         "causal inference"
       ],
-      "example": "The lesson uses “causal inference” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C1 threshold level.",
+      "example": "The discussion used causal inference to explain an important issue in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say causal inference is central to this science problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at causal inference helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a science context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "research reproducibility",
       "description_vi": "khả năng tái lập nghiên cứu",
-      "explanation_en": "a band-appropriate science concept referring to khả năng tái lập nghiên cứu",
+      "explanation_en": "Systematic study intended to produce or test knowledge.",
       "ipa": "/ɹɪsˈɜːt‍ʃ ɹɪpɹədjˌuːsəbˈɪlɪti/",
       "accepted_forms": [
         "research reproducibility"
       ],
-      "example": "The lesson uses “research reproducibility” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C1 threshold level.",
+      "example": "The discussion used research reproducibility to explain an important issue in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say research reproducibility is central to this science problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at research reproducibility helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a science context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "statistical significance",
       "description_vi": "ý nghĩa thống kê",
-      "explanation_en": "a band-appropriate science concept referring to ý nghĩa thống kê",
+      "explanation_en": "A term used in science to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/stɐtˈɪstɪkə‍l sɪɡnˈɪfɪkəns/",
       "accepted_forms": [
         "statistical significance"
       ],
-      "example": "The lesson uses “statistical significance” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C1 threshold level.",
+      "example": "The discussion used statistical significance to explain an important issue in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say statistical significance is central to this science problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at statistical significance helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a science context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "scientific uncertainty",
       "description_vi": "bất định khoa học",
-      "explanation_en": "a band-appropriate science concept referring to bất định khoa học",
+      "explanation_en": "A situation in which outcomes, causes or probabilities cannot be known with confidence.",
       "ipa": "/sa‍ɪ‍əntˈɪfɪk ʌnsˈɜːtənti/",
       "accepted_forms": [
         "scientific uncertainty"
       ],
-      "example": "The lesson uses “scientific uncertainty” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C1 threshold level.",
+      "example": "The discussion used scientific uncertainty to explain an important issue in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say scientific uncertainty is central to this science problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at scientific uncertainty helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a science context.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "ethical oversight",
       "description_vi": "giám sát đạo đức",
-      "explanation_en": "a band-appropriate science concept referring to giám sát đạo đức",
+      "explanation_en": "Formal supervision intended to ensure accountability and compliance.",
       "ipa": "/ˈɛθɪkə‍l ˈə‍ʊvəsˌa‍ɪt/",
       "accepted_forms": [
         "ethical oversight"
       ],
-      "example": "The lesson uses “ethical oversight” accurately in a science discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing science at C1 threshold level.",
+      "example": "The discussion used ethical oversight to explain an important issue in science.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Would you say ethical oversight is central to this science problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Looking at ethical oversight helps us connect the immediate example with wider causes and consequences."
+        }
+      ],
+      "usage_situation": "Use this term when explaining causes, effects or decisions in a science context.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_6_5_7_0_SCIENCE",
-    "transcript": "",
-    "questions": []
+    "transcript": "A seminar on science opens by examining methodological limitation as a useful starting point rather than a complete explanation. The speaker then links causal inference to differences in context, warning that the same pattern may have unequal effects. When the group turns to research reproducibility, they contrast it with statistical significance to show how apparently similar ideas can lead to different interpretations. Attention then shifts to scientific uncertainty, which one participant describes as important for understanding longer-term consequences. Finally, the discussion considers ethical oversight and how it interacts with the earlier concepts. The seminar concludes that strong analysis should distinguish evidence, interpretation and assumption, and should use evidence from the specific context before making broad claims.\n\nDuring a review at a university research group, researchers and students consider a research project from several perspectives because a simple solution has proved insufficient. The discussion begins with methodological limitation; while the term appears straightforward, its practical effect depends on who is affected and under what conditions. This becomes clearer when causal inference is contrasted with research reproducibility, since the two concepts may interact even though they describe different parts of the situation. The speaker then examines statistical significance, arguing that its value cannot be judged without considering both immediate outcomes and longer-term consequences. A further complication arises with scientific uncertainty: although it may improve one aspect of the problem, it can create trade-offs elsewhere. By introducing ethical oversight, the group moves from isolated examples to a broader interpretation of the issue. Rather than accepting the first explanation, participants compare evidence, qualify their claims, and identify the circumstances in which a different conclusion might be justified.",
+    "questions": [
+      {
+        "question_id": "VOC_6_5_7_0_SCIENCE_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key science terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key science terms in context and analyse how they relate to one another.",
+          "To understand the science terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_SCIENCE_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "methodological limitation",
+        "accepted_answers": [
+          "methodological limitation"
+        ],
+        "explanation": "The transcript introduces methodological limitation first."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_SCIENCE_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "ethical oversight",
+        "accepted_answers": [
+          "ethical oversight"
+        ],
+        "explanation": "The transcript presents ethical oversight as the final concept."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_SCIENCE_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with research reproducibility?",
+        "options": [
+          "causal inference",
+          "statistical significance",
+          "scientific uncertainty",
+          "ethical oversight"
+        ],
+        "correct_answer": "statistical significance",
+        "accepted_answers": [
+          "statistical significance"
+        ],
+        "explanation": "The transcript explicitly places research reproducibility in comparison with statistical significance."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_SCIENCE_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_SCIENCE_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before ethical oversight?",
+        "options": [
+          "methodological limitation",
+          "research reproducibility",
+          "scientific uncertainty",
+          "causal inference"
+        ],
+        "correct_answer": "scientific uncertainty",
+        "accepted_answers": [
+          "scientific uncertainty"
+        ],
+        "explanation": "The transcript discusses scientific uncertainty before moving to ethical oversight."
+      },
+      {
+        "question_id": "VOC_6_5_7_0_SCIENCE_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_6_5_7_0_SCIENCE_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "methodological limitation"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “methodological limitation”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_SCIENCE_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "research reproducibility"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “research reproducibility”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_6_5_7_0_SCIENCE_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "scientific uncertainty"
+      ],
+      "context": "You are discussing science and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “scientific uncertainty”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_6_5_7_0_SCIENCE",

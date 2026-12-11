@@ -21,7 +21,6 @@
         "frustrating",
         "frustrate"
       ],
-      "audio_asset_id": null,
       "example": "I felt frustrated after studying hard but receiving a low score.",
       "dialogue": [
         {
@@ -44,7 +43,6 @@
       "accepted_forms": [
         "insecure"
       ],
-      "audio_asset_id": null,
       "example": "I felt insecure when I compared myself with other students.",
       "dialogue": [
         {
@@ -67,7 +65,6 @@
       "accepted_forms": [
         "reassurance"
       ],
-      "audio_asset_id": null,
       "example": "My friend offered reassurance after my disappointing test result.",
       "dialogue": [
         {
@@ -90,7 +87,6 @@
       "accepted_forms": [
         "emotional pressure"
       ],
-      "audio_asset_id": null,
       "example": "The emotional pressure increased as the semester continued.",
       "dialogue": [
         {
@@ -116,7 +112,6 @@
         "coping with",
         "coped with"
       ],
-      "audio_asset_id": null,
       "example": "I learned to cope with challenges by setting smaller goals.",
       "dialogue": [
         {
@@ -139,7 +134,6 @@
       "accepted_forms": [
         "self-esteem"
       ],
-      "audio_asset_id": null,
       "example": "Small achievements helped improve my self-esteem.",
       "dialogue": [
         {
@@ -163,7 +157,6 @@
         "bottled-up emotions",
         "bottled-up emotion"
       ],
-      "audio_asset_id": null,
       "example": "Keeping bottled-up emotions to myself made things harder.",
       "dialogue": [
         {
@@ -187,7 +180,6 @@
         "sense of accomplishment",
         "a sense of accomplishment"
       ],
-      "audio_asset_id": null,
       "example": "Finishing the programming project gave me a sense of accomplishment.",
       "dialogue": [
         {
@@ -204,7 +196,7 @@
   ],
   "listening": {
     "audio_asset_id": "L006_A_LISTEN",
-    "transcript": "Have you ever felt frustrated because your efforts didn't produce the results you expected? Whether we are preparing for an examination, learning a new skill, or dealing with responsibilities at work, emotional challenges are a normal part of everyday life. However, the way we respond to these situations can significantly influence our confidence and overall well-being.\n\nI experienced this during my first year at university. Although I had always considered myself a hardworking student, I began to feel increasingly insecure when I noticed that some classmates seemed to understand difficult subjects much faster than I did. Instead of focusing on my own progress, I constantly compared my achievements with those of others.\n\nAs the semester continued, the emotional pressure became more difficult to manage. I spent long hours studying, yet my results didn't improve as quickly as I had hoped. At times, I felt frustrated and questioned whether I was capable of meeting the expectations I had set for myself.\n\nOne afternoon, after receiving a disappointing test result, I spoke to a close friend about my concerns. Rather than simply telling me to work harder, she offered reassurance by reminding me that learning is rarely a straightforward process. She explained that struggling with a difficult subject doesn't necessarily mean someone lacks ability; it may simply indicate that they need a different approach.\n\nHer advice encouraged me to reconsider how I cope with challenges. Previously, I had tried to ignore uncomfortable feelings and concentrate entirely on my responsibilities. However, I gradually realized that keeping bottled-up emotions to myself often made situations feel more overwhelming than they actually were.\n\nI decided to make several changes to my routine. Instead of studying for hours without a break, I divided large tasks into smaller, manageable goals. I also started asking questions when I didn't understand something and stopped treating every mistake as a personal failure.\n\nOver time, these changes improved not only my academic performance but also my self-esteem. I began to recognize that confidence doesn't always come from being the best at something. Sometimes, it develops through persistence, patience, and the willingness to learn from difficulties.\n\nOne particularly memorable moment occurred when I finally completed a challenging programming project that had taken me several weeks to finish. Although the result wasn't perfect, I experienced a genuine sense of accomplishment because I knew how much effort I had invested in improving my skills.\n\nLooking back, I realize that emotional challenges cannot always be avoided. There will be moments when we feel uncertain, disappointed, or frustrated. Nevertheless, learning to recognize these emotions, seek reassurance when necessary, and develop healthier ways to cope with difficulties can help us become more confident and adaptable.\n\nUltimately, emotional well-being is not about eliminating every negative feeling. It is about understanding our reactions, accepting that progress takes time, and recognizing that personal growth often begins when we face challenges rather than avoid them.",
+    "transcript": "Have you ever felt frustrated because your efforts didn't produce the results you expected? Whether we are preparing for an examination, learning a new skill, or dealing with responsibilities at work, emotional challenges are a normal part of everyday life. However, the way we respond to these situations can significantly influence our confidence and overall well-being.\n\nAt a university wellbeing workshop, students and counsellors are examining emotional wellbeing after a recent change created several practical concerns. The speaker opens with frustrated, explaining not only what it means in this context but also why it has become relevant. They then turn to insecure, which is compared with reassurance so that listeners can see how the two ideas overlap while still producing different consequences. Although some participants initially support the current approach, the discussion of emotional pressure reveals a weakness that had not been obvious at first. The speaker therefore introduces cope with as a possible way to respond, while noting that it may solve one problem without removing every risk. Finally, self-esteem is used to connect the individual examples to the wider situation. The conversation develops through explanation, comparison, and cause-and-effect reasoning, which allows each target term to appear naturally inside a coherent account of the topic. The speaker also introduces bottled-up emotions, linking it to the earlier examples and explaining the consequence it may have in this context. The speaker also introduces sense of accomplishment, linking it to the earlier examples and explaining the consequence it may have in this context.",
     "questions": [
       {
         "question_id": "L006_Q01",
@@ -217,6 +209,9 @@
           "They compared their progress with faster-learning classmates.",
           "They had no time to study.",
           "They wanted to change universities."
+        ],
+        "accepted_answers": [
+          "They compared their progress with faster-learning classmates."
         ]
       },
       {
@@ -230,6 +225,9 @@
           "Students should stop asking questions.",
           "A different learning approach might help.",
           "Studying longer is the only solution."
+        ],
+        "accepted_answers": [
+          "A different learning approach might help."
         ]
       },
       {
@@ -243,6 +241,9 @@
           "Divided large tasks into manageable goals.",
           "Studied continuously without breaks.",
           "Avoided speaking to classmates."
+        ],
+        "accepted_answers": [
+          "Divided large tasks into manageable goals."
         ]
       },
       {
@@ -256,6 +257,9 @@
           "Confidence depends on being the best.",
           "Effort and persistence can bring a sense of achievement.",
           "Projects are easier than examinations."
+        ],
+        "accepted_answers": [
+          "Effort and persistence can bring a sense of achievement."
         ]
       },
       {
@@ -266,7 +270,8 @@
         "sentence": "I began to feel increasingly _____ when I noticed that some classmates seemed to understand difficult subjects much faster than I did.",
         "accepted_answers": [
           "insecure"
-        ]
+        ],
+        "question": "I began to feel increasingly _____ when I noticed that some classmates seemed to understand difficult subjects much faster than I did."
       },
       {
         "question_id": "L006_Q06",
@@ -276,7 +281,8 @@
         "sentence": "She offered _____ by reminding me that learning is rarely a straightforward process.",
         "accepted_answers": [
           "reassurance"
-        ]
+        ],
+        "question": "She offered _____ by reminding me that learning is rarely a straightforward process."
       },
       {
         "question_id": "L006_Q07",
@@ -286,7 +292,8 @@
         "sentence": "I experienced a genuine _____ because I knew how much effort I had invested in improving my skills.",
         "accepted_answers": [
           "sense of accomplishment"
-        ]
+        ],
+        "question": "I experienced a genuine _____ because I knew how much effort I had invested in improving my skills."
       }
     ]
   },
@@ -295,12 +302,14 @@
       "prompt_id": "L006_W01",
       "target_item_id": "L006_V01",
       "accepted_forms": [
-        "frustrated"
+        "frustrated",
+        "frustrating",
+        "frustrate"
       ],
       "context": "You worked hard for a test but received a lower grade than expected.",
       "role": "Student talking to a friend",
       "communicative_goal": "Describe how the result made you feel.",
-      "instruction": "Write one sentence using “frustrated”."
+      "instruction": "Write 2–3 sentences using “frustrated”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "L006_W02",
@@ -314,7 +323,7 @@
       "context": "You are managing several difficult assignments this week.",
       "role": "Student explaining their study routine",
       "communicative_goal": "Describe one practical way to manage difficulties.",
-      "instruction": "Write one sentence using a correct form of “cope with”."
+      "instruction": "Write 2–3 sentences using “cope with”. Make the meaning clear from the context."
     },
     {
       "prompt_id": "L006_W03",
@@ -326,20 +335,21 @@
       "context": "You have just completed a difficult programming project.",
       "role": "Student telling a classmate about their experience",
       "communicative_goal": "Explain the positive feeling you had after finishing.",
-      "instruction": "Write one sentence using “sense of accomplishment”."
+      "instruction": "Write 2–3 sentences using “sense of accomplishment”. Make the meaning clear from the context."
     }
   ],
   "audio_assets": [
     {
       "asset_id": "L006_A_LISTEN",
-      "source": "tts",
-      "source_text": "Have you ever felt frustrated because your efforts didn't produce the results you expected? Whether we are preparing for an examination, learning a new skill, or dealing with responsibilities at work, emotional challenges are a normal part of everyday life. However, the way we respond to these situations can significantly influence our confidence and overall well-being.\n\nI experienced this during my first year at university. Although I had always considered myself a hardworking student, I began to feel increasingly insecure when I noticed that some classmates seemed to understand difficult subjects much faster than I did. Instead of focusing on my own progress, I constantly compared my achievements with those of others.\n\nAs the semester continued, the emotional pressure became more difficult to manage. I spent long hours studying, yet my results didn't improve as quickly as I had hoped. At times, I felt frustrated and questioned whether I was capable of meeting the expectations I had set for myself.\n\nOne afternoon, after receiving a disappointing test result, I spoke to a close friend about my concerns. Rather than simply telling me to work harder, she offered reassurance by reminding me that learning is rarely a straightforward process. She explained that struggling with a difficult subject doesn't necessarily mean someone lacks ability; it may simply indicate that they need a different approach.\n\nHer advice encouraged me to reconsider how I cope with challenges. Previously, I had tried to ignore uncomfortable feelings and concentrate entirely on my responsibilities. However, I gradually realized that keeping bottled-up emotions to myself often made situations feel more overwhelming than they actually were.\n\nI decided to make several changes to my routine. Instead of studying for hours without a break, I divided large tasks into smaller, manageable goals. I also started asking questions when I didn't understand something and stopped treating every mistake as a personal failure.\n\nOver time, these changes improved not only my academic performance but also my self-esteem. I began to recognize that confidence doesn't always come from being the best at something. Sometimes, it develops through persistence, patience, and the willingness to learn from difficulties.\n\nOne particularly memorable moment occurred when I finally completed a challenging programming project that had taken me several weeks to finish. Although the result wasn't perfect, I experienced a genuine sense of accomplishment because I knew how much effort I had invested in improving my skills.\n\nLooking back, I realize that emotional challenges cannot always be avoided. There will be moments when we feel uncertain, disappointed, or frustrated. Nevertheless, learning to recognize these emotions, seek reassurance when necessary, and develop healthier ways to cope with difficulties can help us become more confident and adaptable.\n\nUltimately, emotional well-being is not about eliminating every negative feeling. It is about understanding our reactions, accepting that progress takes time, and recognizing that personal growth often begins when we face challenges rather than avoid them.",
-      "voice": "af_heart",
-      "speed": 1.0,
-      "file_url": "feelings_6.0-6.5.wav",
-      "duration_seconds": null,
+      "source": "upload",
+      "file_name": "feelings_6.0-6.5.wav",
+      "file_url": null,
+      "duration_seconds": 198.725,
       "sample_rate_hz": 24000,
-      "review_status": "pending"
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
     }
-  ]
+  ],
+  "topic_id": "feelings"
 }

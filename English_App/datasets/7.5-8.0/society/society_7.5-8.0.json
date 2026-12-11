@@ -16,93 +16,272 @@
       "item_id": "VOC_001",
       "headword": "intersectional inequality",
       "description_vi": "bất bình đẳng giao thoa",
-      "explanation_en": "a band-appropriate society concept referring to bất bình đẳng giao thoa",
+      "explanation_en": "Unequal access, opportunities, resources or outcomes within a society or system.",
       "ipa": "/ˌɪntəsˈɛkʃənə‍l ɪniːkwˈɒlɪti/",
       "accepted_forms": [
         "intersectional inequality"
       ],
-      "example": "The lesson uses “intersectional inequality” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 upper level.",
+      "example": "The seminar examined how intersectional inequality can shape outcomes and competing interpretations in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating intersectional inequality as a simple explanation for a more complex society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use intersectional inequality more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in society.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_002",
       "headword": "institutional path dependency",
       "description_vi": "sự phụ thuộc lộ trình thể chế",
-      "explanation_en": "a band-appropriate society concept referring to sự phụ thuộc lộ trình thể chế",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/ˌɪnstɪtjˈuːʃənə‍l pˈaθ dɪpˈɛndənsi/",
       "accepted_forms": [
         "institutional path dependency"
       ],
-      "example": "The lesson uses “institutional path dependency” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 upper level.",
+      "example": "The seminar examined how institutional path dependency can shape outcomes and competing interpretations in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating institutional path dependency as a simple explanation for a more complex society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use institutional path dependency more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in society.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_003",
       "headword": "deliberative democracy",
       "description_vi": "dân chủ thảo luận",
-      "explanation_en": "a band-appropriate society concept referring to dân chủ thảo luận",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/dɪlˈɪbəɹətˌɪv dɪmˈɒkɹəsi/",
       "accepted_forms": [
         "deliberative democracy"
       ],
-      "example": "The lesson uses “deliberative democracy” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 upper level.",
+      "example": "The seminar examined how deliberative democracy can shape outcomes and competing interpretations in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating deliberative democracy as a simple explanation for a more complex society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use deliberative democracy more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in society.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_004",
       "headword": "normative order",
       "description_vi": "trật tự chuẩn tắc",
-      "explanation_en": "a band-appropriate society concept referring to trật tự chuẩn tắc",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/nˈɔːmətˌɪv ˈɔːdə/",
       "accepted_forms": [
         "normative order"
       ],
-      "example": "The lesson uses “normative order” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 upper level.",
+      "example": "The seminar examined how normative order can shape outcomes and competing interpretations in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating normative order as a simple explanation for a more complex society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use normative order more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in society.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_005",
       "headword": "social reproduction",
       "description_vi": "tái sản xuất xã hội",
-      "explanation_en": "a band-appropriate society concept referring to tái sản xuất xã hội",
+      "explanation_en": "A term used in society to describe a specific process, condition or idea relevant to the topic.",
       "ipa": "/sˈə‍ʊʃə‍l ɹɪpɹədˈʌkʃən/",
       "accepted_forms": [
         "social reproduction"
       ],
-      "example": "The lesson uses “social reproduction” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 upper level.",
+      "example": "The seminar examined how social reproduction can shape outcomes and competing interpretations in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating social reproduction as a simple explanation for a more complex society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use social reproduction more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in society.",
       "part_of_speech": "noun phrase"
     },
     {
       "item_id": "VOC_006",
       "headword": "collective efficacy",
       "description_vi": "hiệu lực tập thể",
-      "explanation_en": "a band-appropriate society concept referring to hiệu lực tập thể",
+      "explanation_en": "The ability of an intervention or treatment to produce the intended result.",
       "ipa": "/kəlˈɛktɪv ˈɛfɪkəsi/",
       "accepted_forms": [
         "collective efficacy"
       ],
-      "example": "The lesson uses “collective efficacy” accurately in a society discussion.",
-      "dialogue": [],
-      "usage_situation": "Discussing society at C1 upper level.",
+      "example": "The seminar examined how collective efficacy can shape outcomes and competing interpretations in society.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Does the argument risk treating collective efficacy as a simple explanation for a more complex society issue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Possibly. I would use collective efficacy more carefully, as one factor interacting with broader institutional and social conditions."
+        }
+      ],
+      "usage_situation": "Use this term when analysing a complex claim, trade-off or interpretation in society.",
       "part_of_speech": "noun phrase"
     }
   ],
   "listening": {
     "audio_asset_id": "AUD_VOC_7_5_8_0_SOCIETY",
-    "transcript": "",
-    "questions": []
+    "transcript": "During an advanced seminar on society, the lecturer frames intersectional inequality as an analytical lens rather than a self-sufficient explanation. This distinction becomes important when the discussion moves to institutional path dependency, because apparently similar cases can produce contrasting outcomes under different institutional conditions. The class then juxtaposes deliberative democracy with normative order, emphasising that conceptual precision prevents descriptive observations from being mistaken for causal claims. A further complication emerges with social reproduction: participants agree that it may shape behaviour indirectly, making its effects difficult to isolate. The final concept, collective efficacy, is used to connect individual examples with broader structures. Rather than accepting a single interpretation, the lecturer asks students to weigh competing explanations, use evidence from the specific context, and identify what evidence would change their conclusions.\n\nIn an advanced discussion at a city community forum, residents and local officials revisit social policy because the available evidence supports more than one plausible interpretation. Rather than treating intersectional inequality as a self-contained explanation, the speaker presents it as one analytical lens whose usefulness depends on the assumptions built into the analysis. The relationship between institutional path dependency and deliberative democracy is then explored in greater depth: although the two may appear to point in the same direction, they can diverge once differences in context, incentives, or implementation are considered. The discussion of normative order introduces a further layer of complexity, since its effects may be indirect, delayed, or distributed unevenly across groups. Participants subsequently assess social reproduction, weighing its apparent advantages against consequences that are less visible but potentially significant. By the time collective efficacy is introduced, the group is able to connect specific observations with broader structures while still preserving uncertainty. The listening therefore relies on embedded clauses, concession, comparison, and carefully qualified claims so that the language mirrors the analytical demands of this band.",
+    "questions": [
+      {
+        "question_id": "VOC_7_5_8_0_SOCIETY_Q01",
+        "type": "comprehension",
+        "question": "What is the main purpose of the discussion?",
+        "correct_answer": "To understand key society terms in context and analyse how they relate to one another.",
+        "accepted_answers": [
+          "To understand key society terms in context and analyse how they relate to one another.",
+          "To understand the society terms in context."
+        ],
+        "explanation": "The transcript links the vocabulary items and asks learners to interpret them in context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_SOCIETY_Q02",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The first idea discussed is _____.",
+        "correct_answer": "intersectional inequality",
+        "accepted_answers": [
+          "intersectional inequality"
+        ],
+        "explanation": "The transcript introduces intersectional inequality first."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_SOCIETY_Q03",
+        "type": "fill_blank",
+        "question": "Complete the phrase from the transcript: The final concept discussed is _____.",
+        "correct_answer": "collective efficacy",
+        "accepted_answers": [
+          "collective efficacy"
+        ],
+        "explanation": "The transcript presents collective efficacy as the final concept."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_SOCIETY_Q04",
+        "type": "multiple_choice",
+        "question": "Which term is directly compared or contrasted with deliberative democracy?",
+        "options": [
+          "institutional path dependency",
+          "normative order",
+          "social reproduction",
+          "collective efficacy"
+        ],
+        "correct_answer": "normative order",
+        "accepted_answers": [
+          "normative order"
+        ],
+        "explanation": "The transcript explicitly places deliberative democracy in comparison with normative order."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_SOCIETY_Q05",
+        "type": "multiple_choice",
+        "question": "What does the speaker recommend before making a broad conclusion?",
+        "options": [
+          "Memorising every definition",
+          "Using evidence from the specific context",
+          "Ignoring alternative explanations",
+          "Choosing the most complex term"
+        ],
+        "correct_answer": "Using evidence from the specific context",
+        "accepted_answers": [
+          "Using evidence from the specific context"
+        ],
+        "explanation": "The transcript explicitly recommends using evidence from the specific context."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_SOCIETY_Q06",
+        "type": "multiple_choice",
+        "question": "Which term is discussed immediately before collective efficacy?",
+        "options": [
+          "intersectional inequality",
+          "deliberative democracy",
+          "social reproduction",
+          "institutional path dependency"
+        ],
+        "correct_answer": "social reproduction",
+        "accepted_answers": [
+          "social reproduction"
+        ],
+        "explanation": "The transcript discusses social reproduction before moving to collective efficacy."
+      },
+      {
+        "question_id": "VOC_7_5_8_0_SOCIETY_Q07",
+        "type": "comprehension",
+        "question": "According to the transcript, why is context important?",
+        "correct_answer": "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+        "accepted_answers": [
+          "Because similar ideas or cases can have different meanings, effects or explanations in different situations.",
+          "Because the same idea can have different effects in different contexts."
+        ],
+        "explanation": "The transcript warns against assuming that a concept has identical effects in every case."
+      }
+    ]
   },
-  "writing": [],
+  "writing": [
+    {
+      "prompt_id": "VOC_7_5_8_0_SOCIETY_W01",
+      "target_item_id": "VOC_001",
+      "accepted_forms": [
+        "intersectional inequality"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A student preparing for a class discussion",
+      "communicative_goal": "Explain the meaning of the target term in context.",
+      "instruction": "Write 2–3 sentences using “intersectional inequality”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_SOCIETY_W02",
+      "target_item_id": "VOC_003",
+      "accepted_forms": [
+        "deliberative democracy"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A learner explaining an example to a classmate",
+      "communicative_goal": "Apply the target term to a realistic situation.",
+      "instruction": "Write 2–3 sentences using “deliberative democracy”. Make the meaning clear from the context."
+    },
+    {
+      "prompt_id": "VOC_7_5_8_0_SOCIETY_W03",
+      "target_item_id": "VOC_005",
+      "accepted_forms": [
+        "social reproduction"
+      ],
+      "context": "You are discussing society and need to use the target vocabulary accurately.",
+      "role": "A student reflecting on a real-world case",
+      "communicative_goal": "Make a clear point and support it with a brief reason or example.",
+      "instruction": "Write 2–3 sentences using “social reproduction”. Make the meaning clear from the context."
+    }
+  ],
   "audio_assets": [
     {
       "asset_id": "AUD_VOC_7_5_8_0_SOCIETY",
