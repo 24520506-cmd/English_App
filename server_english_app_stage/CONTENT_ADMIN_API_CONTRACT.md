@@ -5,7 +5,11 @@ with the `admin` role. All other authenticated roles receive `403 FORBIDDEN`.
 Public-name moderation is available under `/public-names/**`; the previous
 `/progress/**` path remains as a deprecated alias during client migration.
 Lesson bodies use the dataset JSON shape with `topic_id` and `band_id`; the
-server fills the display labels and owns `version` and `status`.
+Web Admin builds this JSON from form fields. The server resolves display labels,
+generates missing `lesson_id`, item/question/prompt IDs and the listening asset
+ID, and owns `version` and `status`. Writing targets may be submitted as
+`target_item_headword`; the server resolves that to the generated
+`target_item_id`. Accepted forms default to the headword when omitted.
 
 | Method and path | Purpose |
 |---|---|
@@ -21,7 +25,7 @@ server fills the display labels and owns `version` and `status`.
 | `GET /lessons/{lessonId}/validation` | Return `{ "valid":bool, "errors":[], "warnings":[] }`. |
 | `POST /lessons/{lessonId}/publish` | Publish a valid version. Validation failures return `400 CONTENT_VALIDATION_FAILED` with `error.fields[]`. Transcript target coverage is a warning for admin review. |
 | `POST /lessons/{lessonId}/hide` | Hide a published version; optional body `{ "reason":"..." }`. |
-| `POST /lessons/{lessonId}/revoke` | Revoke a version with required `{ "reason":"..." }`. Review start/submission/audio and reminder delivery are blocked for that version; learner history and points stay intact. |
+| `POST /lessons/{lessonId}/revoke` | Revoke a version with required `{ "reason":"..." }`. New learner writes, attempt audio, review start/draft/submission/audio and reminder delivery are blocked for that version. Learner history and points stay intact. |
 | `POST /lessons/{lessonId}/audio-assets/{asset_id}/upload` | Upload the complete WAV as multipart form field `file`, up to 20 MB. The server validates the WAV contents (not the client `Content-Type`), stages it, and returns `202` with an `audio-upload-job` ID; final validation/storage run in the background. |
 | `GET /audio-upload-jobs/{job_id}` | Read upload job state (`queued`, `processing`, `succeeded`, `failed`), attempts and processed asset result/error code. |
 | `GET /lessons/{lessonId}/audio-assets/{asset_id}` | Preview any attached asset, including draft media. Response is WAV and `Cache-Control: no-store`. |
@@ -29,11 +33,12 @@ server fills the display labels and owns `version` and `status`.
 | `GET /lessons/{lessonId}/events` | Read the lesson entry audit events with actor, reason and timestamp. |
 
 Validation enforces the product spec: 5–8 vocabulary items, required Vietnamese
-definitions, accepted forms, examples/dialogue/usage scenarios and approved
-pronunciation media; approved listening WAV, transcript, comprehension and
-fill-blank questions with answers/explanations; and 2–3 writing prompts mapped
-to different lesson vocabulary targets. Learner endpoints only expose published
-versions. Audio uses the local `CONTENT_ADMIN_MEDIA_DIR` root by default
+definitions, accepted forms, examples/dialogue/usage scenarios; listening WAV,
+transcript, comprehension and fill-blank questions with answers/explanations;
+and 2–3 writing prompts mapped to different lesson vocabulary targets. A
+vocabulary pronunciation clip is optional; if supplied, it must be approved.
+The listening WAV must be uploaded and approved before publishing. Learner
+endpoints only expose published versions. Audio uses the local `CONTENT_ADMIN_MEDIA_DIR` root by default
 (`@admin/` paths), or a shared S3-compatible bucket when
 `CONTENT_STORAGE_PROVIDER=s3` (`@s3/` paths). Existing dataset WAVs are copied
 into S3 by the startup importer, and learner/review audio snapshots are updated
