@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_5_5_6_0_FINANCE",
+  "version": 1,
+  "title": "Finance Vocabulary — Band 5.5-6.0",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 foundation",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Finance",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 foundation terms about finance.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "financial planning",
+      "description_vi": "lập kế hoạch tài chính",
+      "explanation_en": "a band-appropriate finance concept referring to lập kế hoạch tài chính",
+      "ipa": "/fa‍ɪnˈanʃə‍l plˈanɪŋ/",
+      "accepted_forms": [
+        "financial planning"
+      ],
+      "example": "The lesson uses “financial planning” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "interest rate",
+      "description_vi": "lãi suất",
+      "explanation_en": "a band-appropriate finance concept referring to lãi suất",
+      "ipa": "/ˈɪntɹɛst ɹˈe‍ɪt/",
+      "accepted_forms": [
+        "interest rate"
+      ],
+      "example": "The lesson uses “interest rate” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "consumer spending",
+      "description_vi": "chi tiêu tiêu dùng",
+      "explanation_en": "a band-appropriate finance concept referring to chi tiêu tiêu dùng",
+      "ipa": "/kənsˈuːmə spˈɛndɪŋ/",
+      "accepted_forms": [
+        "consumer spending"
+      ],
+      "example": "The lesson uses “consumer spending” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "household debt",
+      "description_vi": "nợ hộ gia đình",
+      "explanation_en": "a band-appropriate finance concept referring to nợ hộ gia đình",
+      "ipa": "/hˈa‍ʊshə‍ʊld dˈɛt/",
+      "accepted_forms": [
+        "household debt"
+      ],
+      "example": "The lesson uses “household debt” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "investment",
+      "description_vi": "đầu tư",
+      "explanation_en": "a band-appropriate finance concept referring to đầu tư",
+      "ipa": "/ɪnvˈɛstmənt/",
+      "accepted_forms": [
+        "investment"
+      ],
+      "example": "The lesson uses “investment” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "cost of living",
+      "description_vi": "chi phí sinh hoạt",
+      "explanation_en": "a band-appropriate finance concept referring to chi phí sinh hoạt",
+      "ipa": "/kˈɒst ɒv lˈɪvɪŋ/",
+      "accepted_forms": [
+        "cost of living"
+      ],
+      "example": "The lesson uses “cost of living” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_5_5_6_0_FINANCE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_5_5_6_0_FINANCE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "finance"
+}

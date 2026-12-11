@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_0_7_5_FINANCE",
+  "version": 1,
+  "title": "Finance Vocabulary — Band 7.0-7.5",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "C1",
+  "difficulty_tier": "C1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Finance",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 core terms about finance.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "macroeconomic stability",
+      "description_vi": "ổn định kinh tế vĩ mô",
+      "explanation_en": "a band-appropriate finance concept referring to ổn định kinh tế vĩ mô",
+      "ipa": "/mˌakɹəɹˌiːkənˈɒmɪk stəbˈɪlɪti/",
+      "accepted_forms": [
+        "macroeconomic stability"
+      ],
+      "example": "The lesson uses “macroeconomic stability” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "systemic financial risk",
+      "description_vi": "rủi ro tài chính hệ thống",
+      "explanation_en": "a band-appropriate finance concept referring to rủi ro tài chính hệ thống",
+      "ipa": "/sɪstˈɛmɪk fa‍ɪnˈanʃə‍l ɹˈɪsk/",
+      "accepted_forms": [
+        "systemic financial risk"
+      ],
+      "example": "The lesson uses “systemic financial risk” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "wealth accumulation",
+      "description_vi": "tích lũy tài sản",
+      "explanation_en": "a band-appropriate finance concept referring to tích lũy tài sản",
+      "ipa": "/wˈɛlθ ɐkjˌuːmjʊlˈe‍ɪʃən/",
+      "accepted_forms": [
+        "wealth accumulation"
+      ],
+      "example": "The lesson uses “wealth accumulation” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "regulatory oversight",
+      "description_vi": "giám sát quản lý",
+      "explanation_en": "a band-appropriate finance concept referring to giám sát quản lý",
+      "ipa": "/ɹˌɛɡjʊlˈe‍ɪtəɹi ˈə‍ʊvəsˌa‍ɪt/",
+      "accepted_forms": [
+        "regulatory oversight"
+      ],
+      "example": "The lesson uses “regulatory oversight” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "capital-market efficiency",
+      "description_vi": "hiệu quả thị trường vốn",
+      "explanation_en": "a band-appropriate finance concept referring to hiệu quả thị trường vốn",
+      "ipa": "/kˈapɪtə‍lmˈɑːkɪt ɪfˈɪʃənsi/",
+      "accepted_forms": [
+        "capital-market efficiency"
+      ],
+      "example": "The lesson uses “capital-market efficiency” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "fiscal sustainability",
+      "description_vi": "bền vững tài khóa",
+      "explanation_en": "a band-appropriate finance concept referring to bền vững tài khóa",
+      "ipa": "/fˈɪskə‍l səstˌe‍ɪnəbˈɪlɪti/",
+      "accepted_forms": [
+        "fiscal sustainability"
+      ],
+      "example": "The lesson uses “fiscal sustainability” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 core level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_0_7_5_FINANCE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_0_7_5_FINANCE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "finance"
+}

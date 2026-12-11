@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_0_7_5_ENVIRONMENT",
+  "version": 1,
+  "title": "Environment Vocabulary — Band 7.0-7.5",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "C1",
+  "difficulty_tier": "C1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Environment",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 core terms about environment.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "anthropogenic emissions",
+      "description_vi": "phát thải do con người gây ra",
+      "explanation_en": "emissions resulting from human activities rather than natural processes",
+      "ipa": "/ˌanθɹəpəd‍ʒˈɛnɪk ɪmˈɪʃənz/",
+      "accepted_forms": [
+        "anthropogenic emissions"
+      ],
+      "example": "The lesson uses “anthropogenic emissions” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "ecological footprint",
+      "description_vi": "dấu chân sinh thái",
+      "explanation_en": "the amount of nature required to sustain consumption and absorb waste",
+      "ipa": "/ˌɛkəlˈɒd‍ʒɪkə‍l fˈʊtpɹɪnt/",
+      "accepted_forms": [
+        "ecological footprint"
+      ],
+      "example": "The lesson uses “ecological footprint” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "biodiversity loss",
+      "description_vi": "suy giảm đa dạng sinh học",
+      "explanation_en": "the decline or disappearance of species and genetic variety",
+      "ipa": "/bˌa‍ɪə‍ʊda‍ɪvˈɜːsɪti lˈɒs/",
+      "accepted_forms": [
+        "biodiversity loss"
+      ],
+      "example": "The lesson uses “biodiversity loss” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "mitigation strategy",
+      "description_vi": "chiến lược giảm thiểu",
+      "explanation_en": "a coordinated plan to reduce the severity of harmful impacts",
+      "ipa": "/mˌɪtɪɡˈe‍ɪʃən stɹˈatəd‍ʒi/",
+      "accepted_forms": [
+        "mitigation strategy"
+      ],
+      "example": "The lesson uses “mitigation strategy” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "conservation imperative",
+      "description_vi": "yêu cầu cấp thiết về bảo tồn",
+      "explanation_en": "an urgent and compelling need to protect nature",
+      "ipa": "/kˌɒnsəvˈe‍ɪʃən ɪmpˈɛɹətˌɪv/",
+      "accepted_forms": [
+        "conservation imperative"
+      ],
+      "example": "The lesson uses “conservation imperative” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "environmental externality",
+      "description_vi": "ngoại tác môi trường",
+      "explanation_en": "an environmental cost or benefit not reflected in a market price",
+      "ipa": "/ɛnvˌa‍ɪɹənmˈɛntə‍l ɛkstˈɜːnˈalɪti/",
+      "accepted_forms": [
+        "environmental externality"
+      ],
+      "example": "The lesson uses “environmental externality” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 core level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_0_7_5_ENVIRONMENT",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_0_7_5_ENVIRONMENT",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "environment"
+}

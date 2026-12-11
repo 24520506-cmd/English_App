@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_5_7_0_HEALTH",
+  "version": 1,
+  "title": "Health Vocabulary — Band 6.5-7.0",
+  "band_id": "6_5_7_0",
+  "band": "6.5-7.0",
+  "cefr_reference": "B2+/C1",
+  "difficulty_tier": "C1 threshold",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Health",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 threshold terms about health.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "healthcare infrastructure",
+      "description_vi": "hạ tầng y tế",
+      "explanation_en": "a band-appropriate health concept referring to hạ tầng y tế",
+      "ipa": "/hˈɛlθke‍əɹ ˈɪnfɹəstɹˌʌkt‍ʃə/",
+      "accepted_forms": [
+        "healthcare infrastructure"
+      ],
+      "example": "The lesson uses “healthcare infrastructure” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "preventive intervention",
+      "description_vi": "can thiệp phòng ngừa",
+      "explanation_en": "a band-appropriate health concept referring to can thiệp phòng ngừa",
+      "ipa": "/pɹɪvˈɛntɪv ˌɪntəvˈɛnʃən/",
+      "accepted_forms": [
+        "preventive intervention"
+      ],
+      "example": "The lesson uses “preventive intervention” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "epidemiological trend",
+      "description_vi": "xu hướng dịch tễ",
+      "explanation_en": "a band-appropriate health concept referring to xu hướng dịch tễ",
+      "ipa": "/ˌɛpɪdˌɛmɪəlˈɒd‍ʒɪkə‍l tɹˈɛnd/",
+      "accepted_forms": [
+        "epidemiological trend"
+      ],
+      "example": "The lesson uses “epidemiological trend” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "patient-centred care",
+      "description_vi": "chăm sóc lấy bệnh nhân làm trung tâm",
+      "explanation_en": "a band-appropriate health concept referring to chăm sóc lấy bệnh nhân làm trung tâm",
+      "ipa": "/pˈe‍ɪʃəntsˈɛntəd kˈe‍ə/",
+      "accepted_forms": [
+        "patient-centred care"
+      ],
+      "example": "The lesson uses “patient-centred care” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "non-communicable disease",
+      "description_vi": "bệnh không lây nhiễm",
+      "explanation_en": "a band-appropriate health concept referring to bệnh không lây nhiễm",
+      "ipa": "/nˈɒŋkəmjˈuːnɪkəbə‍l dɪzˈiːz/",
+      "accepted_forms": [
+        "non-communicable disease"
+      ],
+      "example": "The lesson uses “non-communicable disease” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "health policy reform",
+      "description_vi": "cải cách chính sách y tế",
+      "explanation_en": "a band-appropriate health concept referring to cải cách chính sách y tế",
+      "ipa": "/hˈɛlθ pˈɒlɪsi ɹɪfˈɔːm/",
+      "accepted_forms": [
+        "health policy reform"
+      ],
+      "example": "The lesson uses “health policy reform” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_5_7_0_HEALTH",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_5_7_0_HEALTH",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "health"
+}

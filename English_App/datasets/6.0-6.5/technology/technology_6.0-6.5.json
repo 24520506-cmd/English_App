@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_0_6_5_TECHNOLOGY",
+  "version": 1,
+  "title": "Technology Vocabulary — Band 6.0-6.5",
+  "band_id": "6_0_6_5",
+  "band": "6.0-6.5",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Technology",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 upper terms about technology.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "artificial intelligence",
+      "description_vi": "trí tuệ nhân tạo",
+      "explanation_en": "computer systems able to perform tasks associated with human intelligence",
+      "ipa": "/ˌɑːtɪfˈɪʃə‍l ɪntˈɛlɪd‍ʒəns/",
+      "accepted_forms": [
+        "artificial intelligence"
+      ],
+      "example": "The lesson uses “artificial intelligence” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "data breach",
+      "description_vi": "vụ rò rỉ dữ liệu",
+      "explanation_en": "an incident in which protected information is accessed without permission",
+      "ipa": "/dˈe‍ɪtə bɹˈiːt‍ʃ/",
+      "accepted_forms": [
+        "data breach"
+      ],
+      "example": "The lesson uses “data breach” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "algorithm",
+      "description_vi": "thuật toán",
+      "explanation_en": "a set of rules a computer follows to solve a problem",
+      "ipa": "/ˈalɡəɹˌɪθəm/",
+      "accepted_forms": [
+        "algorithm"
+      ],
+      "example": "The lesson uses “algorithm” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B2 upper level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "cloud computing",
+      "description_vi": "điện toán đám mây",
+      "explanation_en": "the delivery of computing services through remote internet servers",
+      "ipa": "/klˈa‍ʊd kəmpjˈuːtɪŋ/",
+      "accepted_forms": [
+        "cloud computing"
+      ],
+      "example": "The lesson uses “cloud computing” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "technological advancement",
+      "description_vi": "tiến bộ công nghệ",
+      "explanation_en": "a significant improvement in technological capability",
+      "ipa": "/tˌɛknəlˈɒd‍ʒɪkə‍l ɐdvˈansmənt/",
+      "accepted_forms": [
+        "technological advancement"
+      ],
+      "example": "The lesson uses “technological advancement” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "user interface",
+      "description_vi": "giao diện người dùng",
+      "explanation_en": "the controls and displays through which a person uses a system",
+      "ipa": "/jˈuːzəɹ ˈɪntəfˌe‍ɪs/",
+      "accepted_forms": [
+        "user interface"
+      ],
+      "example": "The lesson uses “user interface” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_0_6_5_TECHNOLOGY",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_0_6_5_TECHNOLOGY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "technology"
+}

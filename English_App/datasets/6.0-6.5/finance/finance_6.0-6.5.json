@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_0_6_5_FINANCE",
+  "version": 1,
+  "title": "Finance Vocabulary — Band 6.0-6.5",
+  "band_id": "6_0_6_5",
+  "band": "6.0-6.5",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Finance",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 upper terms about finance.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "disposable income",
+      "description_vi": "thu nhập khả dụng",
+      "explanation_en": "a band-appropriate finance concept referring to thu nhập khả dụng",
+      "ipa": "/dɪspˈə‍ʊzəbə‍l ˈɪŋkʌm/",
+      "accepted_forms": [
+        "disposable income"
+      ],
+      "example": "The lesson uses “disposable income” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "financial literacy",
+      "description_vi": "hiểu biết tài chính",
+      "explanation_en": "a band-appropriate finance concept referring to hiểu biết tài chính",
+      "ipa": "/fa‍ɪnˈanʃə‍l lˈɪtəɹəsi/",
+      "accepted_forms": [
+        "financial literacy"
+      ],
+      "example": "The lesson uses “financial literacy” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "market volatility",
+      "description_vi": "biến động thị trường",
+      "explanation_en": "a band-appropriate finance concept referring to biến động thị trường",
+      "ipa": "/mˈɑːkɪt vˌɒlɐtˈɪlɪti/",
+      "accepted_forms": [
+        "market volatility"
+      ],
+      "example": "The lesson uses “market volatility” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "economic downturn",
+      "description_vi": "suy thoái kinh tế",
+      "explanation_en": "a band-appropriate finance concept referring to suy thoái kinh tế",
+      "ipa": "/ˌiːkənˈɒmɪk dˈa‍ʊntɜːn/",
+      "accepted_forms": [
+        "economic downturn"
+      ],
+      "example": "The lesson uses “economic downturn” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "wealth distribution",
+      "description_vi": "phân phối tài sản",
+      "explanation_en": "a band-appropriate finance concept referring to phân phối tài sản",
+      "ipa": "/wˈɛlθ dˌɪstɹɪbjˈuːʃən/",
+      "accepted_forms": [
+        "wealth distribution"
+      ],
+      "example": "The lesson uses “wealth distribution” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "purchasing power",
+      "description_vi": "sức mua",
+      "explanation_en": "a band-appropriate finance concept referring to sức mua",
+      "ipa": "/pˈɜːt‍ʃɪsɪŋ pˈa‍ʊə/",
+      "accepted_forms": [
+        "purchasing power"
+      ],
+      "example": "The lesson uses “purchasing power” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_0_6_5_FINANCE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_0_6_5_FINANCE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "finance"
+}

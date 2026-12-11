@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_0_7_5_TECHNOLOGY",
+  "version": 1,
+  "title": "Technology Vocabulary — Band 7.0-7.5",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "C1",
+  "difficulty_tier": "C1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Technology",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 core terms about technology.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "computational thinking",
+      "description_vi": "tư duy điện toán",
+      "explanation_en": "solving problems through decomposition, patterns, and algorithmic logic",
+      "ipa": "/kˌɒmpjuːtˈe‍ɪʃənə‍l θˈɪŋkɪŋ/",
+      "accepted_forms": [
+        "computational thinking"
+      ],
+      "example": "The lesson uses “computational thinking” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "predictive analytics",
+      "description_vi": "phân tích dự đoán",
+      "explanation_en": "the use of data models to forecast likely outcomes",
+      "ipa": "/pɹɪdˈɪktɪv ˌanɐlˈɪtɪks/",
+      "accepted_forms": [
+        "predictive analytics"
+      ],
+      "example": "The lesson uses “predictive analytics” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "autonomous systems",
+      "description_vi": "hệ thống tự hành",
+      "explanation_en": "systems capable of operating with limited human control",
+      "ipa": "/ɔːtˈɒnəməs sˈɪstəmz/",
+      "accepted_forms": [
+        "autonomous systems"
+      ],
+      "example": "The lesson uses “autonomous systems” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "encryption protocol",
+      "description_vi": "giao thức mã hóa",
+      "explanation_en": "a defined procedure for securing information through encryption",
+      "ipa": "/ɛŋkɹˈɪpʃən pɹˈə‍ʊtəkˌɒl/",
+      "accepted_forms": [
+        "encryption protocol"
+      ],
+      "example": "The lesson uses “encryption protocol” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "platform economy",
+      "description_vi": "kinh tế nền tảng",
+      "explanation_en": "economic activity organized through digital platforms connecting participants",
+      "ipa": "/plˈatfɔːm ɪkˈɒnəmi/",
+      "accepted_forms": [
+        "platform economy"
+      ],
+      "example": "The lesson uses “platform economy” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "surveillance capitalism",
+      "description_vi": "chủ nghĩa tư bản giám sát",
+      "explanation_en": "a business model based on collecting and monetizing behavioural data",
+      "ipa": "/səvˈe‍ɪləns kˈapɪtəlˌɪzəm/",
+      "accepted_forms": [
+        "surveillance capitalism"
+      ],
+      "example": "The lesson uses “surveillance capitalism” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 core level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_0_7_5_TECHNOLOGY",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_0_7_5_TECHNOLOGY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "technology"
+}

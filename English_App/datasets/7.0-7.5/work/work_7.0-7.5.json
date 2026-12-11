@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_0_7_5_WORK",
+  "version": 1,
+  "title": "Work Vocabulary — Band 7.0-7.5",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "C1",
+  "difficulty_tier": "C1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Work",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 core terms about work.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "precarious employment",
+      "description_vi": "việc làm bấp bênh",
+      "explanation_en": "a band-appropriate work concept referring to việc làm bấp bênh",
+      "ipa": "/pɹɪkˈe‍əɹi‍əs ɛmplˈɔ‍ɪmənt/",
+      "accepted_forms": [
+        "precarious employment"
+      ],
+      "example": "The lesson uses “precarious employment” accurately in a work discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing work at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "organisational restructuring",
+      "description_vi": "tái cấu trúc tổ chức",
+      "explanation_en": "a band-appropriate work concept referring to tái cấu trúc tổ chức",
+      "ipa": "/ˌɔːɡɐna‍ɪzˈe‍ɪʃənə‍l ɹɪstɹˈʌkt‍ʃəɹɪŋ/",
+      "accepted_forms": [
+        "organisational restructuring"
+      ],
+      "example": "The lesson uses “organisational restructuring” accurately in a work discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing work at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "workforce displacement",
+      "description_vi": "sự thay thế lao động",
+      "explanation_en": "a band-appropriate work concept referring to sự thay thế lao động",
+      "ipa": "/wˈɜːkfɔːs dɪsplˈe‍ɪsmənt/",
+      "accepted_forms": [
+        "workforce displacement"
+      ],
+      "example": "The lesson uses “workforce displacement” accurately in a work discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing work at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "collective bargaining",
+      "description_vi": "thương lượng tập thể",
+      "explanation_en": "a band-appropriate work concept referring to thương lượng tập thể",
+      "ipa": "/kəlˈɛktɪv bˈɑːɡɪnɪŋ/",
+      "accepted_forms": [
+        "collective bargaining"
+      ],
+      "example": "The lesson uses “collective bargaining” accurately in a work discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing work at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "occupational autonomy",
+      "description_vi": "tính tự chủ nghề nghiệp",
+      "explanation_en": "a band-appropriate work concept referring to tính tự chủ nghề nghiệp",
+      "ipa": "/ˌɒkjʊpˈe‍ɪʃənə‍l ɔːtˈɒnəmi/",
+      "accepted_forms": [
+        "occupational autonomy"
+      ],
+      "example": "The lesson uses “occupational autonomy” accurately in a work discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing work at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "human-capital development",
+      "description_vi": "phát triển vốn nhân lực",
+      "explanation_en": "a band-appropriate work concept referring to phát triển vốn nhân lực",
+      "ipa": "/hjˈuːməŋkˈapɪtə‍l dɪvˈɛləpmənt/",
+      "accepted_forms": [
+        "human-capital development"
+      ],
+      "example": "The lesson uses “human-capital development” accurately in a work discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing work at C1 core level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_0_7_5_WORK",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_0_7_5_WORK",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "work"
+}

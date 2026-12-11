@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC__5_5_FINANCE",
+  "version": 1,
+  "title": "Finance Vocabulary — Band <5.5",
+  "band_id": "<5_5",
+  "band": "<5.5",
+  "cefr_reference": "B1",
+  "difficulty_tier": "B1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Finance",
+  "status": "draft",
+  "objective": "Learn and use 6 B1 core terms about finance.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "income",
+      "description_vi": "thu nhập",
+      "explanation_en": "a band-appropriate finance concept referring to thu nhập",
+      "ipa": "/ˈɪŋkʌm/",
+      "accepted_forms": [
+        "income"
+      ],
+      "example": "The lesson uses “income” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "expense",
+      "description_vi": "chi phí",
+      "explanation_en": "a band-appropriate finance concept referring to chi phí",
+      "ipa": "/ɛkspˈɛns/",
+      "accepted_forms": [
+        "expense"
+      ],
+      "example": "The lesson uses “expense” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "budget",
+      "description_vi": "ngân sách",
+      "explanation_en": "a band-appropriate finance concept referring to ngân sách",
+      "ipa": "/bˈʌd‍ʒɪt/",
+      "accepted_forms": [
+        "budget"
+      ],
+      "example": "The lesson uses “budget” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "save money",
+      "description_vi": "tiết kiệm tiền",
+      "explanation_en": "a band-appropriate finance concept referring to tiết kiệm tiền",
+      "ipa": "/sˈe‍ɪv mˈʌni/",
+      "accepted_forms": [
+        "save money"
+      ],
+      "example": "The lesson uses “save money” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B1 core level.",
+      "part_of_speech": "verb phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "afford",
+      "description_vi": "có khả năng chi trả",
+      "explanation_en": "a band-appropriate finance concept referring to có khả năng chi trả",
+      "ipa": "/ɐfˈɔːd/",
+      "accepted_forms": [
+        "afford"
+      ],
+      "example": "The lesson uses “afford” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B1 core level.",
+      "part_of_speech": "verb"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "bank account",
+      "description_vi": "tài khoản ngân hàng",
+      "explanation_en": "a band-appropriate finance concept referring to tài khoản ngân hàng",
+      "ipa": "/bˈaŋk ɐkˈa‍ʊnt/",
+      "accepted_forms": [
+        "bank account"
+      ],
+      "example": "The lesson uses “bank account” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at B1 core level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC__5_5_FINANCE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC__5_5_FINANCE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "finance"
+}

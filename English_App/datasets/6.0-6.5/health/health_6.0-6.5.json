@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_0_6_5_HEALTH",
+  "version": 1,
+  "title": "Health Vocabulary — Band 6.0-6.5",
+  "band_id": "6_0_6_5",
+  "band": "6.0-6.5",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Health",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 upper terms about health.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "sedentary lifestyle",
+      "description_vi": "lối sống ít vận động",
+      "explanation_en": "a band-appropriate health concept referring to lối sống ít vận động",
+      "ipa": "/sˈɛdəntəɹi lˈa‍ɪfsta‍ɪl/",
+      "accepted_forms": [
+        "sedentary lifestyle"
+      ],
+      "example": "The lesson uses “sedentary lifestyle” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "public health campaign",
+      "description_vi": "chiến dịch y tế công cộng",
+      "explanation_en": "a band-appropriate health concept referring to chiến dịch y tế công cộng",
+      "ipa": "/pˈʌblɪk hˈɛlθ kampˈe‍ɪn/",
+      "accepted_forms": [
+        "public health campaign"
+      ],
+      "example": "The lesson uses “public health campaign” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "medical intervention",
+      "description_vi": "can thiệp y tế",
+      "explanation_en": "a band-appropriate health concept referring to can thiệp y tế",
+      "ipa": "/mˈɛdɪkə‍l ˌɪntəvˈɛnʃən/",
+      "accepted_forms": [
+        "medical intervention"
+      ],
+      "example": "The lesson uses “medical intervention” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "life expectancy",
+      "description_vi": "tuổi thọ kỳ vọng",
+      "explanation_en": "a band-appropriate health concept referring to tuổi thọ kỳ vọng",
+      "ipa": "/lˈa‍ɪf ɛkspˈɛktənsi/",
+      "accepted_forms": [
+        "life expectancy"
+      ],
+      "example": "The lesson uses “life expectancy” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "health disparity",
+      "description_vi": "chênh lệch sức khỏe",
+      "explanation_en": "a band-appropriate health concept referring to chênh lệch sức khỏe",
+      "ipa": "/hˈɛlθ dɪspˈaɹɪti/",
+      "accepted_forms": [
+        "health disparity"
+      ],
+      "example": "The lesson uses “health disparity” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "immune response",
+      "description_vi": "phản ứng miễn dịch",
+      "explanation_en": "a band-appropriate health concept referring to phản ứng miễn dịch",
+      "ipa": "/ɪmjˈuːn ɹɪspˈɒns/",
+      "accepted_forms": [
+        "immune response"
+      ],
+      "example": "The lesson uses “immune response” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_0_6_5_HEALTH",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_0_6_5_HEALTH",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "health"
+}

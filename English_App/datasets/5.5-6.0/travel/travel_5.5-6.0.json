@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_5_5_6_0_TRAVEL",
+  "version": 1,
+  "title": "Travel Vocabulary — Band 5.5-6.0",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 foundation",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Travel",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 foundation terms about travel.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "cultural immersion",
+      "description_vi": "hòa mình vào văn hóa",
+      "explanation_en": "a band-appropriate travel concept referring to hòa mình vào văn hóa",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l ɪmˈɜːʃən/",
+      "accepted_forms": [
+        "cultural immersion"
+      ],
+      "example": "The lesson uses “cultural immersion” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "tourist attraction",
+      "description_vi": "điểm thu hút du khách",
+      "explanation_en": "a band-appropriate travel concept referring to điểm thu hút du khách",
+      "ipa": "/tˈʊ‍əɹɪst ɐtɹˈakʃən/",
+      "accepted_forms": [
+        "tourist attraction"
+      ],
+      "example": "The lesson uses “tourist attraction” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "itinerary",
+      "description_vi": "lịch trình",
+      "explanation_en": "a band-appropriate travel concept referring to lịch trình",
+      "ipa": "/a‍ɪtˈɪnəɹəɹi/",
+      "accepted_forms": [
+        "itinerary"
+      ],
+      "example": "The lesson uses “itinerary” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "hospitality",
+      "description_vi": "dịch vụ hiếu khách",
+      "explanation_en": "a band-appropriate travel concept referring to dịch vụ hiếu khách",
+      "ipa": "/hˌɒspɪtˈalɪti/",
+      "accepted_forms": [
+        "hospitality"
+      ],
+      "example": "The lesson uses “hospitality” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "peak season",
+      "description_vi": "mùa cao điểm",
+      "explanation_en": "a band-appropriate travel concept referring to mùa cao điểm",
+      "ipa": "/pˈiːk sˈiːzən/",
+      "accepted_forms": [
+        "peak season"
+      ],
+      "example": "The lesson uses “peak season” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "responsible tourism",
+      "description_vi": "du lịch có trách nhiệm",
+      "explanation_en": "a band-appropriate travel concept referring to du lịch có trách nhiệm",
+      "ipa": "/ɹɪspˈɒnsɪbə‍l tˈʊ‍əɹɪzəm/",
+      "accepted_forms": [
+        "responsible tourism"
+      ],
+      "example": "The lesson uses “responsible tourism” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_5_5_6_0_TRAVEL",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_5_5_6_0_TRAVEL",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "travel"
+}

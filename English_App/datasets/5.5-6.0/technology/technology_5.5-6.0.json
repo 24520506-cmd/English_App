@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_5_5_6_0_TECHNOLOGY",
+  "version": 1,
+  "title": "Technology Vocabulary — Band 5.5-6.0",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 foundation",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Technology",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 foundation terms about technology.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "automation",
+      "description_vi": "tự động hóa",
+      "explanation_en": "the use of machines or software to perform tasks automatically",
+      "ipa": "/ˌɔːtəmˈe‍ɪʃən/",
+      "accepted_forms": [
+        "automation"
+      ],
+      "example": "The lesson uses “automation” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "cybersecurity",
+      "description_vi": "an ninh mạng",
+      "explanation_en": "protection of computer systems and data from attack",
+      "ipa": "/sˌa‍ɪbəsɪkjˈʊ‍əɹɪti/",
+      "accepted_forms": [
+        "cybersecurity"
+      ],
+      "example": "The lesson uses “cybersecurity” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "database",
+      "description_vi": "cơ sở dữ liệu",
+      "explanation_en": "an organized collection of information stored electronically",
+      "ipa": "/dˈe‍ɪtəbˌe‍ɪs/",
+      "accepted_forms": [
+        "database"
+      ],
+      "example": "The lesson uses “database” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "privacy",
+      "description_vi": "quyền riêng tư",
+      "explanation_en": "the right to control access to personal information",
+      "ipa": "/pɹˈɪvəsi/",
+      "accepted_forms": [
+        "privacy"
+      ],
+      "example": "The lesson uses “privacy” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "innovation",
+      "description_vi": "sự đổi mới",
+      "explanation_en": "a new idea, method, or product that creates improvement",
+      "ipa": "/ˌɪnəvˈe‍ɪʃən/",
+      "accepted_forms": [
+        "innovation"
+      ],
+      "example": "The lesson uses “innovation” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "digital literacy",
+      "description_vi": "năng lực số",
+      "explanation_en": "the ability to use digital tools effectively and safely",
+      "ipa": "/dˈɪd‍ʒɪtə‍l lˈɪtəɹəsi/",
+      "accepted_forms": [
+        "digital literacy"
+      ],
+      "example": "The lesson uses “digital literacy” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_5_5_6_0_TECHNOLOGY",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_5_5_6_0_TECHNOLOGY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "technology"
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_5_7_0_SOCIETY",
+  "version": 1,
+  "title": "Society Vocabulary — Band 6.5-7.0",
+  "band_id": "6_5_7_0",
+  "band": "6.5-7.0",
+  "cefr_reference": "B2+/C1",
+  "difficulty_tier": "C1 threshold",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Society",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 threshold terms about society.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "institutional trust",
+      "description_vi": "niềm tin thể chế",
+      "explanation_en": "a band-appropriate society concept referring to niềm tin thể chế",
+      "ipa": "/ˌɪnstɪtjˈuːʃənə‍l tɹˈʌst/",
+      "accepted_forms": [
+        "institutional trust"
+      ],
+      "example": "The lesson uses “institutional trust” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "social exclusion",
+      "description_vi": "loại trừ xã hội",
+      "explanation_en": "a band-appropriate society concept referring to loại trừ xã hội",
+      "ipa": "/sˈə‍ʊʃə‍l ɛksklˈuːʒən/",
+      "accepted_forms": [
+        "social exclusion"
+      ],
+      "example": "The lesson uses “social exclusion” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "demographic transition",
+      "description_vi": "chuyển đổi nhân khẩu học",
+      "explanation_en": "a band-appropriate society concept referring to chuyển đổi nhân khẩu học",
+      "ipa": "/dˌɛməɡɹˈafɪk tɹansˈɪʃən/",
+      "accepted_forms": [
+        "demographic transition"
+      ],
+      "example": "The lesson uses “demographic transition” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "participatory governance",
+      "description_vi": "quản trị có sự tham gia",
+      "explanation_en": "a band-appropriate society concept referring to quản trị có sự tham gia",
+      "ipa": "/pɑːtˈɪsɪpətəɹi ɡˈʌvənəns/",
+      "accepted_forms": [
+        "participatory governance"
+      ],
+      "example": "The lesson uses “participatory governance” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "structural inequality",
+      "description_vi": "bất bình đẳng cơ cấu",
+      "explanation_en": "a band-appropriate society concept referring to bất bình đẳng cơ cấu",
+      "ipa": "/stɹˈʌkt‍ʃəɹə‍l ɪniːkwˈɒlɪti/",
+      "accepted_forms": [
+        "structural inequality"
+      ],
+      "example": "The lesson uses “structural inequality” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "community resilience",
+      "description_vi": "khả năng chống chịu cộng đồng",
+      "explanation_en": "a band-appropriate society concept referring to khả năng chống chịu cộng đồng",
+      "ipa": "/kəmjˈuːnɪti ɹɪsˈɪli‍əns/",
+      "accepted_forms": [
+        "community resilience"
+      ],
+      "example": "The lesson uses “community resilience” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_5_7_0_SOCIETY",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_5_7_0_SOCIETY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "society"
+}

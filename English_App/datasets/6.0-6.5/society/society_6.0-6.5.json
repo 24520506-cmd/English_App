@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_0_6_5_SOCIETY",
+  "version": 1,
+  "title": "Society Vocabulary — Band 6.0-6.5",
+  "band_id": "6_0_6_5",
+  "band": "6.0-6.5",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Society",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 upper terms about society.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "social cohesion",
+      "description_vi": "gắn kết xã hội",
+      "explanation_en": "a band-appropriate society concept referring to gắn kết xã hội",
+      "ipa": "/sˈə‍ʊʃə‍l kə‍ʊhˈiːʒən/",
+      "accepted_forms": [
+        "social cohesion"
+      ],
+      "example": "The lesson uses “social cohesion” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "demographic change",
+      "description_vi": "thay đổi nhân khẩu học",
+      "explanation_en": "a band-appropriate society concept referring to thay đổi nhân khẩu học",
+      "ipa": "/dˌɛməɡɹˈafɪk t‍ʃˈe‍ɪnd‍ʒ/",
+      "accepted_forms": [
+        "demographic change"
+      ],
+      "example": "The lesson uses “demographic change” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "marginalised group",
+      "description_vi": "nhóm bị gạt ra bên lề",
+      "explanation_en": "a band-appropriate society concept referring to nhóm bị gạt ra bên lề",
+      "ipa": "/mˈɑːd‍ʒɪnəlˌa‍ɪzd ɡɹˈuːp/",
+      "accepted_forms": [
+        "marginalised group"
+      ],
+      "example": "The lesson uses “marginalised group” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "social mobility",
+      "description_vi": "dịch chuyển xã hội",
+      "explanation_en": "a band-appropriate society concept referring to dịch chuyển xã hội",
+      "ipa": "/sˈə‍ʊʃə‍l mə‍ʊbˈɪlɪti/",
+      "accepted_forms": [
+        "social mobility"
+      ],
+      "example": "The lesson uses “social mobility” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "civic engagement",
+      "description_vi": "tham gia công dân",
+      "explanation_en": "a band-appropriate society concept referring to tham gia công dân",
+      "ipa": "/sˈɪvɪk ɛŋɡˈe‍ɪd‍ʒmənt/",
+      "accepted_forms": [
+        "civic engagement"
+      ],
+      "example": "The lesson uses “civic engagement” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "public policy",
+      "description_vi": "chính sách công",
+      "explanation_en": "a band-appropriate society concept referring to chính sách công",
+      "ipa": "/pˈʌblɪk pˈɒlɪsi/",
+      "accepted_forms": [
+        "public policy"
+      ],
+      "example": "The lesson uses “public policy” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_0_6_5_SOCIETY",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_0_6_5_SOCIETY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "society"
+}

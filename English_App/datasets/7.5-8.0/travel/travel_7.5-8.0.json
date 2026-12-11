@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_5_8_0_TRAVEL",
+  "version": 1,
+  "title": "Travel Vocabulary — Band 7.5-8.0",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1+",
+  "difficulty_tier": "C1 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Travel",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 upper terms about travel.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "tourism leakage",
+      "description_vi": "thất thoát doanh thu du lịch",
+      "explanation_en": "a band-appropriate travel concept referring to thất thoát doanh thu du lịch",
+      "ipa": "/tˈʊ‍əɹɪzəm lˈiːkɪd‍ʒ/",
+      "accepted_forms": [
+        "tourism leakage"
+      ],
+      "example": "The lesson uses “tourism leakage” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "destination gentrification",
+      "description_vi": "sang hóa điểm đến",
+      "explanation_en": "a band-appropriate travel concept referring to sang hóa điểm đến",
+      "ipa": "/dˌɛstɪnˈe‍ɪʃən d‍ʒˌɛntɹɪfɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "destination gentrification"
+      ],
+      "example": "The lesson uses “destination gentrification” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "overtourism mitigation",
+      "description_vi": "giảm thiểu quá tải du lịch",
+      "explanation_en": "a band-appropriate travel concept referring to giảm thiểu quá tải du lịch",
+      "ipa": "/ˌə‍ʊvətˈʊ‍əɹɪzəm mˌɪtɪɡˈe‍ɪʃən/",
+      "accepted_forms": [
+        "overtourism mitigation"
+      ],
+      "example": "The lesson uses “overtourism mitigation” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "experiential authenticity",
+      "description_vi": "tính chân thực trải nghiệm",
+      "explanation_en": "a band-appropriate travel concept referring to tính chân thực trải nghiệm",
+      "ipa": "/ɛkspˌi‍əɹɪˈɛnʃə‍l ɔːθəntˈɪsɪti/",
+      "accepted_forms": [
+        "experiential authenticity"
+      ],
+      "example": "The lesson uses “experiential authenticity” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "tourism-dependency syndrome",
+      "description_vi": "hội chứng phụ thuộc du lịch",
+      "explanation_en": "a band-appropriate travel concept referring to hội chứng phụ thuộc du lịch",
+      "ipa": "/tˈʊ‍əɹɪzəmdɪpˈɛndənsi sˈɪndɹə‍ʊm/",
+      "accepted_forms": [
+        "tourism-dependency syndrome"
+      ],
+      "example": "The lesson uses “tourism-dependency syndrome” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "heritage dissonance",
+      "description_vi": "xung đột diễn giải di sản",
+      "explanation_en": "a band-appropriate travel concept referring to xung đột diễn giải di sản",
+      "ipa": "/hˈɛɹɪtɪd‍ʒ dˈɪsənəns/",
+      "accepted_forms": [
+        "heritage dissonance"
+      ],
+      "example": "The lesson uses “heritage dissonance” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_5_8_0_TRAVEL",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_5_8_0_TRAVEL",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "travel"
+}

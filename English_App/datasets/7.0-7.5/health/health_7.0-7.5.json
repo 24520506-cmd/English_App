@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_0_7_5_HEALTH",
+  "version": 1,
+  "title": "Health Vocabulary — Band 7.0-7.5",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "C1",
+  "difficulty_tier": "C1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Health",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 core terms about health.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "epidemiological surveillance",
+      "description_vi": "giám sát dịch tễ",
+      "explanation_en": "a band-appropriate health concept referring to giám sát dịch tễ",
+      "ipa": "/ˌɛpɪdˌɛmɪəlˈɒd‍ʒɪkə‍l səvˈe‍ɪləns/",
+      "accepted_forms": [
+        "epidemiological surveillance"
+      ],
+      "example": "The lesson uses “epidemiological surveillance” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "healthcare inequity",
+      "description_vi": "bất công y tế",
+      "explanation_en": "a band-appropriate health concept referring to bất công y tế",
+      "ipa": "/hˈɛlθke‍əɹ ɪnˈɛkwɪti/",
+      "accepted_forms": [
+        "healthcare inequity"
+      ],
+      "example": "The lesson uses “healthcare inequity” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "therapeutic efficacy",
+      "description_vi": "hiệu quả điều trị",
+      "explanation_en": "a band-appropriate health concept referring to hiệu quả điều trị",
+      "ipa": "/θˌɛɹəpjˈuːtɪk ˈɛfɪkəsi/",
+      "accepted_forms": [
+        "therapeutic efficacy"
+      ],
+      "example": "The lesson uses “therapeutic efficacy” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "behavioural intervention",
+      "description_vi": "can thiệp hành vi",
+      "explanation_en": "a band-appropriate health concept referring to can thiệp hành vi",
+      "ipa": "/bɪhˈe‍ɪvjəɹə‍l ˌɪntəvˈɛnʃən/",
+      "accepted_forms": [
+        "behavioural intervention"
+      ],
+      "example": "The lesson uses “behavioural intervention” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "population health",
+      "description_vi": "sức khỏe dân số",
+      "explanation_en": "a band-appropriate health concept referring to sức khỏe dân số",
+      "ipa": "/pˌɒpjʊlˈe‍ɪʃən hˈɛlθ/",
+      "accepted_forms": [
+        "population health"
+      ],
+      "example": "The lesson uses “population health” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "clinical governance",
+      "description_vi": "quản trị lâm sàng",
+      "explanation_en": "a band-appropriate health concept referring to quản trị lâm sàng",
+      "ipa": "/klˈɪnɪkə‍l ɡˈʌvənəns/",
+      "accepted_forms": [
+        "clinical governance"
+      ],
+      "example": "The lesson uses “clinical governance” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 core level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_0_7_5_HEALTH",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_0_7_5_HEALTH",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "health"
+}

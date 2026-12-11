@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_5_5_6_0_HEALTH",
+  "version": 1,
+  "title": "Health Vocabulary — Band 5.5-6.0",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 foundation",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Health",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 foundation terms about health.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "preventive care",
+      "description_vi": "chăm sóc phòng ngừa",
+      "explanation_en": "a band-appropriate health concept referring to chăm sóc phòng ngừa",
+      "ipa": "/pɹɪvˈɛntɪv kˈe‍ə/",
+      "accepted_forms": [
+        "preventive care"
+      ],
+      "example": "The lesson uses “preventive care” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "mental health",
+      "description_vi": "sức khỏe tinh thần",
+      "explanation_en": "a band-appropriate health concept referring to sức khỏe tinh thần",
+      "ipa": "/mˈɛntə‍l hˈɛlθ/",
+      "accepted_forms": [
+        "mental health"
+      ],
+      "example": "The lesson uses “mental health” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "nutrient",
+      "description_vi": "chất dinh dưỡng",
+      "explanation_en": "a band-appropriate health concept referring to chất dinh dưỡng",
+      "ipa": "/njˈuːtɹi‍ənt/",
+      "accepted_forms": [
+        "nutrient"
+      ],
+      "example": "The lesson uses “nutrient” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "diagnosis",
+      "description_vi": "chẩn đoán",
+      "explanation_en": "a band-appropriate health concept referring to chẩn đoán",
+      "ipa": "/dˌa‍ɪəɡnˈə‍ʊsɪs/",
+      "accepted_forms": [
+        "diagnosis"
+      ],
+      "example": "The lesson uses “diagnosis” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "chronic disease",
+      "description_vi": "bệnh mãn tính",
+      "explanation_en": "a band-appropriate health concept referring to bệnh mãn tính",
+      "ipa": "/kɹˈɒnɪk dɪzˈiːz/",
+      "accepted_forms": [
+        "chronic disease"
+      ],
+      "example": "The lesson uses “chronic disease” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "healthcare access",
+      "description_vi": "khả năng tiếp cận y tế",
+      "explanation_en": "a band-appropriate health concept referring to khả năng tiếp cận y tế",
+      "ipa": "/hˈɛlθke‍əɹ ˈaksɛs/",
+      "accepted_forms": [
+        "healthcare access"
+      ],
+      "example": "The lesson uses “healthcare access” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_5_5_6_0_HEALTH",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_5_5_6_0_HEALTH",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "health"
+}

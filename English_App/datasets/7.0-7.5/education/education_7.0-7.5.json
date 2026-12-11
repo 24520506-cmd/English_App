@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_0_7_5_EDUCATION",
+  "version": 1,
+  "title": "Education Vocabulary — Band 7.0-7.5",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "C1",
+  "difficulty_tier": "C1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Education",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 core terms about education.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "metacognition",
+      "description_vi": "siêu nhận thức",
+      "explanation_en": "awareness and regulation of one’s own thinking and learning",
+      "ipa": "/mˌɛtəkəɡnˈɪʃən/",
+      "accepted_forms": [
+        "metacognition"
+      ],
+      "example": "The lesson uses “metacognition” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "differentiated instruction",
+      "description_vi": "dạy học phân hóa",
+      "explanation_en": "teaching adapted to learners’ different needs and abilities",
+      "ipa": "/dˌɪfəɹˈɛnʃɪˌe‍ɪtɪd ɪnstɹˈʌkʃən/",
+      "accepted_forms": [
+        "differentiated instruction"
+      ],
+      "example": "The lesson uses “differentiated instruction” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "academic rigour",
+      "description_vi": "tính nghiêm ngặt học thuật",
+      "explanation_en": "the intellectual challenge and thoroughness expected in academic work",
+      "ipa": "/ˌakədˈɛmɪk ɹˈɪɡə/",
+      "accepted_forms": [
+        "academic rigour"
+      ],
+      "example": "The lesson uses “academic rigour” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "curriculum alignment",
+      "description_vi": "sự đồng bộ chương trình",
+      "explanation_en": "consistency among learning goals, teaching, and assessment",
+      "ipa": "/kʌɹˈɪkjʊləm ɐlˈa‍ɪnmənt/",
+      "accepted_forms": [
+        "curriculum alignment"
+      ],
+      "example": "The lesson uses “curriculum alignment” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "summative evaluation",
+      "description_vi": "đánh giá tổng kết",
+      "explanation_en": "evaluation used to judge achievement at the end of instruction",
+      "ipa": "/sˈʌmətˌɪv ɪvˌaljuːˈe‍ɪʃən/",
+      "accepted_forms": [
+        "summative evaluation"
+      ],
+      "example": "The lesson uses “summative evaluation” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "cognitive development",
+      "description_vi": "phát triển nhận thức",
+      "explanation_en": "growth in the ability to think, reason, and understand",
+      "ipa": "/kˈɒɡnɪtˌɪv dɪvˈɛləpmənt/",
+      "accepted_forms": [
+        "cognitive development"
+      ],
+      "example": "The lesson uses “cognitive development” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 core level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_0_7_5_EDUCATION",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_0_7_5_EDUCATION",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "education"
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_0_7_5_CULTURE",
+  "version": 1,
+  "title": "Culture Vocabulary — Band 7.0-7.5",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "C1",
+  "difficulty_tier": "C1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Culture",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 core terms about culture.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "cultural hybridity",
+      "description_vi": "tính lai ghép văn hóa",
+      "explanation_en": "a band-appropriate culture concept referring to tính lai ghép văn hóa",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l ha‍ɪbɹˈɪdɪti/",
+      "accepted_forms": [
+        "cultural hybridity"
+      ],
+      "example": "The lesson uses “cultural hybridity” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "collective identity",
+      "description_vi": "bản sắc tập thể",
+      "explanation_en": "a band-appropriate culture concept referring to bản sắc tập thể",
+      "ipa": "/kəlˈɛktɪv a‍ɪdˈɛntɪti/",
+      "accepted_forms": [
+        "collective identity"
+      ],
+      "example": "The lesson uses “collective identity” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "cultural hegemony",
+      "description_vi": "bá quyền văn hóa",
+      "explanation_en": "a band-appropriate culture concept referring to bá quyền văn hóa",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l hˈɛd‍ʒɪməni/",
+      "accepted_forms": [
+        "cultural hegemony"
+      ],
+      "example": "The lesson uses “cultural hegemony” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "heritage discourse",
+      "description_vi": "diễn ngôn di sản",
+      "explanation_en": "a band-appropriate culture concept referring to diễn ngôn di sản",
+      "ipa": "/hˈɛɹɪtɪd‍ʒ dˈɪskɔːs/",
+      "accepted_forms": [
+        "heritage discourse"
+      ],
+      "example": "The lesson uses “heritage discourse” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "transnational culture",
+      "description_vi": "văn hóa xuyên quốc gia",
+      "explanation_en": "a band-appropriate culture concept referring to văn hóa xuyên quốc gia",
+      "ipa": "/tɹansnˈaʃənə‍l kˈʌlt‍ʃə/",
+      "accepted_forms": [
+        "transnational culture"
+      ],
+      "example": "The lesson uses “transnational culture” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "symbolic representation",
+      "description_vi": "đại diện biểu tượng",
+      "explanation_en": "a band-appropriate culture concept referring to đại diện biểu tượng",
+      "ipa": "/sɪmbˈɒlɪk ɹˌɛpɹɪzˈɛntˈe‍ɪʃən/",
+      "accepted_forms": [
+        "symbolic representation"
+      ],
+      "example": "The lesson uses “symbolic representation” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C1 core level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_0_7_5_CULTURE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_0_7_5_CULTURE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "culture"
+}

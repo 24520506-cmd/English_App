@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_5_8_0_ENVIRONMENT",
+  "version": 1,
+  "title": "Environment Vocabulary — Band 7.5-8.0",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1+",
+  "difficulty_tier": "C1 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Environment",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 upper terms about environment.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "ecological tipping point",
+      "description_vi": "điểm tới hạn sinh thái",
+      "explanation_en": "a threshold beyond which an ecosystem changes abruptly and potentially irreversibly",
+      "ipa": "/ˌɛkəlˈɒd‍ʒɪkə‍l tˈɪpɪŋ pˈɔ‍ɪnt/",
+      "accepted_forms": [
+        "ecological tipping point"
+      ],
+      "example": "The lesson uses “ecological tipping point” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "decarbonisation pathway",
+      "description_vi": "lộ trình khử carbon",
+      "explanation_en": "a planned sequence of measures for reducing carbon dependence",
+      "ipa": "/dɪkˌɑːbəna‍ɪzˈe‍ɪʃən pˈaθwe‍ɪ/",
+      "accepted_forms": [
+        "decarbonisation pathway"
+      ],
+      "example": "The lesson uses “decarbonisation pathway” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "intergenerational equity",
+      "description_vi": "công bằng liên thế hệ",
+      "explanation_en": "fair distribution of resources and burdens across generations",
+      "ipa": "/ˌɪntəd‍ʒˌɛnəɹˈe‍ɪʃənə‍l ˈɛkwɪti/",
+      "accepted_forms": [
+        "intergenerational equity"
+      ],
+      "example": "The lesson uses “intergenerational equity” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "planetary boundaries",
+      "description_vi": "các giới hạn hành tinh",
+      "explanation_en": "environmental limits within which humanity can operate safely",
+      "ipa": "/plˈanɪtəɹi bˈa‍ʊndəɹiz/",
+      "accepted_forms": [
+        "planetary boundaries"
+      ],
+      "example": "The lesson uses “planetary boundaries” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "adaptation deficit",
+      "description_vi": "thâm hụt thích ứng",
+      "explanation_en": "the gap between current preparedness and necessary climate adaptation",
+      "ipa": "/ˌadaptˈe‍ɪʃən dˈɛfɪsˌɪt/",
+      "accepted_forms": [
+        "adaptation deficit"
+      ],
+      "example": "The lesson uses “adaptation deficit” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "ecosystem-service valuation",
+      "description_vi": "định giá dịch vụ hệ sinh thái",
+      "explanation_en": "the assessment of economic and social value provided by ecosystems",
+      "ipa": "/ˈiːkə‍ʊsˌɪstəmsˈɜːvɪs vˌaljuːˈe‍ɪʃən/",
+      "accepted_forms": [
+        "ecosystem-service valuation"
+      ],
+      "example": "The lesson uses “ecosystem-service valuation” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_5_8_0_ENVIRONMENT",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_5_8_0_ENVIRONMENT",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "environment"
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC__5_5_CULTURE",
+  "version": 1,
+  "title": "Culture Vocabulary — Band <5.5",
+  "band_id": "<5_5",
+  "band": "<5.5",
+  "cefr_reference": "B1",
+  "difficulty_tier": "B1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Culture",
+  "status": "draft",
+  "objective": "Learn and use 6 B1 core terms about culture.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "tradition",
+      "description_vi": "truyền thống",
+      "explanation_en": "a band-appropriate culture concept referring to truyền thống",
+      "ipa": "/tɹɐdˈɪʃən/",
+      "accepted_forms": [
+        "tradition"
+      ],
+      "example": "The lesson uses “tradition” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "custom",
+      "description_vi": "phong tục",
+      "explanation_en": "a band-appropriate culture concept referring to phong tục",
+      "ipa": "/kˈʌstəm/",
+      "accepted_forms": [
+        "custom"
+      ],
+      "example": "The lesson uses “custom” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "festival",
+      "description_vi": "lễ hội",
+      "explanation_en": "a band-appropriate culture concept referring to lễ hội",
+      "ipa": "/fˈɛstɪvə‍l/",
+      "accepted_forms": [
+        "festival"
+      ],
+      "example": "The lesson uses “festival” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "heritage",
+      "description_vi": "di sản",
+      "explanation_en": "a band-appropriate culture concept referring to di sản",
+      "ipa": "/hˈɛɹɪtɪd‍ʒ/",
+      "accepted_forms": [
+        "heritage"
+      ],
+      "example": "The lesson uses “heritage” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "generation",
+      "description_vi": "thế hệ",
+      "explanation_en": "a band-appropriate culture concept referring to thế hệ",
+      "ipa": "/d‍ʒˌɛnəɹˈe‍ɪʃən/",
+      "accepted_forms": [
+        "generation"
+      ],
+      "example": "The lesson uses “generation” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "celebrate",
+      "description_vi": "kỷ niệm",
+      "explanation_en": "a band-appropriate culture concept referring to kỷ niệm",
+      "ipa": "/sˈɛləbɹˌe‍ɪt/",
+      "accepted_forms": [
+        "celebrate"
+      ],
+      "example": "The lesson uses “celebrate” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B1 core level.",
+      "part_of_speech": "verb"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC__5_5_CULTURE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC__5_5_CULTURE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "culture"
+}

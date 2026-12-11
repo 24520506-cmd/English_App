@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_8__TECHNOLOGY",
+  "version": 1,
+  "title": "Technology Vocabulary — Band 8+",
+  "band_id": "8_PLUS",
+  "band": "8+",
+  "cefr_reference": "C2",
+  "difficulty_tier": "C2",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Technology",
+  "status": "draft",
+  "objective": "Learn and use 6 C2 terms about technology.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "epistemic opacity",
+      "description_vi": "tính bất khả tri về cơ chế tri thức",
+      "explanation_en": "inability to fully know how a complex computational result was produced",
+      "ipa": "/ɪpɪstˈɛmɪk ɒpˈasɪti/",
+      "accepted_forms": [
+        "epistemic opacity"
+      ],
+      "example": "The lesson uses “epistemic opacity” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "techno-solutionism",
+      "description_vi": "chủ nghĩa giải pháp công nghệ",
+      "explanation_en": "the assumption that complex social problems can be solved mainly by technology",
+      "ipa": "/tˈɛknə‍ʊsəlˈuːʃənˌɪzəm/",
+      "accepted_forms": [
+        "techno-solutionism"
+      ],
+      "example": "The lesson uses “techno-solutionism” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C2 level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "algorithmic governmentality",
+      "description_vi": "quản trị bằng thuật toán",
+      "explanation_en": "the shaping of conduct and decisions through data-driven algorithmic systems",
+      "ipa": "/ˌalɡəɹˈɪθmɪk ɡˌʌvənmˈɛntˈalɪti/",
+      "accepted_forms": [
+        "algorithmic governmentality"
+      ],
+      "example": "The lesson uses “algorithmic governmentality” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "cyber-physical convergence",
+      "description_vi": "sự hội tụ không gian mạng–vật lý",
+      "explanation_en": "deep integration of computation, networks, and physical processes",
+      "ipa": "/sˈa‍ɪbəfˈɪzɪkə‍l kənvˈɜːd‍ʒəns/",
+      "accepted_forms": [
+        "cyber-physical convergence"
+      ],
+      "example": "The lesson uses “cyber-physical convergence” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "ontological security",
+      "description_vi": "an toàn bản thể",
+      "explanation_en": "a stable sense of identity and continuity in a changing environment",
+      "ipa": "/ˌɒntəlˈɒd‍ʒɪkə‍l sɪkjˈʊ‍əɹɪti/",
+      "accepted_forms": [
+        "ontological security"
+      ],
+      "example": "The lesson uses “ontological security” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "recursive self-improvement",
+      "description_vi": "tự cải tiến đệ quy",
+      "explanation_en": "a system’s repeated improvement of its own capacity to improve",
+      "ipa": "/ɹɪkˈɜːsɪv sˈɛlfɪmpɹˈuːvmənt/",
+      "accepted_forms": [
+        "recursive self-improvement"
+      ],
+      "example": "The lesson uses “recursive self-improvement” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C2 level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_8__TECHNOLOGY",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_8__TECHNOLOGY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "technology"
+}

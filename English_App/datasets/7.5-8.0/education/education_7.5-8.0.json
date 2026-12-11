@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_5_8_0_EDUCATION",
+  "version": 1,
+  "title": "Education Vocabulary — Band 7.5-8.0",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1+",
+  "difficulty_tier": "C1 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Education",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 upper terms about education.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "epistemic cognition",
+      "description_vi": "nhận thức luận về tri thức",
+      "explanation_en": "thinking about the nature, limits, and justification of knowledge",
+      "ipa": "/ɪpɪstˈɛmɪk kɒɡnˈɪʃən/",
+      "accepted_forms": [
+        "epistemic cognition"
+      ],
+      "example": "The lesson uses “epistemic cognition” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "constructivist pedagogy",
+      "description_vi": "sư phạm kiến tạo",
+      "explanation_en": "teaching based on learners actively constructing understanding",
+      "ipa": "/kənstɹˈʌktɪvˌɪst pˈɛdɐɡˌɒɡi/",
+      "accepted_forms": [
+        "constructivist pedagogy"
+      ],
+      "example": "The lesson uses “constructivist pedagogy” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "psychometric validity",
+      "description_vi": "độ giá trị tâm trắc",
+      "explanation_en": "the extent to which an assessment measures its intended construct",
+      "ipa": "/sˌa‍ɪkə‍ʊmˈɛtɹɪk valˈɪdɪti/",
+      "accepted_forms": [
+        "psychometric validity"
+      ],
+      "example": "The lesson uses “psychometric validity” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "educational stratification",
+      "description_vi": "sự phân tầng giáo dục",
+      "explanation_en": "the unequal distribution of educational pathways by social position",
+      "ipa": "/ˌɛd‍ʒuːkˈe‍ɪʃənə‍l stɹˌatɪfɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "educational stratification"
+      ],
+      "example": "The lesson uses “educational stratification” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "disciplinary literacy",
+      "description_vi": "năng lực đọc viết chuyên ngành",
+      "explanation_en": "the specialized ways of reading and reasoning within a discipline",
+      "ipa": "/dˈɪsɪplˌɪnəɹi lˈɪtəɹəsi/",
+      "accepted_forms": [
+        "disciplinary literacy"
+      ],
+      "example": "The lesson uses “disciplinary literacy” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "assessment literacy",
+      "description_vi": "năng lực đánh giá",
+      "explanation_en": "the ability to design, interpret, and use assessment appropriately",
+      "ipa": "/ɐsˈɛsmənt lˈɪtəɹəsi/",
+      "accepted_forms": [
+        "assessment literacy"
+      ],
+      "example": "The lesson uses “assessment literacy” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_5_8_0_EDUCATION",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_5_8_0_EDUCATION",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "education"
+}

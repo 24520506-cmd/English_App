@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC__5_5_ENVIRONMENT",
+  "version": 1,
+  "title": "Environment Vocabulary — Band <5.5",
+  "band_id": "<5_5",
+  "band": "<5.5",
+  "cefr_reference": "B1",
+  "difficulty_tier": "B1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Environment",
+  "status": "draft",
+  "objective": "Learn and use 6 B1 core terms about environment.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "pollution",
+      "description_vi": "ô nhiễm",
+      "explanation_en": "damage caused to air, water, or land by harmful substances",
+      "ipa": "/pəlˈuːʃən/",
+      "accepted_forms": [
+        "pollution"
+      ],
+      "example": "The lesson uses “pollution” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "recycle",
+      "description_vi": "tái chế",
+      "explanation_en": "to process used materials so they can be used again",
+      "ipa": "/ɹɪsˈa‍ɪkə‍l/",
+      "accepted_forms": [
+        "recycle"
+      ],
+      "example": "The lesson uses “recycle” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at B1 core level.",
+      "part_of_speech": "verb"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "waste",
+      "description_vi": "chất thải",
+      "explanation_en": "unwanted material that is thrown away",
+      "ipa": "/wˈe‍ɪst/",
+      "accepted_forms": [
+        "waste"
+      ],
+      "example": "The lesson uses “waste” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "climate",
+      "description_vi": "khí hậu",
+      "explanation_en": "the usual weather conditions of a place over time",
+      "ipa": "/klˈa‍ɪmət/",
+      "accepted_forms": [
+        "climate"
+      ],
+      "example": "The lesson uses “climate” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "protect",
+      "description_vi": "bảo vệ",
+      "explanation_en": "to keep someone or something safe from harm",
+      "ipa": "/pɹətˈɛkt/",
+      "accepted_forms": [
+        "protect"
+      ],
+      "example": "The lesson uses “protect” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at B1 core level.",
+      "part_of_speech": "verb"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "energy",
+      "description_vi": "năng lượng",
+      "explanation_en": "power used for heat, light, machines, or movement",
+      "ipa": "/ˈɛnəd‍ʒi/",
+      "accepted_forms": [
+        "energy"
+      ],
+      "example": "The lesson uses “energy” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at B1 core level.",
+      "part_of_speech": "noun"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC__5_5_ENVIRONMENT",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC__5_5_ENVIRONMENT",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "environment"
+}

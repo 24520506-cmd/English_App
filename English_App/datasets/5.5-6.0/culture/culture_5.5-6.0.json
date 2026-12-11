@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_5_5_6_0_CULTURE",
+  "version": 1,
+  "title": "Culture Vocabulary — Band 5.5-6.0",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 foundation",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Culture",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 foundation terms about culture.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "cultural identity",
+      "description_vi": "bản sắc văn hóa",
+      "explanation_en": "a band-appropriate culture concept referring to bản sắc văn hóa",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l a‍ɪdˈɛntɪti/",
+      "accepted_forms": [
+        "cultural identity"
+      ],
+      "example": "The lesson uses “cultural identity” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "cultural diversity",
+      "description_vi": "đa dạng văn hóa",
+      "explanation_en": "a band-appropriate culture concept referring to đa dạng văn hóa",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l da‍ɪvˈɜːsɪti/",
+      "accepted_forms": [
+        "cultural diversity"
+      ],
+      "example": "The lesson uses “cultural diversity” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "traditional values",
+      "description_vi": "giá trị truyền thống",
+      "explanation_en": "a band-appropriate culture concept referring to giá trị truyền thống",
+      "ipa": "/tɹɐdˈɪʃənə‍l vˈaljuːz/",
+      "accepted_forms": [
+        "traditional values"
+      ],
+      "example": "The lesson uses “traditional values” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "cultural exchange",
+      "description_vi": "giao lưu văn hóa",
+      "explanation_en": "a band-appropriate culture concept referring to giao lưu văn hóa",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l ɛkst‍ʃˈe‍ɪnd‍ʒ/",
+      "accepted_forms": [
+        "cultural exchange"
+      ],
+      "example": "The lesson uses “cultural exchange” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "preserve heritage",
+      "description_vi": "bảo tồn di sản",
+      "explanation_en": "a band-appropriate culture concept referring to bảo tồn di sản",
+      "ipa": "/pɹɪzˈɜːv hˈɛɹɪtɪd‍ʒ/",
+      "accepted_forms": [
+        "preserve heritage"
+      ],
+      "example": "The lesson uses “preserve heritage” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B2 foundation level.",
+      "part_of_speech": "verb phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "popular culture",
+      "description_vi": "văn hóa đại chúng",
+      "explanation_en": "a band-appropriate culture concept referring to văn hóa đại chúng",
+      "ipa": "/pˈɒpjʊlə kˈʌlt‍ʃə/",
+      "accepted_forms": [
+        "popular culture"
+      ],
+      "example": "The lesson uses “popular culture” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_5_5_6_0_CULTURE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_5_5_6_0_CULTURE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "culture"
+}

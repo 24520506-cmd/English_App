@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_5_8_0_HEALTH",
+  "version": 1,
+  "title": "Health Vocabulary — Band 7.5-8.0",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1+",
+  "difficulty_tier": "C1 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Health",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 upper terms about health.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "social determinants of health",
+      "description_vi": "các yếu tố xã hội quyết định sức khỏe",
+      "explanation_en": "a band-appropriate health concept referring to các yếu tố xã hội quyết định sức khỏe",
+      "ipa": "/sˈə‍ʊʃə‍l dɪtˈɜːmɪnənts ɒv hˈɛlθ/",
+      "accepted_forms": [
+        "social determinants of health"
+      ],
+      "example": "The lesson uses “social determinants of health” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "iatrogenic harm",
+      "description_vi": "tổn hại do điều trị",
+      "explanation_en": "a band-appropriate health concept referring to tổn hại do điều trị",
+      "ipa": "/ˌa‍ɪɐtɹə‍ʊd‍ʒˈɛnɪk hˈɑːm/",
+      "accepted_forms": [
+        "iatrogenic harm"
+      ],
+      "example": "The lesson uses “iatrogenic harm” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "diagnostic specificity",
+      "description_vi": "độ đặc hiệu chẩn đoán",
+      "explanation_en": "a band-appropriate health concept referring to độ đặc hiệu chẩn đoán",
+      "ipa": "/dˌa‍ɪəɡnˈɒstɪk spˌɛsɪfˈɪsɪti/",
+      "accepted_forms": [
+        "diagnostic specificity"
+      ],
+      "example": "The lesson uses “diagnostic specificity” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "health-system fragmentation",
+      "description_vi": "phân mảnh hệ thống y tế",
+      "explanation_en": "a band-appropriate health concept referring to phân mảnh hệ thống y tế",
+      "ipa": "/hˈɛlθsˈɪstəm fɹˌaɡməntˈe‍ɪʃən/",
+      "accepted_forms": [
+        "health-system fragmentation"
+      ],
+      "example": "The lesson uses “health-system fragmentation” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "therapeutic adherence",
+      "description_vi": "tuân thủ điều trị",
+      "explanation_en": "a band-appropriate health concept referring to tuân thủ điều trị",
+      "ipa": "/θˌɛɹəpjˈuːtɪk ɐdhˈi‍əɹəns/",
+      "accepted_forms": [
+        "therapeutic adherence"
+      ],
+      "example": "The lesson uses “therapeutic adherence” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "epidemiological transition",
+      "description_vi": "chuyển đổi dịch tễ",
+      "explanation_en": "a band-appropriate health concept referring to chuyển đổi dịch tễ",
+      "ipa": "/ˌɛpɪdˌɛmɪəlˈɒd‍ʒɪkə‍l tɹansˈɪʃən/",
+      "accepted_forms": [
+        "epidemiological transition"
+      ],
+      "example": "The lesson uses “epidemiological transition” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_5_8_0_HEALTH",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_5_8_0_HEALTH",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "health"
+}

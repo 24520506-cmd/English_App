@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC__5_5_EDUCATION",
+  "version": 1,
+  "title": "Education Vocabulary — Band <5.5",
+  "band_id": "<5_5",
+  "band": "<5.5",
+  "cefr_reference": "B1",
+  "difficulty_tier": "B1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Education",
+  "status": "draft",
+  "objective": "Learn and use 6 B1 core terms about education.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "subject",
+      "description_vi": "môn học",
+      "explanation_en": "an area of knowledge studied at school or university",
+      "ipa": "/sˈʌbd‍ʒɛkt/",
+      "accepted_forms": [
+        "subject"
+      ],
+      "example": "The lesson uses “subject” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "assignment",
+      "description_vi": "bài tập được giao",
+      "explanation_en": "a piece of work given to a student",
+      "ipa": "/ɐsˈa‍ɪnmənt/",
+      "accepted_forms": [
+        "assignment"
+      ],
+      "example": "The lesson uses “assignment” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "revise",
+      "description_vi": "ôn tập",
+      "explanation_en": "to study material again before an examination",
+      "ipa": "/ɹɪvˈa‍ɪz/",
+      "accepted_forms": [
+        "revise"
+      ],
+      "example": "The lesson uses “revise” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at B1 core level.",
+      "part_of_speech": "verb"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "grade",
+      "description_vi": "điểm số",
+      "explanation_en": "a mark showing the quality of a student’s work",
+      "ipa": "/ɡɹˈe‍ɪd/",
+      "accepted_forms": [
+        "grade"
+      ],
+      "example": "The lesson uses “grade” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "skill",
+      "description_vi": "kỹ năng",
+      "explanation_en": "an ability developed through learning or practice",
+      "ipa": "/skˈɪl/",
+      "accepted_forms": [
+        "skill"
+      ],
+      "example": "The lesson uses “skill” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "improve",
+      "description_vi": "cải thiện",
+      "explanation_en": "to become or make something better",
+      "ipa": "/ɪmpɹˈuːv/",
+      "accepted_forms": [
+        "improve"
+      ],
+      "example": "The lesson uses “improve” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at B1 core level.",
+      "part_of_speech": "verb"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC__5_5_EDUCATION",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC__5_5_EDUCATION",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "education"
+}

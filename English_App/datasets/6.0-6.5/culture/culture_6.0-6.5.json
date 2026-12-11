@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_0_6_5_CULTURE",
+  "version": 1,
+  "title": "Culture Vocabulary — Band 6.0-6.5",
+  "band_id": "6_0_6_5",
+  "band": "6.0-6.5",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Culture",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 upper terms about culture.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "cultural assimilation",
+      "description_vi": "đồng hóa văn hóa",
+      "explanation_en": "a band-appropriate culture concept referring to đồng hóa văn hóa",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l ɐsˌɪmɪlˈe‍ɪʃən/",
+      "accepted_forms": [
+        "cultural assimilation"
+      ],
+      "example": "The lesson uses “cultural assimilation” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "intangible heritage",
+      "description_vi": "di sản phi vật thể",
+      "explanation_en": "a band-appropriate culture concept referring to di sản phi vật thể",
+      "ipa": "/ɪntˈand‍ʒɪbə‍l hˈɛɹɪtɪd‍ʒ/",
+      "accepted_forms": [
+        "intangible heritage"
+      ],
+      "example": "The lesson uses “intangible heritage” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "cultural representation",
+      "description_vi": "sự đại diện văn hóa",
+      "explanation_en": "a band-appropriate culture concept referring to sự đại diện văn hóa",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l ɹˌɛpɹɪzˈɛntˈe‍ɪʃən/",
+      "accepted_forms": [
+        "cultural representation"
+      ],
+      "example": "The lesson uses “cultural representation” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "cross-cultural communication",
+      "description_vi": "giao tiếp liên văn hóa",
+      "explanation_en": "a band-appropriate culture concept referring to giao tiếp liên văn hóa",
+      "ipa": "/kɹˈɒskˈʌlt‍ʃəɹə‍l kəmjˌuːnɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "cross-cultural communication"
+      ],
+      "example": "The lesson uses “cross-cultural communication” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "collective memory",
+      "description_vi": "ký ức tập thể",
+      "explanation_en": "a band-appropriate culture concept referring to ký ức tập thể",
+      "ipa": "/kəlˈɛktɪv mˈɛməɹi/",
+      "accepted_forms": [
+        "collective memory"
+      ],
+      "example": "The lesson uses “collective memory” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "creative expression",
+      "description_vi": "biểu đạt sáng tạo",
+      "explanation_en": "a band-appropriate culture concept referring to biểu đạt sáng tạo",
+      "ipa": "/kɹiːˈe‍ɪtɪv ɛkspɹˈɛʃən/",
+      "accepted_forms": [
+        "creative expression"
+      ],
+      "example": "The lesson uses “creative expression” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at B2 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_0_6_5_CULTURE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_0_6_5_CULTURE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "culture"
+}

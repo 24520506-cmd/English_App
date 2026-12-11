@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC__5_5_SOCIETY",
+  "version": 1,
+  "title": "Society Vocabulary — Band <5.5",
+  "band_id": "<5_5",
+  "band": "<5.5",
+  "cefr_reference": "B1",
+  "difficulty_tier": "B1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Society",
+  "status": "draft",
+  "objective": "Learn and use 6 B1 core terms about society.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "community",
+      "description_vi": "cộng đồng",
+      "explanation_en": "a band-appropriate society concept referring to cộng đồng",
+      "ipa": "/kəmjˈuːnɪti/",
+      "accepted_forms": [
+        "community"
+      ],
+      "example": "The lesson uses “community” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "neighbourhood",
+      "description_vi": "khu dân cư",
+      "explanation_en": "a band-appropriate society concept referring to khu dân cư",
+      "ipa": "/nˈe‍ɪbəhˌʊd/",
+      "accepted_forms": [
+        "neighbourhood"
+      ],
+      "example": "The lesson uses “neighbourhood” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "volunteer",
+      "description_vi": "tình nguyện viên",
+      "explanation_en": "a band-appropriate society concept referring to tình nguyện viên",
+      "ipa": "/vˌɒləntˈi‍ə/",
+      "accepted_forms": [
+        "volunteer"
+      ],
+      "example": "The lesson uses “volunteer” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "public service",
+      "description_vi": "dịch vụ công",
+      "explanation_en": "a band-appropriate society concept referring to dịch vụ công",
+      "ipa": "/pˈʌblɪk sˈɜːvɪs/",
+      "accepted_forms": [
+        "public service"
+      ],
+      "example": "The lesson uses “public service” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at B1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "population",
+      "description_vi": "dân số",
+      "explanation_en": "a band-appropriate society concept referring to dân số",
+      "ipa": "/pˌɒpjʊlˈe‍ɪʃən/",
+      "accepted_forms": [
+        "population"
+      ],
+      "example": "The lesson uses “population” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "equal",
+      "description_vi": "bình đẳng",
+      "explanation_en": "a band-appropriate society concept referring to bình đẳng",
+      "ipa": "/ˈiːkwə‍l/",
+      "accepted_forms": [
+        "equal"
+      ],
+      "example": "The lesson uses “equal” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at B1 core level.",
+      "part_of_speech": "adjective"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC__5_5_SOCIETY",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC__5_5_SOCIETY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "society"
+}

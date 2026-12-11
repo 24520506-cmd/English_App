@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_5_8_0_TECHNOLOGY",
+  "version": 1,
+  "title": "Technology Vocabulary — Band 7.5-8.0",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1+",
+  "difficulty_tier": "C1 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Technology",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 upper terms about technology.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "algorithmic opacity",
+      "description_vi": "tính thiếu minh bạch của thuật toán",
+      "explanation_en": "difficulty in understanding how an algorithm reaches decisions",
+      "ipa": "/ˌalɡəɹˈɪθmɪk ɒpˈasɪti/",
+      "accepted_forms": [
+        "algorithmic opacity"
+      ],
+      "example": "The lesson uses “algorithmic opacity” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "federated learning",
+      "description_vi": "học liên kết",
+      "explanation_en": "machine learning across separate devices without centralizing raw data",
+      "ipa": "/fˈɛdəɹˌe‍ɪtɪd lˈɜːnɪŋ/",
+      "accepted_forms": [
+        "federated learning"
+      ],
+      "example": "The lesson uses “federated learning” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "adversarial attack",
+      "description_vi": "tấn công đối nghịch",
+      "explanation_en": "a crafted input designed to make a machine-learning model fail",
+      "ipa": "/ˌadvəsˈe‍əɹɪəl ɐtˈak/",
+      "accepted_forms": [
+        "adversarial attack"
+      ],
+      "example": "The lesson uses “adversarial attack” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "differential privacy",
+      "description_vi": "quyền riêng tư vi sai",
+      "explanation_en": "a mathematical method for limiting disclosure about individuals in data",
+      "ipa": "/dˌɪfəɹˈɛnʃə‍l pɹˈɪvəsi/",
+      "accepted_forms": [
+        "differential privacy"
+      ],
+      "example": "The lesson uses “differential privacy” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "technological determinism",
+      "description_vi": "thuyết quyết định luận công nghệ",
+      "explanation_en": "the view that technology is a primary driver of social change",
+      "ipa": "/tˌɛknəlˈɒd‍ʒɪkə‍l dɪtˈɜːmɪnˌɪzəm/",
+      "accepted_forms": [
+        "technological determinism"
+      ],
+      "example": "The lesson uses “technological determinism” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "human-computer symbiosis",
+      "description_vi": "sự cộng sinh người–máy tính",
+      "explanation_en": "close cooperation in which humans and computers complement one another",
+      "ipa": "/hjˈuːməŋkəmpjˈuːtə sˌɪmba‍ɪˈə‍ʊsɪs/",
+      "accepted_forms": [
+        "human-computer symbiosis"
+      ],
+      "example": "The lesson uses “human-computer symbiosis” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_5_8_0_TECHNOLOGY",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_5_8_0_TECHNOLOGY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "technology"
+}

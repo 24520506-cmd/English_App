@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_5_7_0_EDUCATION",
+  "version": 1,
+  "title": "Education Vocabulary — Band 6.5-7.0",
+  "band_id": "6_5_7_0",
+  "band": "6.5-7.0",
+  "cefr_reference": "B2+/C1",
+  "difficulty_tier": "C1 threshold",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Education",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 threshold terms about education.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "pedagogical approach",
+      "description_vi": "phương pháp sư phạm",
+      "explanation_en": "a planned method or philosophy used in teaching",
+      "ipa": "/pˌɛdɐɡˈɒɡɪkə‍l ɐpɹˈə‍ʊt‍ʃ/",
+      "accepted_forms": [
+        "pedagogical approach"
+      ],
+      "example": "The lesson uses “pedagogical approach” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "educational inequality",
+      "description_vi": "bất bình đẳng giáo dục",
+      "explanation_en": "unequal access to educational opportunities and outcomes",
+      "ipa": "/ˌɛd‍ʒuːkˈe‍ɪʃənə‍l ɪniːkwˈɒlɪti/",
+      "accepted_forms": [
+        "educational inequality"
+      ],
+      "example": "The lesson uses “educational inequality” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "formative assessment",
+      "description_vi": "đánh giá quá trình",
+      "explanation_en": "evaluation used during learning to guide improvement",
+      "ipa": "/fˈɔːmətˌɪv ɐsˈɛsmənt/",
+      "accepted_forms": [
+        "formative assessment"
+      ],
+      "example": "The lesson uses “formative assessment” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "learner autonomy",
+      "description_vi": "tính tự chủ của người học",
+      "explanation_en": "a learner’s ability to manage and direct their own learning",
+      "ipa": "/lˈɜːnəɹ ɔːtˈɒnəmi/",
+      "accepted_forms": [
+        "learner autonomy"
+      ],
+      "example": "The lesson uses “learner autonomy” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "interdisciplinary learning",
+      "description_vi": "học tập liên ngành",
+      "explanation_en": "learning that combines knowledge from different subjects",
+      "ipa": "/ˌɪntədˈɪsɪplˌɪnəɹi lˈɜːnɪŋ/",
+      "accepted_forms": [
+        "interdisciplinary learning"
+      ],
+      "example": "The lesson uses “interdisciplinary learning” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "evidence-based practice",
+      "description_vi": "thực hành dựa trên bằng chứng",
+      "explanation_en": "a method guided by reliable research and observed results",
+      "ipa": "/ˈɛvɪdənsbˈe‍ɪst pɹˈaktɪs/",
+      "accepted_forms": [
+        "evidence-based practice"
+      ],
+      "example": "The lesson uses “evidence-based practice” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_5_7_0_EDUCATION",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_5_7_0_EDUCATION",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "education"
+}

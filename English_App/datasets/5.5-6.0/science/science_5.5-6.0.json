@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_5_5_6_0_SCIENCE",
+  "version": 1,
+  "title": "Science Vocabulary — Band 5.5-6.0",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 foundation",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Science",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 foundation terms about science.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "scientific method",
+      "description_vi": "phương pháp khoa học",
+      "explanation_en": "a band-appropriate science concept referring to phương pháp khoa học",
+      "ipa": "/sa‍ɪ‍əntˈɪfɪk mˈɛθəd/",
+      "accepted_forms": [
+        "scientific method"
+      ],
+      "example": "The lesson uses “scientific method” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "hypothesis",
+      "description_vi": "giả thuyết",
+      "explanation_en": "a band-appropriate science concept referring to giả thuyết",
+      "ipa": "/ha‍ɪpˈɒθəsˌɪs/",
+      "accepted_forms": [
+        "hypothesis"
+      ],
+      "example": "The lesson uses “hypothesis” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "observation",
+      "description_vi": "sự quan sát",
+      "explanation_en": "a band-appropriate science concept referring to sự quan sát",
+      "ipa": "/ɒbzəvˈe‍ɪʃən/",
+      "accepted_forms": [
+        "observation"
+      ],
+      "example": "The lesson uses “observation” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "reliable data",
+      "description_vi": "dữ liệu đáng tin cậy",
+      "explanation_en": "a band-appropriate science concept referring to dữ liệu đáng tin cậy",
+      "ipa": "/ɹɪlˈa‍ɪəbə‍l dˈe‍ɪtə/",
+      "accepted_forms": [
+        "reliable data"
+      ],
+      "example": "The lesson uses “reliable data” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "laboratory research",
+      "description_vi": "nghiên cứu phòng thí nghiệm",
+      "explanation_en": "a band-appropriate science concept referring to nghiên cứu phòng thí nghiệm",
+      "ipa": "/lɐbˈɒɹətɹi ɹɪsˈɜːt‍ʃ/",
+      "accepted_forms": [
+        "laboratory research"
+      ],
+      "example": "The lesson uses “laboratory research” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "technological application",
+      "description_vi": "ứng dụng công nghệ",
+      "explanation_en": "a band-appropriate science concept referring to ứng dụng công nghệ",
+      "ipa": "/tˌɛknəlˈɒd‍ʒɪkə‍l ˌaplɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "technological application"
+      ],
+      "example": "The lesson uses “technological application” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_5_5_6_0_SCIENCE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_5_5_6_0_SCIENCE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "science"
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_8__HEALTH",
+  "version": 1,
+  "title": "Health Vocabulary — Band 8+",
+  "band_id": "8_PLUS",
+  "band": "8+",
+  "cefr_reference": "C2",
+  "difficulty_tier": "C2",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Health",
+  "status": "draft",
+  "objective": "Learn and use 6 C2 terms about health.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "nosological classification",
+      "description_vi": "phân loại bệnh học",
+      "explanation_en": "a band-appropriate health concept referring to phân loại bệnh học",
+      "ipa": "/nˌɒsəlˈɒd‍ʒɪkə‍l klˌasɪfɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "nosological classification"
+      ],
+      "example": "The lesson uses “nosological classification” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "iatrogenesis",
+      "description_vi": "bệnh sinh do can thiệp y tế",
+      "explanation_en": "a band-appropriate health concept referring to bệnh sinh do can thiệp y tế",
+      "ipa": "/ˌa‍ɪɐtɹə‍ʊd‍ʒˈɛnɪsˌɪs/",
+      "accepted_forms": [
+        "iatrogenesis"
+      ],
+      "example": "The lesson uses “iatrogenesis” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C2 level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "salutogenic framework",
+      "description_vi": "khung tạo sinh sức khỏe",
+      "explanation_en": "a band-appropriate health concept referring to khung tạo sinh sức khỏe",
+      "ipa": "/səlˌuːtə‍ʊd‍ʒˈɛnɪk fɹˈe‍ɪmwɜːk/",
+      "accepted_forms": [
+        "salutogenic framework"
+      ],
+      "example": "The lesson uses “salutogenic framework” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "syndemic interaction",
+      "description_vi": "tương tác hiệp dịch",
+      "explanation_en": "a band-appropriate health concept referring to tương tác hiệp dịch",
+      "ipa": "/sɪndˈɛmɪk ˌɪntəɹˈakʃən/",
+      "accepted_forms": [
+        "syndemic interaction"
+      ],
+      "example": "The lesson uses “syndemic interaction” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "biopolitical governance",
+      "description_vi": "quản trị sinh chính trị",
+      "explanation_en": "a band-appropriate health concept referring to quản trị sinh chính trị",
+      "ipa": "/bˌa‍ɪə‍ʊpəlˈɪtɪkə‍l ɡˈʌvənəns/",
+      "accepted_forms": [
+        "biopolitical governance"
+      ],
+      "example": "The lesson uses “biopolitical governance” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "etiological heterogeneity",
+      "description_vi": "tính không đồng nhất căn nguyên",
+      "explanation_en": "a band-appropriate health concept referring to tính không đồng nhất căn nguyên",
+      "ipa": "/ˌiːtɪəlˈɒd‍ʒɪkə‍l hˈɛtɹəd‍ʒˌɛne‍ɪti/",
+      "accepted_forms": [
+        "etiological heterogeneity"
+      ],
+      "example": "The lesson uses “etiological heterogeneity” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at C2 level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_8__HEALTH",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_8__HEALTH",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "health"
+}

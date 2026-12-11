@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_0_7_5_SOCIETY",
+  "version": 1,
+  "title": "Society Vocabulary — Band 7.0-7.5",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "C1",
+  "difficulty_tier": "C1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Society",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 core terms about society.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "social stratification",
+      "description_vi": "phân tầng xã hội",
+      "explanation_en": "a band-appropriate society concept referring to phân tầng xã hội",
+      "ipa": "/sˈə‍ʊʃə‍l stɹˌatɪfɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "social stratification"
+      ],
+      "example": "The lesson uses “social stratification” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "institutional legitimacy",
+      "description_vi": "tính chính danh thể chế",
+      "explanation_en": "a band-appropriate society concept referring to tính chính danh thể chế",
+      "ipa": "/ˌɪnstɪtjˈuːʃənə‍l ləd‍ʒˈɪtɪməsi/",
+      "accepted_forms": [
+        "institutional legitimacy"
+      ],
+      "example": "The lesson uses “institutional legitimacy” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "collective agency",
+      "description_vi": "năng lực hành động tập thể",
+      "explanation_en": "a band-appropriate society concept referring to năng lực hành động tập thể",
+      "ipa": "/kəlˈɛktɪv ˈe‍ɪd‍ʒənsi/",
+      "accepted_forms": [
+        "collective agency"
+      ],
+      "example": "The lesson uses “collective agency” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "distributive justice",
+      "description_vi": "công bằng phân phối",
+      "explanation_en": "a band-appropriate society concept referring to công bằng phân phối",
+      "ipa": "/dɪstɹˈɪbjuːtˌɪv d‍ʒˈʌstɪs/",
+      "accepted_forms": [
+        "distributive justice"
+      ],
+      "example": "The lesson uses “distributive justice” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "social capital",
+      "description_vi": "vốn xã hội",
+      "explanation_en": "a band-appropriate society concept referring to vốn xã hội",
+      "ipa": "/sˈə‍ʊʃə‍l kˈapɪtə‍l/",
+      "accepted_forms": [
+        "social capital"
+      ],
+      "example": "The lesson uses “social capital” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "policy intervention",
+      "description_vi": "can thiệp chính sách",
+      "explanation_en": "a band-appropriate society concept referring to can thiệp chính sách",
+      "ipa": "/pˈɒlɪsi ˌɪntəvˈɛnʃən/",
+      "accepted_forms": [
+        "policy intervention"
+      ],
+      "example": "The lesson uses “policy intervention” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 core level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_0_7_5_SOCIETY",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_0_7_5_SOCIETY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "society"
+}

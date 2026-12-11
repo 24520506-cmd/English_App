@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_8__FINANCE",
+  "version": 1,
+  "title": "Finance Vocabulary — Band 8+",
+  "band_id": "8_PLUS",
+  "band": "8+",
+  "cefr_reference": "C2",
+  "difficulty_tier": "C2",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Finance",
+  "status": "draft",
+  "objective": "Learn and use 6 C2 terms about finance.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "financialisation",
+      "description_vi": "tài chính hóa",
+      "explanation_en": "a band-appropriate finance concept referring to tài chính hóa",
+      "ipa": "/fa‍ɪnˌanʃə‍la‍ɪzˈe‍ɪʃən/",
+      "accepted_forms": [
+        "financialisation"
+      ],
+      "example": "The lesson uses “financialisation” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C2 level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "endogenous money creation",
+      "description_vi": "tạo tiền nội sinh",
+      "explanation_en": "a band-appropriate finance concept referring to tạo tiền nội sinh",
+      "ipa": "/ɛndˈə‍ʊd‍ʒənəs mˈʌni kɹiːˈe‍ɪʃən/",
+      "accepted_forms": [
+        "endogenous money creation"
+      ],
+      "example": "The lesson uses “endogenous money creation” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "regulatory arbitrage",
+      "description_vi": "kinh doanh chênh lệch quy định",
+      "explanation_en": "a band-appropriate finance concept referring to kinh doanh chênh lệch quy định",
+      "ipa": "/ɹˌɛɡjʊlˈe‍ɪtəɹi ˈɑːbɪtɹɪd‍ʒ/",
+      "accepted_forms": [
+        "regulatory arbitrage"
+      ],
+      "example": "The lesson uses “regulatory arbitrage” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "debt-deflation spiral",
+      "description_vi": "vòng xoáy nợ-giảm phát",
+      "explanation_en": "a band-appropriate finance concept referring to vòng xoáy nợ-giảm phát",
+      "ipa": "/dˈɛtdiːflˈe‍ɪʃən spˈa‍ɪ‍əɹə‍l/",
+      "accepted_forms": [
+        "debt-deflation spiral"
+      ],
+      "example": "The lesson uses “debt-deflation spiral” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "monetary transmission mechanism",
+      "description_vi": "cơ chế truyền dẫn tiền tệ",
+      "explanation_en": "a band-appropriate finance concept referring to cơ chế truyền dẫn tiền tệ",
+      "ipa": "/mˈʌnɪtəɹi tɹansmˈɪʃən mˈɛkənˌɪzəm/",
+      "accepted_forms": [
+        "monetary transmission mechanism"
+      ],
+      "example": "The lesson uses “monetary transmission mechanism” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "Knightian uncertainty",
+      "description_vi": "bất định Knight",
+      "explanation_en": "a band-appropriate finance concept referring to bất định Knight",
+      "ipa": "/nˈa‍ɪʃən ʌnsˈɜːtənti/",
+      "accepted_forms": [
+        "Knightian uncertainty"
+      ],
+      "example": "The lesson uses “Knightian uncertainty” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C2 level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_8__FINANCE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_8__FINANCE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "finance"
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_5_5_6_0_ENVIRONMENT",
+  "version": 1,
+  "title": "Environment Vocabulary — Band 5.5-6.0",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 foundation",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Environment",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 foundation terms about environment.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "sustainable",
+      "description_vi": "bền vững",
+      "explanation_en": "able to continue without exhausting natural resources",
+      "ipa": "/səstˈe‍ɪnəbə‍l/",
+      "accepted_forms": [
+        "sustainable"
+      ],
+      "example": "The lesson uses “sustainable” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at B2 foundation level.",
+      "part_of_speech": "adjective"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "emission",
+      "description_vi": "sự phát thải",
+      "explanation_en": "a substance, especially gas, released into the air",
+      "ipa": "/ɪmˈɪʃən/",
+      "accepted_forms": [
+        "emission"
+      ],
+      "example": "The lesson uses “emission” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "renewable energy",
+      "description_vi": "năng lượng tái tạo",
+      "explanation_en": "energy from sources that are naturally replaced",
+      "ipa": "/ɹɪnjˈuːəbə‍l ˈɛnəd‍ʒi/",
+      "accepted_forms": [
+        "renewable energy"
+      ],
+      "example": "The lesson uses “renewable energy” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at B2 foundation level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "conservation",
+      "description_vi": "sự bảo tồn",
+      "explanation_en": "the protection of nature and natural resources",
+      "ipa": "/kˌɒnsəvˈe‍ɪʃən/",
+      "accepted_forms": [
+        "conservation"
+      ],
+      "example": "The lesson uses “conservation” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "landfill",
+      "description_vi": "bãi chôn lấp",
+      "explanation_en": "a place where large amounts of waste are buried",
+      "ipa": "/lˈandfɪl/",
+      "accepted_forms": [
+        "landfill"
+      ],
+      "example": "The lesson uses “landfill” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "biodegradable",
+      "description_vi": "có thể phân hủy sinh học",
+      "explanation_en": "able to decay naturally without lasting environmental harm",
+      "ipa": "/bˌa‍ɪə‍ʊdɪɡɹˈe‍ɪdəbə‍l/",
+      "accepted_forms": [
+        "biodegradable"
+      ],
+      "example": "The lesson uses “biodegradable” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at B2 foundation level.",
+      "part_of_speech": "adjective"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_5_5_6_0_ENVIRONMENT",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_5_5_6_0_ENVIRONMENT",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "environment"
+}

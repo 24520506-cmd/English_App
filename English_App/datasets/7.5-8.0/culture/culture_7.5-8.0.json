@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_5_8_0_CULTURE",
+  "version": 1,
+  "title": "Culture Vocabulary — Band 7.5-8.0",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1+",
+  "difficulty_tier": "C1 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Culture",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 upper terms about culture.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "cultural essentialism",
+      "description_vi": "bản chất luận văn hóa",
+      "explanation_en": "a band-appropriate culture concept referring to bản chất luận văn hóa",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l ɛsˈɛnʃɪəlˌɪzəm/",
+      "accepted_forms": [
+        "cultural essentialism"
+      ],
+      "example": "The lesson uses “cultural essentialism” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "postcolonial discourse",
+      "description_vi": "diễn ngôn hậu thuộc địa",
+      "explanation_en": "a band-appropriate culture concept referring to diễn ngôn hậu thuộc địa",
+      "ipa": "/pˌə‍ʊstkəlˈə‍ʊnɪəl dˈɪskɔːs/",
+      "accepted_forms": [
+        "postcolonial discourse"
+      ],
+      "example": "The lesson uses “postcolonial discourse” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "semiotic landscape",
+      "description_vi": "cảnh quan ký hiệu học",
+      "explanation_en": "a band-appropriate culture concept referring to cảnh quan ký hiệu học",
+      "ipa": "/sˌɛmɪˈɒtɪk lˈandske‍ɪp/",
+      "accepted_forms": [
+        "semiotic landscape"
+      ],
+      "example": "The lesson uses “semiotic landscape” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "mnemonic practice",
+      "description_vi": "thực hành ký ức",
+      "explanation_en": "a band-appropriate culture concept referring to thực hành ký ức",
+      "ipa": "/nɛmˈɒnɪk pɹˈaktɪs/",
+      "accepted_forms": [
+        "mnemonic practice"
+      ],
+      "example": "The lesson uses “mnemonic practice” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "cultural intertextuality",
+      "description_vi": "tính liên văn bản văn hóa",
+      "explanation_en": "a band-appropriate culture concept referring to tính liên văn bản văn hóa",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l ˌɪntətˌɛkst‍ʃuːˈalɪti/",
+      "accepted_forms": [
+        "cultural intertextuality"
+      ],
+      "example": "The lesson uses “cultural intertextuality” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "vernacular modernity",
+      "description_vi": "tính hiện đại bản địa",
+      "explanation_en": "a band-appropriate culture concept referring to tính hiện đại bản địa",
+      "ipa": "/vɜːnˈakjʊlə mɒdˈənɪti/",
+      "accepted_forms": [
+        "vernacular modernity"
+      ],
+      "example": "The lesson uses “vernacular modernity” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_5_8_0_CULTURE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_5_8_0_CULTURE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "culture"
+}

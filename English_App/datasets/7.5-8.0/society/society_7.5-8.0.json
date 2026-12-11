@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_5_8_0_SOCIETY",
+  "version": 1,
+  "title": "Society Vocabulary — Band 7.5-8.0",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1+",
+  "difficulty_tier": "C1 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Society",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 upper terms about society.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "intersectional inequality",
+      "description_vi": "bất bình đẳng giao thoa",
+      "explanation_en": "a band-appropriate society concept referring to bất bình đẳng giao thoa",
+      "ipa": "/ˌɪntəsˈɛkʃənə‍l ɪniːkwˈɒlɪti/",
+      "accepted_forms": [
+        "intersectional inequality"
+      ],
+      "example": "The lesson uses “intersectional inequality” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "institutional path dependency",
+      "description_vi": "sự phụ thuộc lộ trình thể chế",
+      "explanation_en": "a band-appropriate society concept referring to sự phụ thuộc lộ trình thể chế",
+      "ipa": "/ˌɪnstɪtjˈuːʃənə‍l pˈaθ dɪpˈɛndənsi/",
+      "accepted_forms": [
+        "institutional path dependency"
+      ],
+      "example": "The lesson uses “institutional path dependency” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "deliberative democracy",
+      "description_vi": "dân chủ thảo luận",
+      "explanation_en": "a band-appropriate society concept referring to dân chủ thảo luận",
+      "ipa": "/dɪlˈɪbəɹətˌɪv dɪmˈɒkɹəsi/",
+      "accepted_forms": [
+        "deliberative democracy"
+      ],
+      "example": "The lesson uses “deliberative democracy” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "normative order",
+      "description_vi": "trật tự chuẩn tắc",
+      "explanation_en": "a band-appropriate society concept referring to trật tự chuẩn tắc",
+      "ipa": "/nˈɔːmətˌɪv ˈɔːdə/",
+      "accepted_forms": [
+        "normative order"
+      ],
+      "example": "The lesson uses “normative order” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "social reproduction",
+      "description_vi": "tái sản xuất xã hội",
+      "explanation_en": "a band-appropriate society concept referring to tái sản xuất xã hội",
+      "ipa": "/sˈə‍ʊʃə‍l ɹɪpɹədˈʌkʃən/",
+      "accepted_forms": [
+        "social reproduction"
+      ],
+      "example": "The lesson uses “social reproduction” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "collective efficacy",
+      "description_vi": "hiệu lực tập thể",
+      "explanation_en": "a band-appropriate society concept referring to hiệu lực tập thể",
+      "ipa": "/kəlˈɛktɪv ˈɛfɪkəsi/",
+      "accepted_forms": [
+        "collective efficacy"
+      ],
+      "example": "The lesson uses “collective efficacy” accurately in a society discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing society at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_5_8_0_SOCIETY",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_5_8_0_SOCIETY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "society"
+}

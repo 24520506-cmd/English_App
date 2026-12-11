@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_5_7_0_ENVIRONMENT",
+  "version": 1,
+  "title": "Environment Vocabulary — Band 6.5-7.0",
+  "band_id": "6_5_7_0",
+  "band": "6.5-7.0",
+  "cefr_reference": "B2+/C1",
+  "difficulty_tier": "C1 threshold",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Environment",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 threshold terms about environment.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "ecological degradation",
+      "description_vi": "suy thoái sinh thái",
+      "explanation_en": "the deterioration of ecosystems through damage or resource loss",
+      "ipa": "/ˌɛkəlˈɒd‍ʒɪkə‍l dɪɡɹɐdˈe‍ɪʃən/",
+      "accepted_forms": [
+        "ecological degradation"
+      ],
+      "example": "The lesson uses “ecological degradation” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "carbon neutrality",
+      "description_vi": "trung hòa carbon",
+      "explanation_en": "a balance between emitted carbon and carbon removed from the atmosphere",
+      "ipa": "/kˈɑːbən njuːtɹˈalɪti/",
+      "accepted_forms": [
+        "carbon neutrality"
+      ],
+      "example": "The lesson uses “carbon neutrality” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "climate resilience",
+      "description_vi": "khả năng chống chịu khí hậu",
+      "explanation_en": "the capacity to prepare for and recover from climate impacts",
+      "ipa": "/klˈa‍ɪmət ɹɪsˈɪli‍əns/",
+      "accepted_forms": [
+        "climate resilience"
+      ],
+      "example": "The lesson uses “climate resilience” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "environmental stewardship",
+      "description_vi": "trách nhiệm quản lý môi trường",
+      "explanation_en": "responsible care and management of the natural environment",
+      "ipa": "/ɛnvˌa‍ɪɹənmˈɛntə‍l stjˈuːədʃˌɪp/",
+      "accepted_forms": [
+        "environmental stewardship"
+      ],
+      "example": "The lesson uses “environmental stewardship” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "circular economy",
+      "description_vi": "kinh tế tuần hoàn",
+      "explanation_en": "a system that minimizes waste by keeping materials in use",
+      "ipa": "/sˈɜːkjʊləɹ ɪkˈɒnəmi/",
+      "accepted_forms": [
+        "circular economy"
+      ],
+      "example": "The lesson uses “circular economy” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "habitat fragmentation",
+      "description_vi": "sự phân mảnh sinh cảnh",
+      "explanation_en": "the division of a natural habitat into smaller isolated areas",
+      "ipa": "/hˈabɪtˌat fɹˌaɡməntˈe‍ɪʃən/",
+      "accepted_forms": [
+        "habitat fragmentation"
+      ],
+      "example": "The lesson uses “habitat fragmentation” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_5_7_0_ENVIRONMENT",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_5_7_0_ENVIRONMENT",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "environment"
+}

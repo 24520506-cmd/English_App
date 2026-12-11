@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_5_7_0_FINANCE",
+  "version": 1,
+  "title": "Finance Vocabulary — Band 6.5-7.0",
+  "band_id": "6_5_7_0",
+  "band": "6.5-7.0",
+  "cefr_reference": "B2+/C1",
+  "difficulty_tier": "C1 threshold",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Finance",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 threshold terms about finance.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "monetary policy",
+      "description_vi": "chính sách tiền tệ",
+      "explanation_en": "a band-appropriate finance concept referring to chính sách tiền tệ",
+      "ipa": "/mˈʌnɪtəɹi pˈɒlɪsi/",
+      "accepted_forms": [
+        "monetary policy"
+      ],
+      "example": "The lesson uses “monetary policy” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "fiscal stimulus",
+      "description_vi": "kích thích tài khóa",
+      "explanation_en": "a band-appropriate finance concept referring to kích thích tài khóa",
+      "ipa": "/fˈɪskə‍l stˈɪmjʊləs/",
+      "accepted_forms": [
+        "fiscal stimulus"
+      ],
+      "example": "The lesson uses “fiscal stimulus” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "income inequality",
+      "description_vi": "bất bình đẳng thu nhập",
+      "explanation_en": "a band-appropriate finance concept referring to bất bình đẳng thu nhập",
+      "ipa": "/ˈɪŋkʌm ɪniːkwˈɒlɪti/",
+      "accepted_forms": [
+        "income inequality"
+      ],
+      "example": "The lesson uses “income inequality” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "credit accessibility",
+      "description_vi": "khả năng tiếp cận tín dụng",
+      "explanation_en": "a band-appropriate finance concept referring to khả năng tiếp cận tín dụng",
+      "ipa": "/kɹˈɛdɪt aksˌɛsəbˈɪlɪti/",
+      "accepted_forms": [
+        "credit accessibility"
+      ],
+      "example": "The lesson uses “credit accessibility” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "financial resilience",
+      "description_vi": "khả năng chống chịu tài chính",
+      "explanation_en": "a band-appropriate finance concept referring to khả năng chống chịu tài chính",
+      "ipa": "/fa‍ɪnˈanʃə‍l ɹɪsˈɪli‍əns/",
+      "accepted_forms": [
+        "financial resilience"
+      ],
+      "example": "The lesson uses “financial resilience” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "capital allocation",
+      "description_vi": "phân bổ vốn",
+      "explanation_en": "a band-appropriate finance concept referring to phân bổ vốn",
+      "ipa": "/kˈapɪtə‍l ˌaləkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "capital allocation"
+      ],
+      "example": "The lesson uses “capital allocation” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_5_7_0_FINANCE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_5_7_0_FINANCE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "finance"
+}

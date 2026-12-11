@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC__5_5_TRAVEL",
+  "version": 1,
+  "title": "Travel Vocabulary — Band <5.5",
+  "band_id": "<5_5",
+  "band": "<5.5",
+  "cefr_reference": "B1",
+  "difficulty_tier": "B1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Travel",
+  "status": "draft",
+  "objective": "Learn and use 6 B1 core terms about travel.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "destination",
+      "description_vi": "điểm đến",
+      "explanation_en": "a band-appropriate travel concept referring to điểm đến",
+      "ipa": "/dˌɛstɪnˈe‍ɪʃən/",
+      "accepted_forms": [
+        "destination"
+      ],
+      "example": "The lesson uses “destination” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "accommodation",
+      "description_vi": "chỗ ở",
+      "explanation_en": "a band-appropriate travel concept referring to chỗ ở",
+      "ipa": "/ɐkˌɒmədˈe‍ɪʃən/",
+      "accepted_forms": [
+        "accommodation"
+      ],
+      "example": "The lesson uses “accommodation” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "departure",
+      "description_vi": "sự khởi hành",
+      "explanation_en": "a band-appropriate travel concept referring to sự khởi hành",
+      "ipa": "/dɪpˈɑːt‍ʃə/",
+      "accepted_forms": [
+        "departure"
+      ],
+      "example": "The lesson uses “departure” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "local transport",
+      "description_vi": "giao thông địa phương",
+      "explanation_en": "a band-appropriate travel concept referring to giao thông địa phương",
+      "ipa": "/lˈə‍ʊkə‍l tɹˈanspɔːt/",
+      "accepted_forms": [
+        "local transport"
+      ],
+      "example": "The lesson uses “local transport” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at B1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "sightseeing",
+      "description_vi": "tham quan",
+      "explanation_en": "a band-appropriate travel concept referring to tham quan",
+      "ipa": "/sˈa‍ɪtsiːɪŋ/",
+      "accepted_forms": [
+        "sightseeing"
+      ],
+      "example": "The lesson uses “sightseeing” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "book in advance",
+      "description_vi": "đặt trước",
+      "explanation_en": "a band-appropriate travel concept referring to đặt trước",
+      "ipa": "/bˈʊk ɪn ɐdvˈans/",
+      "accepted_forms": [
+        "book in advance"
+      ],
+      "example": "The lesson uses “book in advance” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at B1 core level.",
+      "part_of_speech": "verb phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC__5_5_TRAVEL",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC__5_5_TRAVEL",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "travel"
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_8__ENVIRONMENT",
+  "version": 1,
+  "title": "Environment Vocabulary — Band 8+",
+  "band_id": "8_PLUS",
+  "band": "8+",
+  "cefr_reference": "C2",
+  "difficulty_tier": "C2",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Environment",
+  "status": "draft",
+  "objective": "Learn and use 6 C2 terms about environment.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "biocapacity overshoot",
+      "description_vi": "vượt quá sức tải sinh học",
+      "explanation_en": "demand on ecosystems that exceeds their capacity to regenerate",
+      "ipa": "/bˌa‍ɪə‍ʊkəpˈasɪti ˌə‍ʊvəʃˈuːt/",
+      "accepted_forms": [
+        "biocapacity overshoot"
+      ],
+      "example": "The lesson uses “biocapacity overshoot” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "maladaptation",
+      "description_vi": "thích ứng sai lệch",
+      "explanation_en": "an adaptation that unintentionally increases vulnerability or future risk",
+      "ipa": "/mˌalɐdɐptˈe‍ɪʃən/",
+      "accepted_forms": [
+        "maladaptation"
+      ],
+      "example": "The lesson uses “maladaptation” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C2 level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "anthropocentric paradigm",
+      "description_vi": "hệ hình lấy con người làm trung tâm",
+      "explanation_en": "a worldview that treats human interests as the principal measure of value",
+      "ipa": "/ˌanθɹəpəsˈɛntɹɪk pˈaɹədˌa‍ɪm/",
+      "accepted_forms": [
+        "anthropocentric paradigm"
+      ],
+      "example": "The lesson uses “anthropocentric paradigm” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "socio-ecological metabolism",
+      "description_vi": "chuyển hóa xã hội–sinh thái",
+      "explanation_en": "the flows of energy and materials between societies and ecosystems",
+      "ipa": "/sˈə‍ʊsɪˌə‍ʊˌɛkəlˈɒd‍ʒɪkə‍l mətˈabəlˌɪzəm/",
+      "accepted_forms": [
+        "socio-ecological metabolism"
+      ],
+      "example": "The lesson uses “socio-ecological metabolism” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "telecoupling",
+      "description_vi": "tương tác liên vùng từ xa",
+      "explanation_en": "socioeconomic and environmental interactions across distant regions",
+      "ipa": "/tˈɛlɪkˌʌplɪŋ/",
+      "accepted_forms": [
+        "telecoupling"
+      ],
+      "example": "The lesson uses “telecoupling” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C2 level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "polycentric governance",
+      "description_vi": "quản trị đa trung tâm",
+      "explanation_en": "governance distributed across multiple interacting centres of authority",
+      "ipa": "/pˌɒlɪsˈɛntɹɪk ɡˈʌvənəns/",
+      "accepted_forms": [
+        "polycentric governance"
+      ],
+      "example": "The lesson uses “polycentric governance” accurately in a environment discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing environment at C2 level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_8__ENVIRONMENT",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_8__ENVIRONMENT",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "environment"
+}

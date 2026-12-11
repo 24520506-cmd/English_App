@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC__5_5_TECHNOLOGY",
+  "version": 1,
+  "title": "Technology Vocabulary — Band <5.5",
+  "band_id": "<5_5",
+  "band": "<5.5",
+  "cefr_reference": "B1",
+  "difficulty_tier": "B1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Technology",
+  "status": "draft",
+  "objective": "Learn and use 6 B1 core terms about technology.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "device",
+      "description_vi": "thiết bị",
+      "explanation_en": "a piece of equipment designed for a particular purpose",
+      "ipa": "/dɪvˈa‍ɪs/",
+      "accepted_forms": [
+        "device"
+      ],
+      "example": "The lesson uses “device” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "website",
+      "description_vi": "trang web",
+      "explanation_en": "a set of related pages available on the internet",
+      "ipa": "/wˈɛbsa‍ɪt/",
+      "accepted_forms": [
+        "website"
+      ],
+      "example": "The lesson uses “website” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "download",
+      "description_vi": "tải xuống",
+      "explanation_en": "to copy data from the internet onto a device",
+      "ipa": "/dˈa‍ʊnlə‍ʊd/",
+      "accepted_forms": [
+        "download"
+      ],
+      "example": "The lesson uses “download” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B1 core level.",
+      "part_of_speech": "verb"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "password",
+      "description_vi": "mật khẩu",
+      "explanation_en": "a secret word used to access an account or system",
+      "ipa": "/pˈaswɜːd/",
+      "accepted_forms": [
+        "password"
+      ],
+      "example": "The lesson uses “password” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "online",
+      "description_vi": "trực tuyến",
+      "explanation_en": "connected to or available through the internet",
+      "ipa": "/ˈɒnla‍ɪn/",
+      "accepted_forms": [
+        "online"
+      ],
+      "example": "The lesson uses “online” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B1 core level.",
+      "part_of_speech": "adjective"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "software",
+      "description_vi": "phần mềm",
+      "explanation_en": "programs used by a computer or digital device",
+      "ipa": "/sˈɒftwe‍ə/",
+      "accepted_forms": [
+        "software"
+      ],
+      "example": "The lesson uses “software” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at B1 core level.",
+      "part_of_speech": "noun"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC__5_5_TECHNOLOGY",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC__5_5_TECHNOLOGY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "technology"
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC__5_5_HEALTH",
+  "version": 1,
+  "title": "Health Vocabulary — Band <5.5",
+  "band_id": "<5_5",
+  "band": "<5.5",
+  "cefr_reference": "B1",
+  "difficulty_tier": "B1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Health",
+  "status": "draft",
+  "objective": "Learn and use 6 B1 core terms about health.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "symptom",
+      "description_vi": "triệu chứng",
+      "explanation_en": "a band-appropriate health concept referring to triệu chứng",
+      "ipa": "/sˈɪmptəm/",
+      "accepted_forms": [
+        "symptom"
+      ],
+      "example": "The lesson uses “symptom” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "treatment",
+      "description_vi": "sự điều trị",
+      "explanation_en": "a band-appropriate health concept referring to sự điều trị",
+      "ipa": "/tɹˈiːtmənt/",
+      "accepted_forms": [
+        "treatment"
+      ],
+      "example": "The lesson uses “treatment” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "recover",
+      "description_vi": "hồi phục",
+      "explanation_en": "a band-appropriate health concept referring to hồi phục",
+      "ipa": "/ɹɪkˈʌvə/",
+      "accepted_forms": [
+        "recover"
+      ],
+      "example": "The lesson uses “recover” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B1 core level.",
+      "part_of_speech": "verb"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "balanced diet",
+      "description_vi": "chế độ ăn cân bằng",
+      "explanation_en": "a band-appropriate health concept referring to chế độ ăn cân bằng",
+      "ipa": "/bˈalənst dˈa‍ɪ‍ət/",
+      "accepted_forms": [
+        "balanced diet"
+      ],
+      "example": "The lesson uses “balanced diet” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "exercise",
+      "description_vi": "tập thể dục",
+      "explanation_en": "a band-appropriate health concept referring to tập thể dục",
+      "ipa": "/ˈɛksəsˌa‍ɪz/",
+      "accepted_forms": [
+        "exercise"
+      ],
+      "example": "The lesson uses “exercise” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B1 core level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "appointment",
+      "description_vi": "cuộc hẹn khám",
+      "explanation_en": "a band-appropriate health concept referring to cuộc hẹn khám",
+      "ipa": "/ɐpˈɔ‍ɪntmənt/",
+      "accepted_forms": [
+        "appointment"
+      ],
+      "example": "The lesson uses “appointment” accurately in a health discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing health at B1 core level.",
+      "part_of_speech": "noun"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC__5_5_HEALTH",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC__5_5_HEALTH",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "health"
+}

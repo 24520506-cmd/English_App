@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_5_5_6_0_EDUCATION",
+  "version": 1,
+  "title": "Education Vocabulary — Band 5.5-6.0",
+  "band_id": "5_5_6_0",
+  "band": "5.5-6.0",
+  "cefr_reference": "B2",
+  "difficulty_tier": "B2 foundation",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Education",
+  "status": "draft",
+  "objective": "Learn and use 6 B2 foundation terms about education.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "curriculum",
+      "description_vi": "chương trình học",
+      "explanation_en": "the subjects and content taught by a school or course",
+      "ipa": "/kʌɹˈɪkjʊləm/",
+      "accepted_forms": [
+        "curriculum"
+      ],
+      "example": "The lesson uses “curriculum” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "assessment",
+      "description_vi": "sự đánh giá",
+      "explanation_en": "the process of judging a learner’s knowledge or ability",
+      "ipa": "/ɐsˈɛsmənt/",
+      "accepted_forms": [
+        "assessment"
+      ],
+      "example": "The lesson uses “assessment” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "compulsory",
+      "description_vi": "bắt buộc",
+      "explanation_en": "required by a rule or law",
+      "ipa": "/kəmpˈʌlsəɹi/",
+      "accepted_forms": [
+        "compulsory"
+      ],
+      "example": "The lesson uses “compulsory” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at B2 foundation level.",
+      "part_of_speech": "adjective"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "vocational",
+      "description_vi": "thuộc đào tạo nghề",
+      "explanation_en": "connected with practical training for a particular job",
+      "ipa": "/və‍ʊkˈe‍ɪʃənə‍l/",
+      "accepted_forms": [
+        "vocational"
+      ],
+      "example": "The lesson uses “vocational” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at B2 foundation level.",
+      "part_of_speech": "adjective"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "qualification",
+      "description_vi": "bằng cấp",
+      "explanation_en": "an official record of completed study or professional ability",
+      "ipa": "/kwˌɒlɪfɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "qualification"
+      ],
+      "example": "The lesson uses “qualification” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at B2 foundation level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "scholarship",
+      "description_vi": "học bổng",
+      "explanation_en": "money awarded to support a student’s education",
+      "ipa": "/skˈɒləʃˌɪp/",
+      "accepted_forms": [
+        "scholarship"
+      ],
+      "example": "The lesson uses “scholarship” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at B2 foundation level.",
+      "part_of_speech": "noun"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_5_5_6_0_EDUCATION",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_5_5_6_0_EDUCATION",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "education"
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_8__CULTURE",
+  "version": 1,
+  "title": "Culture Vocabulary — Band 8+",
+  "band_id": "8_PLUS",
+  "band": "8+",
+  "cefr_reference": "C2",
+  "difficulty_tier": "C2",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Culture",
+  "status": "draft",
+  "objective": "Learn and use 6 C2 terms about culture.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "cultural palimpsest",
+      "description_vi": "lớp văn hóa chồng lấp",
+      "explanation_en": "a band-appropriate culture concept referring to lớp văn hóa chồng lấp",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l pˈalɪmpsɪst/",
+      "accepted_forms": [
+        "cultural palimpsest"
+      ],
+      "example": "The lesson uses “cultural palimpsest” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "epistemic decolonisation",
+      "description_vi": "phi thực dân hóa tri thức",
+      "explanation_en": "a band-appropriate culture concept referring to phi thực dân hóa tri thức",
+      "ipa": "/ɪpɪstˈɛmɪk dɪkˌɒləna‍ɪzˈe‍ɪʃən/",
+      "accepted_forms": [
+        "epistemic decolonisation"
+      ],
+      "example": "The lesson uses “epistemic decolonisation” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "rhizomatic identity",
+      "description_vi": "bản sắc dạng thân rễ",
+      "explanation_en": "a band-appropriate culture concept referring to bản sắc dạng thân rễ",
+      "ipa": "/ɹˌa‍ɪzəmˈatɪk a‍ɪdˈɛntɪti/",
+      "accepted_forms": [
+        "rhizomatic identity"
+      ],
+      "example": "The lesson uses “rhizomatic identity” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "metacultural discourse",
+      "description_vi": "diễn ngôn siêu văn hóa",
+      "explanation_en": "a band-appropriate culture concept referring to diễn ngôn siêu văn hóa",
+      "ipa": "/mˌɛtəkˈʌlt‍ʃəɹə‍l dˈɪskɔːs/",
+      "accepted_forms": [
+        "metacultural discourse"
+      ],
+      "example": "The lesson uses “metacultural discourse” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "historiographic metafiction",
+      "description_vi": "siêu hư cấu sử học",
+      "explanation_en": "a band-appropriate culture concept referring to siêu hư cấu sử học",
+      "ipa": "/hˌɪstɔːɹɪəɡɹˈafɪk mˌɛtəfˈɪkʃən/",
+      "accepted_forms": [
+        "historiographic metafiction"
+      ],
+      "example": "The lesson uses “historiographic metafiction” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "symbolic annihilation",
+      "description_vi": "xóa sổ biểu tượng",
+      "explanation_en": "a band-appropriate culture concept referring to xóa sổ biểu tượng",
+      "ipa": "/sɪmbˈɒlɪk ɐnˌa‍ɪəlˈe‍ɪʃən/",
+      "accepted_forms": [
+        "symbolic annihilation"
+      ],
+      "example": "The lesson uses “symbolic annihilation” accurately in a culture discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing culture at C2 level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_8__CULTURE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_8__CULTURE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "culture"
+}

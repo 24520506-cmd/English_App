@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_6_5_7_0_TECHNOLOGY",
+  "version": 1,
+  "title": "Technology Vocabulary — Band 6.5-7.0",
+  "band_id": "6_5_7_0",
+  "band": "6.5-7.0",
+  "cefr_reference": "B2+/C1",
+  "difficulty_tier": "C1 threshold",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Technology",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 threshold terms about technology.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "algorithmic bias",
+      "description_vi": "thiên lệch thuật toán",
+      "explanation_en": "systematic unfairness produced by an algorithm or its data",
+      "ipa": "/ˌalɡəɹˈɪθmɪk bˈa‍ɪ‍əs/",
+      "accepted_forms": [
+        "algorithmic bias"
+      ],
+      "example": "The lesson uses “algorithmic bias” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "digital divide",
+      "description_vi": "khoảng cách số",
+      "explanation_en": "inequality in access to digital technology and skills",
+      "ipa": "/dˈɪd‍ʒɪtə‍l dɪvˈa‍ɪd/",
+      "accepted_forms": [
+        "digital divide"
+      ],
+      "example": "The lesson uses “digital divide” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "data governance",
+      "description_vi": "quản trị dữ liệu",
+      "explanation_en": "policies and responsibilities for managing data securely and effectively",
+      "ipa": "/dˈe‍ɪtə ɡˈʌvənəns/",
+      "accepted_forms": [
+        "data governance"
+      ],
+      "example": "The lesson uses “data governance” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "disruptive technology",
+      "description_vi": "công nghệ đột phá",
+      "explanation_en": "an innovation that significantly changes an established market or practice",
+      "ipa": "/dɪsɹˈʌptɪv tɛknˈɒləd‍ʒi/",
+      "accepted_forms": [
+        "disruptive technology"
+      ],
+      "example": "The lesson uses “disruptive technology” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "machine learning",
+      "description_vi": "học máy",
+      "explanation_en": "a method enabling computers to learn patterns from data",
+      "ipa": "/məʃˈiːn lˈɜːnɪŋ/",
+      "accepted_forms": [
+        "machine learning"
+      ],
+      "example": "The lesson uses “machine learning” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "technological obsolescence",
+      "description_vi": "sự lỗi thời công nghệ",
+      "explanation_en": "the process by which technology becomes outdated or unusable",
+      "ipa": "/tˌɛknəlˈɒd‍ʒɪkə‍l ˌɒbsəlˈɛsəns/",
+      "accepted_forms": [
+        "technological obsolescence"
+      ],
+      "example": "The lesson uses “technological obsolescence” accurately in a technology discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing technology at C1 threshold level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_6_5_7_0_TECHNOLOGY",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_6_5_7_0_TECHNOLOGY",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "technology"
+}

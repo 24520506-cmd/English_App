@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_0_7_5_TRAVEL",
+  "version": 1,
+  "title": "Travel Vocabulary — Band 7.0-7.5",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "C1",
+  "difficulty_tier": "C1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Travel",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 core terms about travel.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "tourism externality",
+      "description_vi": "ngoại tác du lịch",
+      "explanation_en": "a band-appropriate travel concept referring to ngoại tác du lịch",
+      "ipa": "/tˈʊ‍əɹɪzəm ɛkstˈɜːnˈalɪti/",
+      "accepted_forms": [
+        "tourism externality"
+      ],
+      "example": "The lesson uses “tourism externality” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "destination resilience",
+      "description_vi": "khả năng chống chịu điểm đến",
+      "explanation_en": "a band-appropriate travel concept referring to khả năng chống chịu điểm đến",
+      "ipa": "/dˌɛstɪnˈe‍ɪʃən ɹɪsˈɪli‍əns/",
+      "accepted_forms": [
+        "destination resilience"
+      ],
+      "example": "The lesson uses “destination resilience” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "cultural commodification",
+      "description_vi": "thương mại hóa văn hóa",
+      "explanation_en": "a band-appropriate travel concept referring to thương mại hóa văn hóa",
+      "ipa": "/kˈʌlt‍ʃəɹə‍l kəmˌɒdɪfɪkˈe‍ɪʃən/",
+      "accepted_forms": [
+        "cultural commodification"
+      ],
+      "example": "The lesson uses “cultural commodification” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "regenerative tourism",
+      "description_vi": "du lịch tái tạo",
+      "explanation_en": "a band-appropriate travel concept referring to du lịch tái tạo",
+      "ipa": "/ɹiːd‍ʒˈɛnəɹətˌɪv tˈʊ‍əɹɪzəm/",
+      "accepted_forms": [
+        "regenerative tourism"
+      ],
+      "example": "The lesson uses “regenerative tourism” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "spatial concentration",
+      "description_vi": "tập trung không gian",
+      "explanation_en": "a band-appropriate travel concept referring to tập trung không gian",
+      "ipa": "/spˈe‍ɪʃə‍l kˌɒnsəntɹˈe‍ɪʃən/",
+      "accepted_forms": [
+        "spatial concentration"
+      ],
+      "example": "The lesson uses “spatial concentration” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "host-community perception",
+      "description_vi": "nhận thức cộng đồng sở tại",
+      "explanation_en": "a band-appropriate travel concept referring to nhận thức cộng đồng sở tại",
+      "ipa": "/hˈə‍ʊstkəmjˈuːnɪti pəsˈɛpʃən/",
+      "accepted_forms": [
+        "host-community perception"
+      ],
+      "example": "The lesson uses “host-community perception” accurately in a travel discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing travel at C1 core level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_0_7_5_TRAVEL",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_0_7_5_TRAVEL",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "travel"
+}

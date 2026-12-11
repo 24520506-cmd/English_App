@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_8__SCIENCE",
+  "version": 1,
+  "title": "Science Vocabulary — Band 8+",
+  "band_id": "8_PLUS",
+  "band": "8+",
+  "cefr_reference": "C2",
+  "difficulty_tier": "C2",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Science",
+  "status": "draft",
+  "objective": "Learn and use 6 C2 terms about science.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "incommensurability",
+      "description_vi": "tính bất khả quy đổi",
+      "explanation_en": "a band-appropriate science concept referring to tính bất khả quy đổi",
+      "ipa": "/ɪŋkəmˌɛnʒəɹəbˈɪlɪti/",
+      "accepted_forms": [
+        "incommensurability"
+      ],
+      "example": "The lesson uses “incommensurability” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at C2 level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "falsificationism",
+      "description_vi": "chủ nghĩa khả bác",
+      "explanation_en": "a band-appropriate science concept referring to chủ nghĩa khả bác",
+      "ipa": "/fˌɒlsɪfɪkˈe‍ɪʃənˌɪzəm/",
+      "accepted_forms": [
+        "falsificationism"
+      ],
+      "example": "The lesson uses “falsificationism” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at C2 level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "epistemological rupture",
+      "description_vi": "đứt gãy nhận thức luận",
+      "explanation_en": "a band-appropriate science concept referring to đứt gãy nhận thức luận",
+      "ipa": "/ɪpˌɪstɪməlˈɒd‍ʒɪkə‍l ɹˈʌpt‍ʃə/",
+      "accepted_forms": [
+        "epistemological rupture"
+      ],
+      "example": "The lesson uses “epistemological rupture” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "ontological commitment",
+      "description_vi": "cam kết bản thể luận",
+      "explanation_en": "a band-appropriate science concept referring to cam kết bản thể luận",
+      "ipa": "/ˌɒntəlˈɒd‍ʒɪkə‍l kəmˈɪtmənt/",
+      "accepted_forms": [
+        "ontological commitment"
+      ],
+      "example": "The lesson uses “ontological commitment” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "causal identifiability",
+      "description_vi": "khả năng định danh nhân quả",
+      "explanation_en": "a band-appropriate science concept referring to khả năng định danh nhân quả",
+      "ipa": "/kˈɔːzə‍l a‍ɪdˌɛntɪfˌa‍ɪəbˈɪlɪti/",
+      "accepted_forms": [
+        "causal identifiability"
+      ],
+      "example": "The lesson uses “causal identifiability” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "theory-ladenness",
+      "description_vi": "tính phụ thuộc lý thuyết",
+      "explanation_en": "a band-appropriate science concept referring to tính phụ thuộc lý thuyết",
+      "ipa": "/θˈi‍əɹilˈe‍ɪdənnəs/",
+      "accepted_forms": [
+        "theory-ladenness"
+      ],
+      "example": "The lesson uses “theory-ladenness” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at C2 level.",
+      "part_of_speech": "noun"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_8__SCIENCE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_8__SCIENCE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "science"
+}

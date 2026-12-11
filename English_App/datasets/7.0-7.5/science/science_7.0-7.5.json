@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_0_7_5_SCIENCE",
+  "version": 1,
+  "title": "Science Vocabulary — Band 7.0-7.5",
+  "band_id": "7_0_7_5",
+  "band": "7.0-7.5",
+  "cefr_reference": "C1",
+  "difficulty_tier": "C1 core",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Science",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 core terms about science.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "paradigm shift",
+      "description_vi": "chuyển đổi hệ hình",
+      "explanation_en": "a band-appropriate science concept referring to chuyển đổi hệ hình",
+      "ipa": "/pˈaɹədˌa‍ɪm ʃˈɪft/",
+      "accepted_forms": [
+        "paradigm shift"
+      ],
+      "example": "The lesson uses “paradigm shift” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "epistemic uncertainty",
+      "description_vi": "bất định tri thức",
+      "explanation_en": "a band-appropriate science concept referring to bất định tri thức",
+      "ipa": "/ɪpɪstˈɛmɪk ʌnsˈɜːtənti/",
+      "accepted_forms": [
+        "epistemic uncertainty"
+      ],
+      "example": "The lesson uses “epistemic uncertainty” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "methodological rigour",
+      "description_vi": "tính nghiêm ngặt phương pháp",
+      "explanation_en": "a band-appropriate science concept referring to tính nghiêm ngặt phương pháp",
+      "ipa": "/mˌɛθədəlˈɒd‍ʒɪkə‍l ɹˈɪɡə/",
+      "accepted_forms": [
+        "methodological rigour"
+      ],
+      "example": "The lesson uses “methodological rigour” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "replication crisis",
+      "description_vi": "khủng hoảng tái lập",
+      "explanation_en": "a band-appropriate science concept referring to khủng hoảng tái lập",
+      "ipa": "/ɹˌɛplɪkˈe‍ɪʃən kɹˈa‍ɪsɪs/",
+      "accepted_forms": [
+        "replication crisis"
+      ],
+      "example": "The lesson uses “replication crisis” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "interdisciplinary inquiry",
+      "description_vi": "nghiên cứu liên ngành",
+      "explanation_en": "a band-appropriate science concept referring to nghiên cứu liên ngành",
+      "ipa": "/ˌɪntədˈɪsɪplˌɪnəɹi ɪŋkwˈa‍ɪ‍əɹi/",
+      "accepted_forms": [
+        "interdisciplinary inquiry"
+      ],
+      "example": "The lesson uses “interdisciplinary inquiry” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at C1 core level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "evidence synthesis",
+      "description_vi": "tổng hợp bằng chứng",
+      "explanation_en": "a band-appropriate science concept referring to tổng hợp bằng chứng",
+      "ipa": "/ˈɛvɪdəns sˈɪnθəsˌɪs/",
+      "accepted_forms": [
+        "evidence synthesis"
+      ],
+      "example": "The lesson uses “evidence synthesis” accurately in a science discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing science at C1 core level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_0_7_5_SCIENCE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_0_7_5_SCIENCE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "science"
+}

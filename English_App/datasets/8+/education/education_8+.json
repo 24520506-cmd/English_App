@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_8__EDUCATION",
+  "version": 1,
+  "title": "Education Vocabulary — Band 8+",
+  "band_id": "8_PLUS",
+  "band": "8+",
+  "cefr_reference": "C2",
+  "difficulty_tier": "C2",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Education",
+  "status": "draft",
+  "objective": "Learn and use 6 C2 terms about education.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "epistemological pluralism",
+      "description_vi": "đa nguyên nhận thức luận",
+      "explanation_en": "acceptance of multiple legitimate ways of producing and validating knowledge",
+      "ipa": "/ɪpˌɪstɪməlˈɒd‍ʒɪkə‍l plˈʊ‍əɹəlˌɪzəm/",
+      "accepted_forms": [
+        "epistemological pluralism"
+      ],
+      "example": "The lesson uses “epistemological pluralism” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "hermeneutic inquiry",
+      "description_vi": "nghiên cứu diễn giải",
+      "explanation_en": "systematic interpretation of meaning in texts, actions, or experience",
+      "ipa": "/hˌɜːmənjˈuːtɪk ɪŋkwˈa‍ɪ‍əɹi/",
+      "accepted_forms": [
+        "hermeneutic inquiry"
+      ],
+      "example": "The lesson uses “hermeneutic inquiry” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "curricular hegemony",
+      "description_vi": "bá quyền chương trình học",
+      "explanation_en": "dominance of particular knowledge systems within a curriculum",
+      "ipa": "/kʌɹˈɪkjʊlə hˈɛd‍ʒɪməni/",
+      "accepted_forms": [
+        "curricular hegemony"
+      ],
+      "example": "The lesson uses “curricular hegemony” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "heutagogy",
+      "description_vi": "giáo dục tự định hướng",
+      "explanation_en": "an approach in which learners determine what and how they learn",
+      "ipa": "/hjˈuːtɐɡˌɒɡi/",
+      "accepted_forms": [
+        "heutagogy"
+      ],
+      "example": "The lesson uses “heutagogy” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C2 level.",
+      "part_of_speech": "noun"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "nomothetic assessment",
+      "description_vi": "đánh giá theo quy luật phổ quát",
+      "explanation_en": "assessment seeking general patterns that apply across individuals",
+      "ipa": "/nˌɒməθˈɛtɪk ɐsˈɛsmənt/",
+      "accepted_forms": [
+        "nomothetic assessment"
+      ],
+      "example": "The lesson uses “nomothetic assessment” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C2 level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "axiological framework",
+      "description_vi": "khung giá trị luận",
+      "explanation_en": "a structured account of the values guiding judgment or inquiry",
+      "ipa": "/ˌaksɪəlˈɒd‍ʒɪkə‍l fɹˈe‍ɪmwɜːk/",
+      "accepted_forms": [
+        "axiological framework"
+      ],
+      "example": "The lesson uses “axiological framework” accurately in a education discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing education at C2 level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_8__EDUCATION",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_8__EDUCATION",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "education"
+}

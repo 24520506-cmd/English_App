@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "lesson_id": "VOC_7_5_8_0_FINANCE",
+  "version": 1,
+  "title": "Finance Vocabulary — Band 7.5-8.0",
+  "band_id": "7_5_8_0",
+  "band": "7.5-8.0",
+  "cefr_reference": "C1+",
+  "difficulty_tier": "C1 upper",
+  "classification_method": "Official IELTS–CEFR alignment plus editorial lexical-complexity review",
+  "topic": "Finance",
+  "status": "draft",
+  "objective": "Learn and use 6 C1 upper terms about finance.",
+  "vocabulary": [
+    {
+      "item_id": "VOC_001",
+      "headword": "countercyclical policy",
+      "description_vi": "chính sách ngược chu kỳ",
+      "explanation_en": "a band-appropriate finance concept referring to chính sách ngược chu kỳ",
+      "ipa": "/kˌa‍ʊntəsˈa‍ɪklɪkə‍l pˈɒlɪsi/",
+      "accepted_forms": [
+        "countercyclical policy"
+      ],
+      "example": "The lesson uses “countercyclical policy” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_002",
+      "headword": "prudential regulation",
+      "description_vi": "quy định thận trọng",
+      "explanation_en": "a band-appropriate finance concept referring to quy định thận trọng",
+      "ipa": "/pɹuːdˈɛnʃə‍l ɹˌɛɡjʊlˈe‍ɪʃən/",
+      "accepted_forms": [
+        "prudential regulation"
+      ],
+      "example": "The lesson uses “prudential regulation” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_003",
+      "headword": "liquidity constraint",
+      "description_vi": "ràng buộc thanh khoản",
+      "explanation_en": "a band-appropriate finance concept referring to ràng buộc thanh khoản",
+      "ipa": "/lɪkwˈɪdɪti kənstɹˈe‍ɪnt/",
+      "accepted_forms": [
+        "liquidity constraint"
+      ],
+      "example": "The lesson uses “liquidity constraint” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_004",
+      "headword": "sovereign-risk premium",
+      "description_vi": "phần bù rủi ro quốc gia",
+      "explanation_en": "a band-appropriate finance concept referring to phần bù rủi ro quốc gia",
+      "ipa": "/sˈɒvəɹˌɪnɹˈɪsk pɹˈiːmi‍əm/",
+      "accepted_forms": [
+        "sovereign-risk premium"
+      ],
+      "example": "The lesson uses “sovereign-risk premium” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_005",
+      "headword": "financial contagion",
+      "description_vi": "lây lan tài chính",
+      "explanation_en": "a band-appropriate finance concept referring to lây lan tài chính",
+      "ipa": "/fa‍ɪnˈanʃə‍l kəntˈe‍ɪd‍ʒən/",
+      "accepted_forms": [
+        "financial contagion"
+      ],
+      "example": "The lesson uses “financial contagion” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    },
+    {
+      "item_id": "VOC_006",
+      "headword": "intertemporal choice",
+      "description_vi": "lựa chọn liên thời gian",
+      "explanation_en": "a band-appropriate finance concept referring to lựa chọn liên thời gian",
+      "ipa": "/ˌɪntətˈɛmpəɹə‍l t‍ʃˈɔ‍ɪs/",
+      "accepted_forms": [
+        "intertemporal choice"
+      ],
+      "example": "The lesson uses “intertemporal choice” accurately in a finance discussion.",
+      "dialogue": [],
+      "usage_situation": "Discussing finance at C1 upper level.",
+      "part_of_speech": "noun phrase"
+    }
+  ],
+  "listening": {
+    "audio_asset_id": "AUD_VOC_7_5_8_0_FINANCE",
+    "transcript": "",
+    "questions": []
+  },
+  "writing": [],
+  "audio_assets": [
+    {
+      "asset_id": "AUD_VOC_7_5_8_0_FINANCE",
+      "source": "upload",
+      "file_name": "",
+      "file_url": null,
+      "duration_seconds": null,
+      "sample_rate_hz": null,
+      "channels": 1,
+      "approval_status": "pending",
+      "status": "pending_review"
+    }
+  ],
+  "topic_id": "finance"
+}
