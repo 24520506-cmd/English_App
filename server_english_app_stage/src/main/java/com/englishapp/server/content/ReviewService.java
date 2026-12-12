@@ -98,6 +98,7 @@ public class ReviewService {
     public Map<String, Object> saveDraft(UUID userId, UUID reviewId, String kind, String itemId, JsonNode answer) {
         ReviewData data = reviewData(userId, reviewId);
         if (!"in_progress".equals(data.status())) throw completed();
+        ensureNotRevoked(data.sourceAttemptId());
         if (!allowedItem(read(data.snapshot()), data.promptId(), kind, itemId)) throw notFound();
         if (answer == null || answer.toString().length() > 5000) throw validation("Bản nháp ôn tập không hợp lệ.");
         db.update("INSERT INTO review_answer_draft(review_attempt_id,item_kind,item_id,answer) VALUES (?,?,?,?::jsonb) "
@@ -130,12 +131,8 @@ public class ReviewService {
         if (!"in_progress".equals(currentStatus)) throw completed();
         JsonNode lesson = read(data.snapshot());
         JsonNode vocabulary = lesson.path("vocabulary");
-        JsonNode questions = lesson.path("listening").path("questions");
         JsonNode vocabularyAnswers = request.path("vocabulary");
-        JsonNode listeningAnswers = request.path("listening");
-        String audioAssetId = lesson.path("listening").path("audio_asset_id").asString("");
-        long playedMs = request.path("played_ms").asLong(-1);
-        if (!vocabulary.isArray() || !vocabularyAnswers.isArray() || vocabularyAnswers.size() != vocabulary.size())
+        if (!vocabulary.isArray() || vocabulary.isEmpty() || !vocabularyAnswers.isArray() || vocabularyAnswers.size() != vocabulary.size())
             throw validation("Hoàn thành phần từ vựng ôn tập trước khi nộp.");
         Set<String> vocabularyIds = new HashSet<>();
         for (JsonNode answer : vocabularyAnswers) {
@@ -143,6 +140,28 @@ public class ReviewService {
             if (!answer.path("seen").asBoolean(false) || !containsId(vocabulary, "item_id", itemId) || !vocabularyIds.add(itemId))
                 throw validation("Đánh dấu đã xem đầy đủ từ vựng ôn tập.");
         }
+        Map<String, Object> response = new LinkedHashMap<>();
+        response.put("review_attempt_id", reviewId.toString()); response.put("completed", true);
+        response.put("vocabulary_reviewed", vocabularyIds.size());
+        if (request.has("listening")) {
+            addLegacyResults(response, lesson, data.promptId(), request);
+        }
+        UUID milestone = completeMilestone(userId, reviewId, data.sourceAttemptId());
+        int awardedPoints = progress.recordReviewCompletion(userId, data.sourceAttemptId(), reviewId, milestone);
+        response.put("milestone_completed", milestone != null); response.put("milestone_id", milestone == null ? "" : milestone.toString());
+        response.put("points_awarded", awardedPoints);
+        JsonNode stored = json.valueToTree(response);
+        db.update("INSERT INTO review_submission(review_attempt_id,idempotency_key,body_sha256,request_body,response_body) "
+                        + "VALUES (?,?,?,?::jsonb,?::jsonb)", reviewId, key, hash, request.toString(), stored.toString());
+        db.update("UPDATE review_attempt SET status='completed',completed_at=now() WHERE review_attempt_id=?", reviewId);
+        return stored;
+    }
+
+    private void addLegacyResults(Map<String, Object> response, JsonNode lesson, String promptId, JsonNode request) {
+        JsonNode questions = lesson.path("listening").path("questions");
+        JsonNode listeningAnswers = request.path("listening");
+        String audioAssetId = lesson.path("listening").path("audio_asset_id").asString("");
+        long playedMs = request.path("played_ms").asLong(-1);
         long durationMs = audioDuration(lesson, audioAssetId);
         if (durationMs <= 0 || !audioAssetId.equals(request.path("audio_asset_id").asString("") ) || playedMs < durationMs)
             throw validation("Phát hết audio ôn tập trước khi nộp.");
@@ -170,27 +189,16 @@ public class ReviewService {
         }
         String writing = request.path("writing_text").asString("").trim();
         if (!validSentence(writing)) throw validation("Câu viết ôn tập cần ít nhất 3 từ tiếng Anh và 2 từ khác nhau.");
-        JsonNode prompt = findPrompt(lesson.path("writing"), data.promptId());
+        JsonNode prompt = findPrompt(lesson.path("writing"), promptId);
         if (prompt == null) throw notFound();
         List<String> forms = stringValues(prompt.path("accepted_forms"));
         boolean used = forms.stream().anyMatch(form -> containsWord(writing, form));
-        UUID milestone = completeMilestone(userId, reviewId, data.sourceAttemptId());
-        progress.recordReviewCompletion(userId, data.sourceAttemptId(), reviewId, milestone);
-        Map<String, Object> response = new LinkedHashMap<>();
-        response.put("review_attempt_id", reviewId.toString()); response.put("completed", true);
         response.put("correct", correct); response.put("total", questions.size());
         response.put("listening_results", listeningResult);
         response.put("transcript", lesson.path("listening").path("transcript").asString(""));
-        response.put("writing", Map.of("prompt_id", data.promptId(), "text", writing,
+        response.put("writing", Map.of("prompt_id", promptId, "text", writing,
                 "target_forms", forms, "target_used", used,
                 "sample_sentence", sampleSentence(lesson.path("vocabulary"), prompt.path("target_item_id").asString(""))));
-        response.put("milestone_completed", milestone != null); response.put("milestone_id", milestone == null ? "" : milestone.toString());
-        response.put("points_awarded", milestone == null ? 0 : 2);
-        JsonNode stored = json.valueToTree(response);
-        db.update("INSERT INTO review_submission(review_attempt_id,idempotency_key,body_sha256,request_body,response_body) "
-                        + "VALUES (?,?,?,?::jsonb,?::jsonb)", reviewId, key, hash, request.toString(), stored.toString());
-        db.update("UPDATE review_attempt SET status='completed',completed_at=now() WHERE review_attempt_id=?", reviewId);
-        return stored;
     }
 
     public Map<String, Object> history(UUID userId, int page, int size) {

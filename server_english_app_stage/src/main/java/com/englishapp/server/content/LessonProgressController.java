@@ -17,6 +17,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.englishapp.server.auth.ApiFailure;
+import io.swagger.v3.oas.annotations.Operation;
 
 @RestController
 @RequestMapping("/api/v1/me/lessons/{lessonId}/progress")
@@ -31,6 +32,7 @@ public class LessonProgressController {
 
     public record ProgressRequest(Boolean completed) { }
 
+    @Operation(deprecated = true, description = "Legacy stage flags. Use learning attempts for lesson progress.")
     @GetMapping
     public Map<String, Object> getProgress(Authentication principal, @PathVariable("lessonId") UUID contentId) {
         UUID userId = learnerId(principal);
@@ -50,6 +52,7 @@ public class LessonProgressController {
         return result;
     }
 
+    @Operation(deprecated = true, description = "Writes legacy stage flags only. Does not complete learning steps.")
     @PutMapping("/{stageId}")
     public Map<String, Object> setProgress(Authentication principal, @PathVariable("lessonId") UUID contentId,
             @PathVariable String stageId, @RequestBody ProgressRequest request) {

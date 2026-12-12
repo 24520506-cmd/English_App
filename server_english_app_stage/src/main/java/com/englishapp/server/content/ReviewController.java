@@ -74,17 +74,21 @@ public class ReviewController {
     }
 
     @PostMapping("/reviews/attempts/{reviewAttemptId}/submissions")
-    @Operation(summary = "Submit review answers and complete an active milestone")
+    @Operation(summary = "Submit reviewed vocabulary and complete an active milestone")
     JsonNode submit(Authentication principal, @PathVariable UUID reviewAttemptId, @RequestBody SubmissionRequest request) {
-        if (request == null || request.idempotency_key() == null || request.vocabulary() == null || request.listening() == null
-                || request.audio_asset_id() == null || request.played_ms() == null || request.writing_text() == null)
+        if (request == null || request.idempotency_key() == null || request.vocabulary() == null)
             throw validation();
         UUID key;
         try { key = UUID.fromString(request.idempotency_key()); }
         catch (IllegalArgumentException e) { throw validation(); }
-        JsonNode body = json.valueToTree(Map.of(
+        boolean legacy = request.listening() != null || request.audio_asset_id() != null
+                || request.played_ms() != null || request.writing_text() != null;
+        if (legacy && (request.listening() == null || request.audio_asset_id() == null
+                || request.played_ms() == null || request.writing_text() == null)) throw validation();
+        JsonNode body = legacy ? json.valueToTree(Map.of(
                 "vocabulary", request.vocabulary(), "listening", request.listening(), "audio_asset_id", request.audio_asset_id(),
-                "played_ms", request.played_ms(), "writing_text", request.writing_text()));
+                "played_ms", request.played_ms(), "writing_text", request.writing_text()))
+                : json.valueToTree(Map.of("vocabulary", request.vocabulary()));
         return review.submit(learnerId(principal), reviewAttemptId, key, body);
     }
 

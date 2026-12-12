@@ -195,12 +195,14 @@ class LearningApiPostgresIntegrationTest {
         assertEquals(java.util.List.of("yes"), JsonPath.read(snapshot.body(), "$.drafts[*].answer"));
         String submission = """
             {"idempotency_key":"%s","vocabulary":[{"item_id":"v1","seen":true},{"item_id":"v2","seen":true},
-            {"item_id":"v3","seen":true},{"item_id":"v4","seen":true},{"item_id":"v5","seen":true}],
-            "listening":[{"question_id":"q1","answer":"yes"}],"audio_asset_id":"a1","played_ms":10000,
-            "writing_text":"I show empathy and support my friend."}
+            {"item_id":"v3","seen":true},{"item_id":"v4","seen":true},{"item_id":"v5","seen":true}]}
             """.formatted(UUID.randomUUID());
+        var incomplete = request("POST", review + "/submissions", token,
+                "{\"idempotency_key\":\"" + UUID.randomUUID() + "\",\"vocabulary\":[]}");
+        assertEquals(400, incomplete.statusCode(), incomplete.body());
         var submitted = request("POST", review + "/submissions", token, submission);
         assertEquals(200, submitted.statusCode(), submitted.body());
+        assertEquals(5, ((Number) JsonPath.read(submitted.body(), "$.vocabulary_reviewed")).intValue());
         assertEquals(Boolean.TRUE, JsonPath.read(submitted.body(), "$.milestone_completed"));
         assertEquals(2, ((Number) JsonPath.read(submitted.body(), "$.points_awarded")).intValue());
         var replay = request("POST", review + "/submissions", token, submission);
@@ -209,6 +211,15 @@ class LearningApiPostgresIntegrationTest {
         var history = request("GET", "/me/review-history", token, null);
         assertEquals(200, history.statusCode(), history.body());
         assertEquals(java.util.List.of(reviewId), JsonPath.read(history.body(), "$.items[*].review_attempt_id"));
+        String laterId = JsonPath.read(request("POST", openPath, token, null).body(), "$.review_attempt_id");
+        String legacy = submission.strip().replaceFirst("}\\s*$", """
+            ,"listening":[{"question_id":"q1","answer":"yes"}],"audio_asset_id":"a1","played_ms":10000,
+            "writing_text":"I show empathy and support my friend."}
+            """);
+        var later = request("POST", "/me/reviews/attempts/" + laterId + "/submissions", token, legacy);
+        assertEquals(200, later.statusCode(), later.body());
+        assertEquals(0, ((Number) JsonPath.read(later.body(), "$.points_awarded")).intValue());
+        assertEquals(1, ((Number) JsonPath.read(later.body(), "$.correct")).intValue());
     }
 
     @Test void attemptIsUserScopedResumableAndHidesListeningAnswersUntilSubmission() throws Exception {
@@ -229,6 +240,50 @@ class LearningApiPostgresIntegrationTest {
         assertEquals(attemptId, JsonPath.read(resumed.body(), "$.attempt_id"));
         assertEquals(1, db.queryForObject("SELECT count(*) FROM learning_attempt WHERE user_id=? AND content_id=?", Integer.class,
                 UUID.fromString(JsonPath.read(request("GET", "/auth/session", token, null).body(), "$.user.user_id")), LESSON_ID));
+    }
+
+    @Test void supersededOrHiddenAttemptResumesAndRevocationBlocksFurtherStudy() throws Exception {
+        String token = learnerToken();
+        String unrelated = learnerToken();
+        Files.createDirectories(TEST_MEDIA);
+        Files.write(TEST_MEDIA.resolve("snapshot.wav"), new byte[] {1, 2, 3});
+        db.update("UPDATE lesson_content SET audio_relative_path='snapshot.wav' WHERE content_id=?", LESSON_ID);
+        String route = "/me/lessons/" + LESSON_ID + "/attempts";
+        String attemptId = JsonPath.read(request("POST", route, token, "{}").body(), "$.attempt_id");
+        String audio = "/lessons/" + LESSON_ID + "/audio-assets/a1?attempt_id=" + attemptId;
+
+        db.update("UPDATE lesson_content SET status='hidden' WHERE content_id=?", LESSON_ID);
+        assertEquals(404, request("POST", route, unrelated, "{}").statusCode());
+        assertEquals(attemptId, JsonPath.read(request("POST", route, token, "{}").body(), "$.attempt_id"));
+        assertEquals(200, request("GET", audio, token, null).statusCode());
+        assertEquals(404, request("GET", audio, unrelated, null).statusCode());
+
+        UUID newContent = UUID.randomUUID();
+        db.update("UPDATE lesson_content SET status='superseded' WHERE content_id=?", LESSON_ID);
+        db.update("""
+            INSERT INTO lesson_content(content_id,source_key,lesson_id,version,title,band,band_id,topic,topic_id,
+                status,payload,payload_checksum_sha256)
+            SELECT ?,source_key || '-updated',lesson_id,2,title,band,band_id,topic,topic_id,
+                'published',jsonb_set(payload,'{version}','2'),payload_checksum_sha256
+            FROM lesson_content WHERE content_id=?
+            """, newContent, LESSON_ID);
+        try {
+            String newRoute = "/me/lessons/" + newContent + "/attempts";
+            var resumed = request("POST", newRoute, token, "{}");
+            assertEquals(attemptId, JsonPath.read(resumed.body(), "$.attempt_id"));
+            assertEquals(LESSON_ID.toString(), JsonPath.read(resumed.body(), "$.content_id"));
+            db.update("UPDATE lesson_content SET status='revoked' WHERE content_id=?", LESSON_ID);
+            assertEquals(410, request("GET", audio, token, null).statusCode());
+            var blocked = request("PUT", route + "/" + attemptId + "/vocabulary/v1", token, "{\"seen\":true}");
+            assertEquals(410, blocked.statusCode(), blocked.body());
+            assertEquals("LESSON_VERSION_REVOKED", JsonPath.read(blocked.body(), "$.error.code"));
+            assertEquals(200, request("GET", route + "/" + attemptId, token, null).statusCode());
+            var fresh = request("POST", newRoute, token, "{}");
+            assertEquals(newContent.toString(), JsonPath.read(fresh.body(), "$.content_id"));
+        } finally {
+            db.update("DELETE FROM learning_attempt WHERE content_id=?", newContent);
+            db.update("DELETE FROM lesson_content WHERE content_id=?", newContent);
+        }
     }
 
     @Test void learnerCannotReadDraftOrAnotherLearnersAttempt() throws Exception {
@@ -265,7 +320,7 @@ class LearningApiPostgresIntegrationTest {
         assertTrue(submitted.body().contains("secret transcript"));
         HttpResponse<String> replay = request("POST", "/me/lessons/" + LESSON_ID + "/attempts/" + attemptId + "/listening/submissions", token, body);
         assertEquals(200, replay.statusCode(), replay.body());
-        assertEquals(submitted.body(), replay.body());
+        assertEquals((Object) JsonPath.parse(submitted.body()).json(), JsonPath.parse(replay.body()).json());
         HttpResponse<String> keyReuse = request("POST", "/me/lessons/" + LESSON_ID + "/attempts/" + attemptId + "/listening/submissions", token,
                 "{\"idempotency_key\":\"" + key + "\",\"answers\":[{\"question_id\":\"q1\",\"answer\":\"no\"}]}");
         assertEquals(409, keyReuse.statusCode());
@@ -295,13 +350,30 @@ class LearningApiPostgresIntegrationTest {
         String writeBody = "{\"idempotency_key\":\"" + writeKey + "\",\"answers\":[{\"prompt_id\":\"p1\",\"text\":\"I show empathy today.\"},{\"prompt_id\":\"p2\",\"text\":\"I will support my friend.\"}]}";
         HttpResponse<String> written = request("POST", "/me/lessons/" + LESSON_ID + "/attempts/" + attemptId + "/writing/submissions", token, writeBody);
         assertEquals(200, written.statusCode(), written.body());
-        assertTrue(JsonPath.read(written.body(), "$.completed"));
+        assertEquals(Boolean.TRUE, JsonPath.read(written.body(), "$.completed"));
         HttpResponse<String> replay = request("POST", "/me/lessons/" + LESSON_ID + "/attempts/" + attemptId + "/writing/submissions", token, writeBody);
-        assertEquals(written.body(), replay.body());
+        assertEquals((Object) JsonPath.parse(written.body()).json(), JsonPath.parse(replay.body()).json());
         HttpResponse<String> duplicate = request("POST", "/me/lessons/" + LESSON_ID + "/attempts/" + attemptId + "/writing/submissions", token,
                 "{\"idempotency_key\":\"" + UUID.randomUUID() + "\",\"answers\":[{\"prompt_id\":\"p1\",\"text\":\"I show empathy today.\"},{\"prompt_id\":\"p2\",\"text\":\"I will support my friend.\"}]}");
         assertEquals(409, duplicate.statusCode());
         assertEquals("completed", JsonPath.read(request("GET", "/me/lessons/" + LESSON_ID + "/attempts/" + attemptId, token, null).body(), "$.status"));
         assertEquals(1, ((Number) JsonPath.read(request("GET", "/me/learning/history", token, null).body(), "$.total")).intValue());
+        String repeatId = JsonPath.read(request("POST", "/me/lessons/" + LESSON_ID + "/attempts",
+                token, "{}").body(), "$.attempt_id");
+        assertNotEquals(attemptId, repeatId);
+        completeVocabulary(token, repeatId);
+        String repeatPath = "/me/lessons/" + LESSON_ID + "/attempts/" + repeatId;
+        assertEquals(200, request("POST", repeatPath + "/listening/submissions", token,
+                """
+                {"idempotency_key":"%s","answers":[{"question_id":"q1","answer":"yes"}]}
+                """.formatted(UUID.randomUUID())).statusCode());
+        var repeat = request("POST", repeatPath + "/writing/submissions", token,
+                writeBody.replace(writeKey, UUID.randomUUID().toString()));
+        assertEquals(200, repeat.statusCode(), repeat.body());
+        assertEquals(0, ((Number) JsonPath.read(repeat.body(), "$.points.awarded_points")).intValue());
+        assertEquals(3, db.queryForObject("SELECT count(*) FROM review_milestone WHERE source_attempt_id=?",
+                Integer.class, UUID.fromString(attemptId)));
+        assertEquals(0, db.queryForObject("SELECT count(*) FROM review_milestone WHERE source_attempt_id=?",
+                Integer.class, UUID.fromString(repeatId)));
     }
 }

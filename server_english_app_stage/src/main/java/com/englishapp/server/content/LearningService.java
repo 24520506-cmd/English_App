@@ -42,6 +42,17 @@ public class LearningService {
 
     @Transactional
     public Map<String, Object> start(UUID userId, UUID contentId) {
+        db.query("SELECT pg_advisory_xact_lock(hashtextextended('start-learning:' || ?::text, 0))",
+                (rs, row) -> null, userId);
+        List<UUID> resumable = db.query("SELECT a.content_id,a.attempt_id FROM learning_attempt a "
+                + "JOIN lesson_content existing ON existing.content_id=a.content_id "
+                + "JOIN lesson_content requested ON requested.content_id=? AND requested.lesson_id=existing.lesson_id "
+                + "WHERE a.user_id=? AND a.status='in_progress' AND existing.status IN ('published','hidden','superseded') "
+                + "AND requested.status IN ('published','hidden','superseded') "
+                + "ORDER BY (a.content_id=?) DESC,a.started_at DESC,a.attempt_id DESC LIMIT 1",
+                (rs, row) -> List.of(rs.getObject(1, UUID.class), rs.getObject(2, UUID.class)),
+                contentId, userId, contentId).stream().findFirst().orElse(List.of());
+        if (!resumable.isEmpty()) return attempt(userId, resumable.get(0), resumable.get(1));
         ensurePublished(contentId);
         db.update("INSERT INTO learning_attempt(user_id,content_id,lesson_version,lesson_snapshot,audio_relative_path_snapshot) "
                         + "SELECT ?,content_id,version,payload,audio_relative_path FROM lesson_content WHERE content_id=? AND status='published' "
@@ -64,6 +75,8 @@ public class LearningService {
         result.put("current_step", db.queryForObject("SELECT current_step FROM learning_attempt WHERE attempt_id=?", String.class, attemptId));
         result.put("status", db.queryForObject("SELECT status FROM learning_attempt WHERE attempt_id=?", String.class, attemptId));
         result.put("progress", progress(attemptId, lesson));
+        result.put("content_revoked", Boolean.TRUE.equals(db.queryForObject(
+                "SELECT status='revoked' FROM lesson_content WHERE content_id=?", Boolean.class, contentId)));
         result.put("lesson", learnerLesson(lesson));
         result.put("listening_submissions", db.query("SELECT response_body::text FROM learning_submission "
                         + "WHERE attempt_id=? AND kind='listening' ORDER BY created_at",
@@ -245,8 +258,11 @@ public class LearningService {
                 + "WHERE attempt_id=? AND status='in_progress'", attemptId);
         if (completedRows != 1) throw new ApiFailure("ATTEMPT_ALREADY_COMPLETED", HttpStatus.CONFLICT,
                 "Lượt học này đã hoàn thành.");
-        ActivityClock clock = createReviewMilestones(userId, attemptId, requestedZone, requestedOffsetSeconds);
+        ActivityClock clock = completionClock(userId, attemptId, requestedZone, requestedOffsetSeconds);
         Map<String, Object> awardedPoints = progress.recordLessonCompletion(userId, attemptId, lesson, clock);
+        if (!Boolean.TRUE.equals(awardedPoints.get("lesson_already_awarded"))) {
+            createReviewMilestones(attemptId, clock);
+        }
         Map<String, Object> response = new LinkedHashMap<>(); response.put("attempt_id", attemptId.toString());
         response.put("submitted", true); response.put("completed", true); response.put("feedback_status", "queued");
         response.put("answers", saved); response.put("points", awardedPoints);
@@ -270,7 +286,7 @@ public class LearningService {
                 attemptId, json.valueToTree(input).toString());
     }
 
-    private ActivityClock createReviewMilestones(UUID userId, UUID attemptId, String requestedZone, Long requestedOffsetSeconds) {
+    private ActivityClock completionClock(UUID userId, UUID attemptId, String requestedZone, Long requestedOffsetSeconds) {
         ZoneId zone = resolveLearnerZone(userId, requestedZone, requestedOffsetSeconds);
         Timestamp completedTimestamp = db.queryForObject("SELECT completed_at FROM learning_attempt WHERE attempt_id=?", Timestamp.class, attemptId);
         Instant completedAt = completedTimestamp.toInstant();
@@ -282,12 +298,15 @@ public class LearningService {
                         + "ON CONFLICT(user_id) DO UPDATE SET timezone_id=EXCLUDED.timezone_id, "
                         + "utc_offset_seconds=EXCLUDED.utc_offset_seconds,updated_at=now()",
                 userId, zone.getId(), offsetSeconds);
+        return new ActivityClock(zone.getId(), offsetSeconds, completionDate, completedAt);
+    }
+
+    private void createReviewMilestones(UUID attemptId, ActivityClock clock) {
         for (int day : new int[] {1, 3, 7}) {
             db.update("INSERT INTO review_milestone(source_attempt_id,milestone_day,timezone_snapshot,utc_offset_seconds,due_local_date) "
                             + "VALUES (?,?,?,?,?) ON CONFLICT(source_attempt_id,milestone_day) DO NOTHING",
-                    attemptId, day, zone.getId(), offsetSeconds, completionDate.plusDays(day));
+                    attemptId, day, clock.timezoneId(), clock.utcOffsetSeconds(), clock.localDate().plusDays(day));
         }
-        return new ActivityClock(zone.getId(), offsetSeconds, completionDate, completedAt);
     }
 
     private ZoneId resolveLearnerZone(UUID userId, String requestedZone, Long requestedOffsetSeconds) {
@@ -447,6 +466,10 @@ public class LearningService {
 
     private JsonNode attemptLesson(UUID userId, UUID contentId, UUID attemptId) {
         ensureAttemptOwner(userId, contentId, attemptId);
+        String status = db.queryForObject("SELECT status FROM lesson_content WHERE content_id=? FOR SHARE",
+                String.class, contentId);
+        if ("revoked".equals(status)) throw new ApiFailure("LESSON_VERSION_REVOKED", HttpStatus.GONE,
+                "Phiên bản bài học này đã bị thu hồi.");
         String payload = db.queryForObject("SELECT lesson_snapshot::text FROM learning_attempt "
                 + "WHERE user_id=? AND content_id=? AND attempt_id=?", String.class, userId, contentId, attemptId);
         return read(payload);

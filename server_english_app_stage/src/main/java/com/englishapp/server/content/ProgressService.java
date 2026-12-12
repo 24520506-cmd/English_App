@@ -60,15 +60,33 @@ public class ProgressService {
     }
 
     @Transactional
-    public void recordReviewCompletion(UUID userId, UUID sourceAttemptId, UUID reviewAttemptId, UUID milestoneId) {
+
+    public int recordReviewCompletion(UUID userId, UUID sourceAttemptId, UUID reviewAttemptId, UUID milestoneId) {
+        db.queryForObject("SELECT user_id FROM app_user WHERE user_id=? FOR UPDATE", UUID.class, userId);
         ActivityClock clock = reviewClock(userId, milestoneId);
         recordActivityDay(userId, clock);
-        if (milestoneId == null) return;
-        db.update("INSERT INTO activity_point_ledger(user_id,event_type,source_attempt_id,milestone_id,review_attempt_id,"
+        if (milestoneId == null) return 0;
+        Boolean alreadyAwarded = db.queryForObject("""
+                SELECT EXISTS (
+                    SELECT 1 FROM activity_point_ledger points
+                    JOIN review_milestone previous ON previous.milestone_id=points.milestone_id
+                    JOIN learning_attempt old_attempt ON old_attempt.attempt_id=previous.source_attempt_id
+                    JOIN lesson_content old_lesson ON old_lesson.content_id=old_attempt.content_id
+                    JOIN review_milestone current ON current.milestone_id=?
+                    JOIN learning_attempt current_attempt ON current_attempt.attempt_id=current.source_attempt_id
+                    JOIN lesson_content current_lesson ON current_lesson.content_id=current_attempt.content_id
+                    WHERE points.user_id=? AND points.event_type='review_milestone_completed'
+                      AND old_lesson.lesson_id=current_lesson.lesson_id
+                      AND previous.milestone_day=current.milestone_day
+                )
+                """, Boolean.class, milestoneId, userId);
+        if (Boolean.TRUE.equals(alreadyAwarded)) return 0;
+        int inserted = db.update("INSERT INTO activity_point_ledger(user_id,event_type,source_attempt_id,milestone_id,review_attempt_id,"
                         + "local_date,timezone_id,utc_offset_seconds,awarded_at,base_points,awarded_points,capped_points) "
                         + "VALUES (?,'review_milestone_completed',?,?,?,?,?,?,?,2,2,0) ON CONFLICT DO NOTHING",
                 userId, sourceAttemptId, milestoneId, reviewAttemptId, clock.localDate(), clock.timezoneId(),
                 clock.utcOffsetSeconds(), java.sql.Timestamp.from(clock.occurredAt()));
+        return inserted == 0 ? 0 : 2;
     }
 
     public Map<String, Object> summary(UUID userId) {

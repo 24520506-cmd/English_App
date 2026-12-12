@@ -53,7 +53,7 @@ public class CatalogController {
                         + "FROM lesson_content lc JOIN onboarding_topic t ON t.topic_id=lc.topic_id AND t.active=true "
                         + "JOIN onboarding_band b ON b.band_id=lc.band_id AND b.active=true "
                         + "LEFT JOIN LATERAL (SELECT count(*)::integer AS attempts_started,"
-                        + "bool_or(a.status='completed') AS completed,bool_or(a.status='in_progress') AS in_progress,"
+                        + "bool_or(a.status='completed') AS completed,bool_or(a.status='in_progress' AND attempted.status IN ('published','hidden','superseded')) AS in_progress,"
                         + "max(COALESCE(a.completed_at,a.started_at)) AS last_activity_at,"
                         + "max(a.completed_at) FILTER (WHERE a.status='completed') AS completed_at "
                         + "FROM learning_attempt a JOIN lesson_content attempted ON attempted.content_id=a.content_id "

@@ -29,7 +29,7 @@ ID. Admin routes require a bearer token with role `admin`.
 Lesson points are awarded once per learner/`lesson_id`: vocabulary count times
 the band rate (2/3/4/5 points per item). The `lesson_completed` ledger event
 records base, awarded and capped points; awarded lesson points are capped at
-100 per learner per Vietnam calendar day. Review milestone awards remain two
+100 per learner per Vietnam calendar day. Review milestone awards are limited to one award per learner, logical lesson and milestone day and remain two
 points each and do not use the lesson cap. Both event types and valid activity
 days are written in the same transaction as the completion. Activity dates
 retain the IANA zone and UTC offset accepted at event time. A new or unnamed

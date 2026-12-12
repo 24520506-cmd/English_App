@@ -74,9 +74,14 @@ public class LessonContentController {
 
     @GetMapping("/{lessonId}")
     JsonNode detail(Authentication principal, @PathVariable("lessonId") UUID contentId) {
-        learnerId(principal);
+        UUID userId = learnerId(principal);
         JsonNode payload = db.query("SELECT payload::text FROM lesson_content WHERE content_id=? AND status='published'",
-                (rs, ignored) -> parse(rs.getString(1)), contentId).stream().findFirst().orElseThrow(this::notFound);
+                (rs, ignored) -> parse(rs.getString(1)), contentId).stream().findFirst()
+                .orElseGet(() -> db.query("SELECT a.lesson_snapshot::text FROM learning_attempt a "
+                                + "JOIN lesson_content lc ON lc.content_id=a.content_id WHERE a.user_id=? "
+                                + "AND a.content_id=? AND a.status='in_progress' AND lc.status IN ('hidden','superseded')",
+                        (rs, ignored) -> parse(rs.getString(1)), userId, contentId)
+                        .stream().findFirst().orElseThrow(this::notFound));
         return LearningService.learnerLesson(payload);
     }
 
@@ -90,11 +95,22 @@ public class LessonContentController {
 
     @GetMapping("/{lessonId}/audio-assets/{assetId}")
     ResponseEntity<Resource> audioAsset(Authentication principal, @PathVariable("lessonId") UUID contentId,
-            @PathVariable String assetId) {
-        learnerId(principal);
-        List<Map<String, Object>> rows = db.query("SELECT payload::text,audio_relative_path FROM lesson_content "
-                        + "WHERE content_id=? AND status='published'", (rs, row) -> Map.of(
-                        "payload", rs.getString(1), "audio", rs.getString(2) == null ? "" : rs.getString(2)), contentId);
+            @PathVariable String assetId, @RequestParam(name = "attempt_id", required = false) UUID attemptId) {
+        UUID userId = learnerId(principal);
+        List<Map<String, Object>> rows;
+        if (attemptId == null) {
+            rows = db.query("SELECT payload::text,audio_relative_path FROM lesson_content "
+                            + "WHERE content_id=? AND status='published'", (rs, row) -> audioSource(rs.getString(1), rs.getString(2)),
+                    contentId);
+        } else {
+            rows = db.query("SELECT a.lesson_snapshot::text,a.audio_relative_path_snapshot,lc.status "
+                            + "FROM learning_attempt a JOIN lesson_content lc ON lc.content_id=a.content_id "
+                            + "WHERE a.user_id=? AND a.content_id=? AND a.attempt_id=?", (rs, row) -> {
+                        if ("revoked".equals(rs.getString(3))) throw new ApiFailure(
+                                "LESSON_VERSION_REVOKED", HttpStatus.GONE, "Phiên bản bài học này đã bị thu hồi.");
+                        return audioSource(rs.getString(1), rs.getString(2));
+                    }, userId, contentId, attemptId);
+        }
         if (rows.isEmpty()) throw notFound();
         JsonNode lesson = parse((String) rows.getFirst().get("payload"));
         String relative = null;
@@ -109,6 +125,10 @@ public class LessonContentController {
             break;
         }
         return audioResponse(relative);
+    }
+
+    private static Map<String, Object> audioSource(String payload, String path) {
+        return Map.of("payload", payload, "audio", path == null ? "" : path);
     }
 
     private ResponseEntity<Resource> audioResponse(String relative) {
