@@ -35,9 +35,17 @@ public class WritingFeedbackWorker {
                 log.warn("Writing feedback AI provider HTTP error: job_id={} code={} message={}",
                         job.jobId(), code, providerFailure.providerMessage());
                 feedback.saveFailure(job, code);
+            } else if (failure instanceof HttpAiFeedbackProvider.InvalidResponseException invalidResponse) {
+                log.warn("Writing feedback AI response rejected: job_id={} code=invalid_schema reason={} finish_reason={}",
+                        job.jobId(), invalidResponse.reason(), invalidResponse.finishReason());
+                feedback.saveFailure(job, "invalid_schema");
+            } else if (failure instanceof WritingFeedbackService.AiResponseValidationFailure validationFailure) {
+                log.warn("Writing feedback AI result rejected: job_id={} code=invalid_schema reason={}",
+                        job.jobId(), validationFailure.reason());
+                feedback.saveFailure(job, "invalid_schema");
             } else {
                 String code = failure instanceof ApiFailure apiFailure && "AI_SCHEMA_INVALID".equals(apiFailure.code())
-                        || "AI_SCHEMA_INVALID".equals(failure.getMessage()) ? "invalid_schema" : "provider_error";
+                        ? "invalid_schema" : "provider_error";
                 log.warn("Writing feedback provider error: job_id={} code={} exception={}",
                         job.jobId(), code, failure.getClass().getSimpleName());
                 feedback.saveFailure(job, code);

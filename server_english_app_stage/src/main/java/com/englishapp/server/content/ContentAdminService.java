@@ -329,8 +329,8 @@ public class ContentAdminService {
         requireField(errors, "title", lesson.path("title").asString(""), 300);
         requireField(errors, "objective", lesson.path("objective").asString(""), 2000);
         JsonNode vocabulary = lesson.path("vocabulary");
-        if (!vocabulary.isArray() || vocabulary.size() < 5 || vocabulary.size() > 8)
-            add(errors, "vocabulary", "Cần từ 5 đến 8 mục từ vựng.");
+        if (!vocabulary.isArray() || vocabulary.isEmpty() || vocabulary.size() > 8)
+            add(errors, "vocabulary", "Bài học cần ít nhất 1 từ vựng và tối đa 8 từ.");
         Set<String> itemIds = new HashSet<>(); Set<String> headwords = new HashSet<>();
         if (vocabulary.isArray()) for (int i = 0; i < vocabulary.size(); i++) {
             JsonNode item = vocabulary.get(i); String field = "vocabulary[" + i + "]";
@@ -380,7 +380,7 @@ public class ContentAdminService {
         if (comprehension == 0) add(errors, "listening.questions", "Cần ít nhất một câu hỏi hiểu nội dung.");
         if (blanks == 0) add(errors, "listening.questions", "Cần ít nhất một câu điền khuyết.");
         JsonNode writing = lesson.path("writing");
-        if (!writing.isArray() || writing.size() < 2 || writing.size() > 3) add(errors, "writing", "Cần từ 2 đến 3 tình huống viết.");
+        if (!writing.isArray() || writing.isEmpty() || writing.size() > 3) add(errors, "writing", "Bài học cần ít nhất 1 đề viết và tối đa 3 đề.");
         Set<String> writingTargets = new HashSet<>();
         if (writing.isArray()) for (int i = 0; i < writing.size(); i++) {
             JsonNode prompt = writing.get(i); String field = "writing[" + i + "]";

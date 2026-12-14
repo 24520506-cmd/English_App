@@ -5,7 +5,6 @@ import java.time.Instant;
 import java.util.Map;
 import java.util.Locale;
 import java.util.UUID;
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -21,16 +20,13 @@ class PasswordRecoveryService {
     private final OtpProof proof;
     private final PasswordEncoder passwords;
     private final EmailOtpOutbox emailOutbox;
-    private final int ipHourLimit;
 
     PasswordRecoveryService(JdbcTemplate db, OtpProof proof, PasswordEncoder passwords,
-            EmailOtpOutbox emailOutbox,
-            @Value("${app.otp.ip-hour-limit:20}") int ipHourLimit) {
+            EmailOtpOutbox emailOutbox) {
         this.db = db;
         this.proof = proof;
         this.passwords = passwords;
         this.emailOutbox = emailOutbox;
-        this.ipHourLimit = ipHourLimit;
     }
 
     @Transactional
@@ -60,8 +56,8 @@ class PasswordRecoveryService {
                         + "verification_hash,issued_at,expires_at) VALUES (?,?,'password_reset',?,?,?,?,?,?)",
                 challengeId, userId, "gmail", "email", contact,
                 proof.hash(challengeId.toString(), code), Timestamp.from(now), Timestamp.from(now.plusSeconds(300)));
-        Boolean reserved = db.queryForObject("SELECT reserve_otp_send(?,?,?,?,?,?::inet,?)", Boolean.class,
-                challengeId, userId, "email", contact, "gmail", ip, ipHourLimit);
+        Boolean reserved = db.queryForObject("SELECT reserve_otp_send(?,?,?,?,?,?::inet)", Boolean.class,
+                challengeId, userId, "email", contact, "gmail", ip);
         if (Boolean.TRUE.equals(reserved)) emailOutbox.enqueue(challengeId, contact, code, "password_reset");
         else invalidate(challengeId);
         return generic(challengeId);
@@ -77,8 +73,8 @@ class PasswordRecoveryService {
                 challengeId).stream().findFirst().orElse(null);
         if (challenge != null) {
             String code = proof.newCode();
-            Boolean accepted = db.queryForObject("SELECT resend_user_otp(?,?,?,?::inet,?)", Boolean.class,
-                    challengeId, challenge.userId(), proof.hash(challengeId.toString(), code), ip, ipHourLimit);
+            Boolean accepted = db.queryForObject("SELECT resend_user_otp(?,?,?,?::inet)", Boolean.class,
+                    challengeId, challenge.userId(), proof.hash(challengeId.toString(), code), ip);
             if (Boolean.TRUE.equals(accepted) && "gmail".equals(challenge.channel())
                     && "email".equals(challenge.kind()))
                 emailOutbox.enqueue(challengeId, challenge.contact(), code, "password_reset");

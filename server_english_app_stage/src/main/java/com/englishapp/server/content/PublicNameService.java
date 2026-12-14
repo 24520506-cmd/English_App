@@ -44,10 +44,12 @@ public class PublicNameService {
             if (now.isBefore(next)) throw new PublicNameCooldownFailure(next);
         }
         boolean firstSet = initialNameSet == null && name != null;
+        java.sql.Timestamp firstNameSetAt = firstSet ? java.sql.Timestamp.from(now) : null;
+        java.sql.Timestamp lastNameChangeAt = initialNameSet == null ? null : java.sql.Timestamp.from(now);
         db.update("UPDATE public_ranking_profile SET display_name=?,first_name_set_at=COALESCE(first_name_set_at,?), "
-                        + "last_name_change_at=CASE WHEN first_name_set_at IS NULL THEN NULL ELSE ? END,updated_at=now() WHERE user_id=?",
-                name, firstSet ? java.sql.Timestamp.from(now) : null,
-                initialNameSet == null ? null : java.sql.Timestamp.from(now), userId);
+                        + "last_name_change_at=CASE WHEN first_name_set_at IS NULL THEN NULL "
+                        + "ELSE CAST(? AS TIMESTAMPTZ) END,updated_at=now() WHERE user_id=?",
+                name, firstNameSetAt, lastNameChangeAt, userId);
         return profile(userId);
     }
 
@@ -99,10 +101,6 @@ public class PublicNameService {
         if (name.contains("<") || name.contains(">") || name.codePoints().anyMatch(Character::isISOControl))
             throw invalid("Tên không được chứa markup hoặc ký tự điều khiển.");
         if (EMAIL.matcher(name).find() || PHONE.matcher(name).find()) throw invalid("Tên không được chứa email hoặc số điện thoại.");
-        String normalized = name.toLowerCase(java.util.Locale.ROOT);
-        List<String> blocked = db.query("SELECT term FROM public_name_blocked_term WHERE active=true", (rs, row) -> rs.getString(1));
-        if (blocked.stream().anyMatch(term -> normalized.contains(term.toLowerCase(java.util.Locale.ROOT))))
-            throw invalid("Tên công khai chứa từ không được phép.");
     }
 
     private static String normalize(String value) {

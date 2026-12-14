@@ -1,8 +1,6 @@
 package com.englishapp.server.content;
 
 import com.englishapp.server.auth.ApiFailure;
-import com.englishapp.server.auth.TokenCodec;
-import java.time.Instant;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
@@ -29,6 +27,19 @@ public class WritingFeedbackService {
     public WritingFeedbackService(JdbcTemplate db, ObjectMapper json) { this.db = db; this.json = json; }
 
     public record JobClaim(UUID jobId, UUID userId, String requestBody) { }
+
+    static final class AiResponseValidationFailure extends ApiFailure {
+        private static final long serialVersionUID = 1L;
+        private final String reason;
+
+        AiResponseValidationFailure(String reason) {
+            super("AI_SCHEMA_INVALID", HttpStatus.BAD_GATEWAY,
+                    "Nhà cung cấp nhận xét trả dữ liệu không hợp lệ.");
+            this.reason = reason;
+        }
+
+        String reason() { return reason; }
+    }
 
     @Transactional
     public JobClaim claimNext() {
@@ -136,43 +147,14 @@ public class WritingFeedbackService {
         return retry.getFirst();
     }
 
-    @Transactional
-    public Map<String, Object> correct(UUID userId, UUID attemptId, String promptId, String text) {
-        ensureOwner(userId, attemptId);
-        db.queryForObject("SELECT attempt_id FROM learning_attempt WHERE user_id=? AND attempt_id=? FOR UPDATE",
-                UUID.class, userId, attemptId);
-        if (text == null || text.isBlank() || text.length() > 4096 || !isValidSentence(text))
-            throw validation("Câu sửa cần ít nhất 3 từ tiếng Anh và không quá 4096 ký tự.");
-        Boolean ready = db.queryForObject("SELECT EXISTS(SELECT 1 FROM writing_feedback_job WHERE attempt_id=? "
-                + "AND job_kind='initial' AND status='ready')", Boolean.class, attemptId);
-        if (!Boolean.TRUE.equals(ready)) throw new ApiFailure("FEEDBACK_NOT_READY", HttpStatus.CONFLICT,
-                "Chờ nhận xét bản đầu trước khi gửi câu sửa.");
-        String lessonText = db.queryForObject("SELECT lesson_snapshot::text FROM learning_attempt WHERE attempt_id=? AND user_id=?",
-                String.class, attemptId, userId);
-        JsonNode lesson = read(lessonText);
-        JsonNode prompt = findPrompt(lesson.path("writing"), promptId);
-        if (prompt == null) throw notFound();
-        Boolean already = db.queryForObject("SELECT EXISTS(SELECT 1 FROM writing_feedback_revision WHERE attempt_id=? "
-                + "AND prompt_id=? AND version=2)", Boolean.class, attemptId, promptId);
-        if (Boolean.TRUE.equals(already)) throw new ApiFailure("CORRECTION_ALREADY_SUBMITTED", HttpStatus.CONFLICT,
-                "Mỗi tình huống chỉ nhận một câu sửa.");
-        db.update("INSERT INTO writing_feedback_revision(attempt_id,prompt_id,version,learner_text) VALUES (?,?,2,?)",
-                attemptId, promptId, text.trim());
-        List<String> forms = stringValues(prompt.path("accepted_forms"));
-        Map<String, Object> input = Map.of("prompt_id", promptId, "version", 2,
-                "prompt", prompt.toString(), "accepted_forms", forms, "text", text.trim());
-        UUID jobId = db.queryForObject("INSERT INTO writing_feedback_job(attempt_id,job_kind,prompt_id,version,request_body) "
-                        + "VALUES (?,'correction',?,2,?::jsonb) RETURNING job_id", UUID.class,
-                attemptId, promptId, json.valueToTree(List.of(input)).toString());
-        return Map.of("job_id", jobId.toString(), "prompt_id", promptId, "version", 2, "status", "queued");
-    }
-
     private JsonNode validateResponse(JsonNode request, JsonNode response) {
-        if (!request.isArray() || !response.isArray() || request.size() != response.size()) throw invalidSchema();
+        if (!request.isArray() || !response.isArray() || request.size() != response.size())
+            throw invalidSchema("result_count_mismatch");
         Map<String, Set<String>> allowedForms = new LinkedHashMap<>();
         Map<String, Integer> versions = new LinkedHashMap<>();
         for (JsonNode input : request) {
             String id = input.path("prompt_id").asString("");
+            if (id.isBlank() || allowedForms.containsKey(id)) throw invalidSchema("invalid_request_prompt_id");
             Set<String> forms = new HashSet<>();
             forms.addAll(stringValues(input.path("accepted_forms")));
             allowedForms.put(id, forms); versions.put(id, input.path("version").asInt(1));
@@ -180,26 +162,30 @@ public class WritingFeedbackService {
         Set<String> seen = new HashSet<>();
         for (JsonNode item : response) {
             String id = item.path("prompt_id").asString("");
-            if (!allowedForms.containsKey(id) || !seen.add(id) || item.path("version").asInt(-1) != versions.get(id)) throw invalidSchema();
+            if (!allowedForms.containsKey(id) || !seen.add(id)) throw invalidSchema("unknown_or_duplicate_prompt_id");
+            if (!item.path("version").isIntegralNumber() || item.path("version").asInt(-1) != versions.get(id))
+                throw invalidSchema("version_mismatch");
             Set<String> fields = new HashSet<>(); item.properties().forEach(property -> fields.add(property.getKey()));
             if (!fields.equals(Set.of("prompt_id", "version", "grammar_feedback", "usage_feedback",
-                    "naturalness_feedback", "missing_target", "suggested_sentence"))) throw invalidSchema();
+                    "naturalness_feedback", "missing_target", "suggested_sentence"))) throw invalidSchema("fields_mismatch");
             requireText(item, "grammar_feedback", 500); requireText(item, "usage_feedback", 500);
             requireText(item, "naturalness_feedback", 500); requireText(item, "suggested_sentence", 300);
             JsonNode missing = item.path("missing_target");
-            if (!missing.isArray()) throw invalidSchema();
+            if (!missing.isArray()) throw invalidSchema("missing_target_not_array");
             Set<String> unique = new HashSet<>();
             for (JsonNode target : missing) {
                 String value = target.asString("");
-                if (!allowedForms.get(id).contains(value) || !unique.add(value)) throw invalidSchema();
+                if (!target.isTextual() || !allowedForms.get(id).contains(value) || !unique.add(value))
+                    throw invalidSchema("invalid_missing_target");
             }
         }
-        if (seen.size() != allowedForms.size()) throw invalidSchema();
+        if (seen.size() != allowedForms.size()) throw invalidSchema("result_missing");
         return response;
     }
 
     private static void requireText(JsonNode object, String field, int max) {
-        if (!object.path(field).isString() || object.path(field).asString().length() > max) throw invalidSchema();
+        if (!object.path(field).isString() || object.path(field).asString().isBlank()
+                || object.path(field).asString().length() > max) throw invalidSchema("invalid_" + field);
     }
     private void updateSubmissionStatus(UUID jobId, String status) {
         db.update("UPDATE learning_submission s SET response_body=jsonb_set(s.response_body,'{feedback_status}',to_jsonb(CAST(? AS text))) "
@@ -207,17 +193,8 @@ public class WritingFeedbackService {
                         + "AND j.job_kind='initial' AND j.attempt_id=s.attempt_id)",
                 status, jobId);
     }
-    private static ApiFailure invalidSchema() { return new ApiFailure("AI_SCHEMA_INVALID", HttpStatus.BAD_GATEWAY, "Nhà cung cấp nhận xét trả dữ liệu không hợp lệ."); }
-    private static boolean isValidSentence(String text) {
-        String[] words = text.trim().split("[^A-Za-z]+");
-        Set<String> distinct = new HashSet<>(); int count = 0;
-        for (String word : words) if (!word.isBlank()) { count++; distinct.add(word.toLowerCase(java.util.Locale.ROOT)); }
-        return count >= 3 && distinct.size() >= 2;
-    }
-    private static JsonNode findPrompt(JsonNode prompts, String id) {
-        if (prompts.isArray()) for (JsonNode prompt : prompts)
-            if (prompt.path("prompt_id").asString("").equals(id)) return prompt;
-        return null;
+    private static AiResponseValidationFailure invalidSchema(String reason) {
+        return new AiResponseValidationFailure(reason);
     }
     private static List<String> stringValues(JsonNode values) {
         List<String> result = new ArrayList<>();

@@ -5,7 +5,6 @@ import java.util.Map;
 import java.util.UUID;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.core.Authentication;
-import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -23,7 +22,6 @@ public class AdminProgressController {
 
     public record ResolveReportRequest(String action, String note) { }
     public record VisibilityRequest(Boolean hidden, String reason) { }
-    public record BlockedTermRequest(String term) { }
 
     @GetMapping("/name-reports")
     Map<String, Object> reports(Authentication auth, @RequestParam(defaultValue = "open") String status,
@@ -42,20 +40,6 @@ public class AdminProgressController {
     Map<String, Object> visibility(Authentication auth, @PathVariable UUID profileId, @RequestBody VisibilityRequest request) {
         if (request == null || request.hidden() == null) throw validation();
         return service.visibility(adminId(auth), profileId, request.hidden(), request.reason());
-    }
-
-    @GetMapping("/blocked-name-terms")
-    Map<String, Object> blockedTerms(Authentication auth) { adminId(auth); return service.blockedTerms(); }
-
-    @PostMapping("/blocked-name-terms")
-    Map<String, Object> addBlockedTerm(Authentication auth, @RequestBody BlockedTermRequest request) {
-        if (request == null) throw validation();
-        return service.addBlockedTerm(adminId(auth), request.term());
-    }
-
-    @DeleteMapping("/blocked-name-terms/{termId}")
-    Map<String, Object> disableBlockedTerm(Authentication auth, @PathVariable UUID termId) {
-        return service.disableBlockedTerm(adminId(auth), termId);
     }
 
     @GetMapping("/anomalies")

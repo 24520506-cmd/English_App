@@ -48,7 +48,6 @@ app:
   otp:
     # At least 32 random bytes. Never commit the real value.
     hmac-secret: ${OTP_HMAC_SECRET:}
-    ip-hour-limit: ${OTP_IP_HOUR_LIMIT:20}
   mail:
     from: ${GMAIL_USERNAME:}
   feedback:
@@ -56,6 +55,3 @@ app:
     openrouter-api-key: ${OPENROUTER_API_KEY:}
     poll-ms: ${AI_FEEDBACK_POLL_MS:5000}
     daily-call-limit: ${AI_FEEDBACK_DAILY_LIMIT:30}
-  push:
-    endpoint: ${PUSH_GATEWAY_ENDPOINT:}
-    api-key: ${PUSH_GATEWAY_API_KEY:}

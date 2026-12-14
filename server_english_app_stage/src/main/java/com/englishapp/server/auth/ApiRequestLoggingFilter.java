@@ -12,6 +12,7 @@ import java.util.UUID;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Component;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.web.util.ContentCachingRequestWrapper;
 import org.springframework.web.util.ContentCachingResponseWrapper;
@@ -39,9 +40,18 @@ public class ApiRequestLoggingFilter extends OncePerRequestFilter {
             "authorizationurl", "codechallenge", "codeverifier");
 
     private final boolean includeBodies;
+    private final ApiTrafficMetricsService trafficMetrics;
 
-    public ApiRequestLoggingFilter(@Value("${app.api-logging.include-bodies:false}") boolean includeBodies) {
+    @Autowired
+    public ApiRequestLoggingFilter(@Value("${app.api-logging.include-bodies:false}") boolean includeBodies,
+                                   ApiTrafficMetricsService trafficMetrics) {
         this.includeBodies = includeBodies;
+        this.trafficMetrics = trafficMetrics;
+    }
+
+    public ApiRequestLoggingFilter(boolean includeBodies) {
+        this.includeBodies = includeBodies;
+        this.trafficMetrics = null;
     }
 
     @Override
@@ -74,6 +84,7 @@ public class ApiRequestLoggingFilter extends OncePerRequestFilter {
         } finally {
             long durationMillis = (System.nanoTime() - startedAt) / 1_000_000;
             int status = responseToUse.getStatus();
+            if (trafficMetrics != null) trafficMetrics.record(status, durationMillis);
             String route = route(request);
             Object userId = request.getAttribute(AUTHENTICATED_USER_ID_ATTRIBUTE);
             String outcome = escapedWithError ? "exception" : outcome(status);

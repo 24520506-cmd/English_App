@@ -4,7 +4,7 @@ services:
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-english_app}
       POSTGRES_USER: ${POSTGRES_USER:-english_app}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-english_app_local}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
@@ -19,7 +19,7 @@ services:
     environment:
       DATABASE_URL: jdbc:postgresql://db:5432/${POSTGRES_DB:-english_app}
       DATABASE_USER: ${POSTGRES_USER:-english_app}
-      DATABASE_PASSWORD: ${POSTGRES_PASSWORD:-english_app_local}
+      DATABASE_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
       PORT: ${PORT:-8080}
       CONTENT_DATA_DIR: ${CONTENT_DATA_DIR:-/data/lessons}
       CONTENT_ADMIN_MEDIA_DIR: ${CONTENT_ADMIN_MEDIA_DIR:-/data/admin-media}
@@ -33,16 +33,15 @@ services:
       CONTENT_S3_PATH_STYLE: ${CONTENT_S3_PATH_STYLE:-true}
       AUDIO_UPLOAD_POLL_MS: ${AUDIO_UPLOAD_POLL_MS:-2000}
       AUDIO_UPLOAD_MAX_CONCURRENT: ${AUDIO_UPLOAD_MAX_CONCURRENT:-2}
-      OTP_HMAC_SECRET: ${OTP_HMAC_SECRET:-local-development-secret-change-me-123456}
+      OTP_HMAC_SECRET: ${OTP_HMAC_SECRET:?Set OTP_HMAC_SECRET in .env}
       GMAIL_USERNAME: ${GMAIL_USERNAME:-}
       GMAIL_APP_PASSWORD: ${GMAIL_APP_PASSWORD:-}
-      ESMS_API_KEY: ${ESMS_API_KEY:-}
-      ESMS_SECRET_KEY: ${ESMS_SECRET_KEY:-}
-      ESMS_BRANDNAME: ${ESMS_BRANDNAME:-}
       OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openrouter/free}
       OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      AI_FEEDBACK_POLL_MS: ${AI_FEEDBACK_POLL_MS:-5000}
+      AI_FEEDBACK_DAILY_LIMIT: ${AI_FEEDBACK_DAILY_LIMIT:-30}
     volumes:
-      - ${HOST_CONTENT_DATA_DIR:-../test-data/drive}:/data/lessons:ro
+      - ${HOST_CONTENT_DATA_DIR:?Set HOST_CONTENT_DATA_DIR in .env}:/data/lessons:ro
       - ${HOST_ADMIN_MEDIA_DIR:-../admin-media}:/data/admin-media
     ports:
       - "${PORT:-8080}:${PORT:-8080}"

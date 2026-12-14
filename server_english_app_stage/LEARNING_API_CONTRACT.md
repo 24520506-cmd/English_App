@@ -21,7 +21,6 @@ Base path: `/api/v1`. The Android project and Retrofit sources were not present 
 | `GET /me/learning/history?page=0&size=50` | Learner bearer | Own attempts, newest first, page size max 100. |
 | `GET /me/learning/attempts/{attempt_id}/writing-feedback` | Learner bearer | Feedback job status/result plus original and corrected text versions. |
 | `POST /me/learning/attempts/{attempt_id}/writing-feedback/{job_id}/retry` | Learner bearer | Create the next idempotent job generation from a terminal failed job; each generation is capped at three provider calls and daily quota still applies. |
-| `POST /me/learning/attempts/{attempt_id}/writing-feedback/corrections` | Learner bearer | Body `{ "prompt_id":"...", "text":"..." }`; one corrected version per prompt after initial feedback is ready. |
 | `GET /me/reviews` | Learner bearer | Own D+1/D+3/D+7 milestones with upcoming/due_today/completed/expired status; revoked lesson versions are marked `revoked`. |
 | `POST /me/reviews/{source_attempt_id}` | Learner bearer | Start or resume a review session using the completed lesson snapshot. |
 | `GET /me/reviews/attempts/{review_attempt_id}` | Learner bearer | Review snapshot, sanitized listening questions, selected writing scenario and saved drafts. |

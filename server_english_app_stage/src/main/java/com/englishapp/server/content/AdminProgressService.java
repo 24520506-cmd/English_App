@@ -63,71 +63,32 @@ public class AdminProgressService {
         return Map.of("public_profile_id", profileId.toString(), "hidden", hidden);
     }
 
-    public Map<String, Object> blockedTerms() {
-        List<Map<String, Object>> items = db.query("SELECT term_id,term,active,created_by,updated_by,created_at,updated_at "
-                + "FROM public_name_blocked_term ORDER BY lower(term)", (rs, row) -> Map.of(
-                "term_id", rs.getObject(1).toString(), "term", rs.getString(2), "active", rs.getBoolean(3),
-                "created_by", rs.getObject(4).toString(), "updated_by", rs.getObject(5).toString(),
-                "created_at", rs.getTimestamp(6).toInstant().toString(), "updated_at", rs.getTimestamp(7).toInstant().toString()));
-        return Map.of("terms", items);
-    }
-
-    @Transactional
-    public Map<String, Object> addBlockedTerm(UUID adminId, String rawTerm) {
-        String term = rawTerm == null ? "" : rawTerm.trim().replaceAll("\\s+", " ");
-        if (term.length() < 2 || term.length() > 80 || term.contains("<") || term.contains(">")
-                || term.codePoints().anyMatch(Character::isISOControl)) throw invalid("Từ kiểm duyệt cần 2–80 ký tự hợp lệ.");
-        Boolean exists = db.queryForObject("SELECT EXISTS(SELECT 1 FROM public_name_blocked_term WHERE lower(term)=lower(?))",
-                Boolean.class, term);
-        UUID termId;
-        if (Boolean.TRUE.equals(exists)) {
-            termId = db.queryForObject("UPDATE public_name_blocked_term SET active=true,updated_by=?,updated_at=now() "
-                    + "WHERE lower(term)=lower(?) RETURNING term_id", UUID.class, adminId, term);
-        } else {
-            termId = db.queryForObject("INSERT INTO public_name_blocked_term(term,created_by,updated_by) VALUES (?,?,?) RETURNING term_id",
-                    UUID.class, term, adminId, adminId);
-        }
-        db.update("INSERT INTO public_name_moderation_event(actor_id,action,reason,term_id) VALUES (?,'term_added',?,?)",
-                adminId, term, termId);
-        return Map.of("term_id", termId.toString(), "term", term, "active", true);
-    }
-
-    @Transactional
-    public Map<String, Object> disableBlockedTerm(UUID adminId, UUID termId) {
-        List<String> terms = db.query("UPDATE public_name_blocked_term SET active=false,updated_by=?,updated_at=now() "
-                + "WHERE term_id=? RETURNING term", (rs, row) -> rs.getString(1), adminId, termId);
-        if (terms.isEmpty()) throw notFound();
-        db.update("INSERT INTO public_name_moderation_event(actor_id,action,reason,term_id) VALUES (?,'term_disabled',?,?)",
-                adminId, terms.getFirst(), termId);
-        return Map.of("term_id", termId.toString(), "term", terms.getFirst(), "active", false);
-    }
-
     public Map<String, Object> anomalies(String type, int limit) {
         if (limit < 1 || limit > 500) throw invalid("limit phải từ 1 đến 500.");
         if (!List.of("all", "completion_too_fast", "timezone").contains(type)) throw invalid("type không hợp lệ.");
         List<Map<String, Object>> results = new java.util.ArrayList<>();
-        if (type.equals("all") || type.equals("completion_too_fast")) results.addAll(db.query("SELECT f.flag_id,f.attempt_id,a.user_id,a.content_id,"
+        if (type.equals("all") || type.equals("completion_too_fast")) results.addAll(db.query("SELECT f.flag_id,f.attempt_id,a.user_id,u.username,a.content_id,"
                 + "lc.title,f.observed_seconds,f.threshold_seconds,f.rule_version,f.created_at FROM lesson_completion_flag f "
-                + "JOIN learning_attempt a ON a.attempt_id=f.attempt_id JOIN lesson_content lc ON lc.content_id=a.content_id "
-                + "ORDER BY f.created_at DESC LIMIT ?", (rs, row) -> {
+                + "JOIN learning_attempt a ON a.attempt_id=f.attempt_id JOIN app_user u ON u.user_id=a.user_id "
+                + "JOIN lesson_content lc ON lc.content_id=a.content_id ORDER BY f.created_at DESC LIMIT ?", (rs, row) -> {
                     Map<String, Object> item = new LinkedHashMap<>(); item.put("type", "completion_too_fast");
                     item.put("flag_id", rs.getObject(1).toString()); item.put("attempt_id", rs.getObject(2).toString());
-                    item.put("user_id", rs.getObject(3).toString()); item.put("content_id", rs.getObject(4).toString());
-                    item.put("lesson_title", rs.getString(5)); item.put("observed_seconds", rs.getInt(6));
-                    item.put("threshold_seconds", rs.getInt(7)); item.put("rule_version", rs.getInt(8));
-                    item.put("created_at", rs.getTimestamp(9).toInstant().toString()); return item;
+                    item.put("user_id", rs.getObject(3).toString()); item.put("username", rs.getString(4));
+                    item.put("content_id", rs.getObject(5).toString()); item.put("lesson_title", rs.getString(6));
+                    item.put("observed_seconds", rs.getInt(7)); item.put("threshold_seconds", rs.getInt(8));
+                    item.put("rule_version", rs.getInt(9)); item.put("created_at", rs.getTimestamp(10).toInstant().toString()); return item;
                 }, limit));
-        if (type.equals("all") || type.equals("timezone")) results.addAll(db.query("SELECT c.change_id,c.user_id,c.timezone_id,"
+        if (type.equals("all") || type.equals("timezone")) results.addAll(db.query("SELECT c.change_id,c.user_id,u.username,c.timezone_id,"
                 + "c.utc_offset_seconds,c.flag_reason,c.validation_flag,c.changed_at FROM learner_timezone_change c "
-                + "WHERE c.validation_flag=true OR (SELECT count(DISTINCT recent.timezone_id) FROM learner_timezone_change recent "
+                + "JOIN app_user u ON u.user_id=c.user_id WHERE c.validation_flag=true OR (SELECT count(DISTINCT recent.timezone_id) FROM learner_timezone_change recent "
                 + "WHERE recent.user_id=c.user_id AND recent.validation_flag=false AND recent.changed_at>=c.changed_at-interval '7 days' "
                 + "AND recent.changed_at<=c.changed_at)>2 ORDER BY c.changed_at DESC LIMIT ?", (rs, row) -> {
                     Map<String, Object> item = new LinkedHashMap<>(); item.put("type", "timezone_change");
                     item.put("flag_id", rs.getObject(1).toString()); item.put("user_id", rs.getObject(2).toString());
-                    item.put("timezone_id", rs.getString(3)); item.put("utc_offset_seconds", rs.getInt(4));
-                    item.put("reason", rs.getString(5)); item.put("validation_flag", rs.getBoolean(6));
-                    item.put("threshold_distinct_zones", 2); item.put("window_days", 7);
-                    item.put("created_at", rs.getTimestamp(7).toInstant().toString()); return item;
+                    item.put("username", rs.getString(3)); item.put("attempt_id", null); item.put("timezone_id", rs.getString(4));
+                    item.put("utc_offset_seconds", rs.getInt(5)); item.put("reason", rs.getString(6));
+                    item.put("validation_flag", rs.getBoolean(7)); item.put("threshold_distinct_zones", 2); item.put("window_days", 7);
+                    item.put("created_at", rs.getTimestamp(8).toInstant().toString()); return item;
                 }, limit));
         return Map.of("flags", results);
     }

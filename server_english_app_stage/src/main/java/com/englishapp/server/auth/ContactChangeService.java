@@ -5,7 +5,6 @@ import java.time.Instant;
 import java.util.Locale;
 import java.util.Map;
 import java.util.UUID;
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -20,17 +19,14 @@ class ContactChangeService {
     private final OtpProof proof;
     private final EmailOtpOutbox emailOutbox;
     private final TransactionTemplate transactions;
-    private final int ipHourLimit;
 
     ContactChangeService(JdbcTemplate db, PasswordEncoder passwords, OtpProof proof,
-            EmailOtpOutbox emailOutbox, TransactionTemplate transactions,
-            @Value("${app.otp.ip-hour-limit:20}") int ipHourLimit) {
+            EmailOtpOutbox emailOutbox, TransactionTemplate transactions) {
         this.db = db;
         this.passwords = passwords;
         this.proof = proof;
         this.emailOutbox = emailOutbox;
         this.transactions = transactions;
-        this.ipHourLimit = ipHourLimit;
     }
 
     Map<String, Object> start(String accessToken, String kind, String rawValue,
@@ -61,8 +57,8 @@ class ContactChangeService {
                     + "VALUES (?,?,?,'contact_change','gmail','email',?,?,?,?)",
                 challengeId, session.userId(), changeId, candidate, proof.hash(challengeId.toString(), code),
                 Timestamp.from(issued), Timestamp.from(issued.plusSeconds(300)));
-            Boolean reserved = db.queryForObject("SELECT reserve_otp_send(?,?,'email',?,'gmail',?::inet,?)",
-                Boolean.class, challengeId, session.userId(), candidate, ip, ipHourLimit);
+            Boolean reserved = db.queryForObject("SELECT reserve_otp_send(?,?,'email',?,'gmail',?::inet)",
+                Boolean.class, challengeId, session.userId(), candidate, ip);
             if (!Boolean.TRUE.equals(reserved)) throw limited();
             emailOutbox.enqueue(challengeId, candidate, code, "contact_change");
             return requirePending(session, changeId);
@@ -75,9 +71,9 @@ class ContactChangeService {
         Pending pending = transactions.execute(status -> {
             ContactSession session = lockSessionAccount(accessToken);
             Pending current = requirePending(session, changeId);
-            Boolean accepted = db.queryForObject("SELECT resend_user_otp(?,?,?,?::inet,?)", Boolean.class,
+            Boolean accepted = db.queryForObject("SELECT resend_user_otp(?,?,?,?::inet)", Boolean.class,
                 current.challengeId(), session.userId(), proof.hash(current.challengeId().toString(), code),
-                ip, ipHourLimit);
+                ip);
             if (!Boolean.TRUE.equals(accepted)) throw limited();
             emailOutbox.enqueue(current.challengeId(), current.email(), code, "contact_change");
             return current;

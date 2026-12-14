@@ -376,4 +376,45 @@ class LearningApiPostgresIntegrationTest {
         assertEquals(0, db.queryForObject("SELECT count(*) FROM review_milestone WHERE source_attempt_id=?",
                 Integer.class, UUID.fromString(repeatId)));
     }
+    @Test void adminCanListRecentAttemptsAndReviewSubmittedAnswers() throws Exception {
+        String learner = learnerToken();
+        String profile = request("GET", "/me", learner, null).body();
+        String username = JsonPath.read(profile, "$.username");
+        String userId = JsonPath.read(profile, "$.user_id");
+        String attemptId = JsonPath.read(request("POST", "/me/lessons/" + LESSON_ID + "/attempts", learner, "{}").body(), "$.attempt_id");
+        String attemptPath = "/me/lessons/" + LESSON_ID + "/attempts/" + attemptId;
+        completeVocabulary(learner, attemptId);
+        var listening = request("POST", attemptPath + "/listening/submissions", learner,
+                "{\"idempotency_key\":\"" + UUID.randomUUID() + "\",\"answers\":[{\"question_id\":\"q1\",\"answer\":\"yes\"}]}");
+        assertEquals(200, listening.statusCode(), listening.body());
+        var writing = request("POST", attemptPath + "/writing/submissions", learner,
+                "{\"idempotency_key\":\"" + UUID.randomUUID() + "\",\"answers\":[{\"prompt_id\":\"p1\",\"text\":\"I show empathy today.\"},{\"prompt_id\":\"p2\",\"text\":\"I will support my friend.\"}]}");
+        assertEquals(200, writing.statusCode(), writing.body());
+
+        assertEquals(401, request("GET", "/admin/learning/attempts", null, null).statusCode());
+        assertEquals(403, request("GET", "/admin/learning/attempts", learner, null).statusCode());
+        String admin = adminToken();
+        var list = request("GET", "/admin/learning/attempts?status=completed&page=0&size=20", admin, null);
+        assertEquals(200, list.statusCode(), list.body());
+        assertEquals(java.util.List.of(attemptId), JsonPath.read(list.body(), "$.items[?(@.attempt_id == '" + attemptId + "')].attempt_id"));
+        assertEquals(java.util.List.of(username), JsonPath.read(list.body(), "$.items[?(@.attempt_id == '" + attemptId + "')].username"));
+        assertEquals(java.util.List.of(userId), JsonPath.read(list.body(), "$.items[?(@.attempt_id == '" + attemptId + "')].user_id"));
+
+        assertEquals(401, request("GET", "/admin/learning/attempts/" + attemptId, null, null).statusCode());
+        assertEquals(403, request("GET", "/admin/learning/attempts/" + attemptId, learner, null).statusCode());
+        assertEquals(400, request("GET", "/admin/learning/attempts?status=unknown", admin, null).statusCode());
+        assertEquals(404, request("GET", "/admin/learning/attempts/" + UUID.randomUUID(), admin, null).statusCode());
+        var detail = request("GET", "/admin/learning/attempts/" + attemptId, admin, null);
+        assertEquals(200, detail.statusCode(), detail.body());
+        assertEquals(attemptId, JsonPath.read(detail.body(), "$.attempt_id"));
+        assertEquals(username, JsonPath.read(detail.body(), "$.username"));
+        assertEquals("Learning fixture", JsonPath.read(detail.body(), "$.lesson.title"));
+        assertEquals(Boolean.TRUE, JsonPath.read(detail.body(), "$.completion_too_fast"));
+        assertTrue(((Number) JsonPath.read(detail.body(), "$.observed_seconds")).intValue()
+                < ((Number) JsonPath.read(detail.body(), "$.threshold_seconds")).intValue());
+        assertTrue(detail.body().contains("I show empathy today."));
+        assertTrue(detail.body().contains("yes"));
+        assertEquals(2, ((Number) JsonPath.read(detail.body(), "$.submissions.length()" )).intValue());
+    }
+
 }

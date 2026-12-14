@@ -91,16 +91,17 @@ public class LessonContentImporter implements ApplicationRunner {
         UUID id = UUID.nameUUIDFromBytes(sourceKey.getBytes(StandardCharsets.UTF_8));
         syncTopic(topicId, topicLabel);
         syncBand(bandId, band);
-        db.update("INSERT INTO lesson_content(content_id,source_key,lesson_id,version,title,band,band_id,topic,topic_id,status,"
+        int imported = db.update("INSERT INTO lesson_content(content_id,source_key,lesson_id,version,title,band,band_id,topic,topic_id,status,"
                         + "payload,audio_relative_path,payload_checksum_sha256) VALUES (?,?,?,?,?,?,?,?,?,?,?::jsonb,?,?) "
                         + "ON CONFLICT (source_key) DO UPDATE SET lesson_id=EXCLUDED.lesson_id,version=EXCLUDED.version,"
                         + "title=EXCLUDED.title,band=EXCLUDED.band,band_id=EXCLUDED.band_id,"
                         + "topic=EXCLUDED.topic,topic_id=EXCLUDED.topic_id,status=EXCLUDED.status,"
                         + "payload=EXCLUDED.payload,audio_relative_path=EXCLUDED.audio_relative_path,"
-                        + "payload_checksum_sha256=EXCLUDED.payload_checksum_sha256,updated_at=now()",
+                        + "payload_checksum_sha256=EXCLUDED.payload_checksum_sha256,updated_at=now() "
+                        + "WHERE lesson_content.admin_entry_id IS NULL",
                 id, sourceKey, lessonId, version, title, band, bandId, topic, topicId, status, payload.toString(), audioPath,
                 TokenCodec.sha256(new String(raw, StandardCharsets.UTF_8)));
-        if (audioPath != null && audioPath.startsWith("@s3/")) {
+        if (imported > 0 && audioPath != null && audioPath.startsWith("@s3/")) {
             db.update("UPDATE learning_attempt SET audio_relative_path_snapshot=? WHERE content_id=?", audioPath, id);
             db.update("UPDATE review_attempt r SET audio_relative_path_snapshot=? FROM learning_attempt a "
                     + "WHERE r.source_attempt_id=a.attempt_id AND a.content_id=?", audioPath, id);

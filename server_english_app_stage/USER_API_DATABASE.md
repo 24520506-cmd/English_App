@@ -46,7 +46,7 @@ Lock `app_user` first, then the relevant session, challenge, grant, change or OA
 
 The application computes OTP HMAC with a server-held key; PostgreSQL sees only the hex digest. It stores only a reset-grant hash. PKCE verifier must be encrypted by the application before insertion; the encryption key stays outside PostgreSQL. Provider issuer/audience/signature/nonce checks stay in the application.
 
-`reserve_otp_send` locks the account and transaction advisory locks for canonical contact and IP, checks indexed `otp_send_attempt` rows over the rolling hour, enforces at least 60 seconds since last send, then records the send. It caps sends at five per account and contact across channels and accepts an IP limit from the service. `resend_user_otp` rotates the HMAC and starts a new five minute life in the same transaction; it retains the wrong-attempt counter and hourly send ledger. The service must use canonical contact values, choose the IP policy, and deliver the message.
+reserve_otp_send serializes sends per account and canonical contact, enforces a 60-second cooldown for each, and records the source IP for audit. There is no rolling hourly OTP quota. resend_user_otp rotates the HMAC and starts a new five minute life; it retains the wrong-attempt counter and send ledger.
 
 Idempotency receipts are scoped by user, endpoint and UUID key. Body SHA-256 mismatches yield `409`; matching retries return the stored response. Credential-bearing responses must be encrypted before storage. The proposed minimum retention is 24 hours; purge and longer audit retention await DEC-U07.
 
